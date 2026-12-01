@@ -35,3 +35,8 @@
 | 060 | #20176 | cell_shrink | 5 | 3,25,100,171,195 |
 
 合计 23 册 148 页。
+
+## 补：seed_admit 三键也补进册层（12-01 00:55 PST）
+- 任务库提醒 #20173（057）、#20174（058）、#20176（060）：单子 params 覆盖了书层没写的 `seed_admit.group_flow_ref_alias`、`lane_lib_veto_pairs`、`ruling_anchor_loose`。
+- 核实：这三键自 ms7 起一直只写在任务单 params（模板 `jobs/ms7/job_056_ms5p8.json`），031–060 现 main 包（ms7）与 st1、st2 包的 `seed_admit/_manifest.jsonl` 都带它们。
+- 已补进 031–060 册层 `params.seed_admit`，值与单子一致，中心库推后见下行；只对齐配置，不重跑。
