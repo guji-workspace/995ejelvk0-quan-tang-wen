@@ -1,6 +1,8 @@
 # 切分尾巴第二批：单子层开 manual_ink_fit 的页（2026-12-01）
 
-- **书层没有写 `cell_shrink.manual_ink_fit`**。下面这些页是用任务单 `params.cell_shrink.manual_ink_fit: true` 跑的，cv 0.9.4、code k13，单子在 `jobs/segtail2/`。
+- **更正（12-01 00:20 PST，CV0 定、GM2 核）**：已写进 031–060 **册层** `params.cell_shrink.manual_ink_fit: true`（中心库 rev 1938370），书层仍不写；这 30 册已出 v0.1，只标过期、不整册重跑。下文「为什么不写书层」照旧成立。
+- 第一批 st1（#19645–#19650）9 页从 row_segment 起、没带开关，没修到 ink-fit；这 9 页（040:8、041:83,128、046:111、051:32、054:1,28,178、057:127）都已在第二批同册单子的页里、从 row_segment 起带开关重跑，第二批标 main 时一并换掉。
+- 原写法：书层没有写 `cell_shrink.manual_ink_fit`。下面这些页是用任务单 `params.cell_shrink.manual_ink_fit: true` 跑的，cv 0.9.4、code k13，单子在 `jobs/segtail2/`。
 - 为什么不写书层：001–060 钉在 cv 0.9.2／0.9.4，书层一改，全书 cell_shrink 指纹变、整书判过期；已出 v0.1 的册不整册重跑（Sheldon 11-26）。
 - 效果（CV0 12-01 要的核对，切分线在本机 053 p76、p128 上验）：人定列 88 格里框宽超 300 的 68 格变 0，中位宽 349–369 → 207–229。只动带 `manual_cells` 标记的列（`_manual_fit_crop` 收紧 patch 和 bbox）。
 - **以后按书层重算这些页、或查过期时**：书层配置与这些页的产物不一致是有意的；要保留同样结果，单子里照样带这个参数，或届时（061+ 换新 cv 时）在册层写。
