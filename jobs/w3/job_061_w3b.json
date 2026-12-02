@@ -1,0 +1,25 @@
+{
+ "kind": "rerun",
+ "book": "061",
+ "cv": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 061 w3b：升 cv v0.10.15（019aed2），册层 rev 2010239 加 jiazhu_net_v3、grid_end_regrow 60、end_ink_rows 60、foreign_hold_nb 0.3；从 row_segment 起整册重跑；base w3；GUJI-749",
+ "output": {
+  "change": "qtw061-w3b",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62",
+ "base": "cv0.10.14-c77-g-252e0c-k13-qtw061-w3"
+}

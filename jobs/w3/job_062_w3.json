@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "062",
+ "cv": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 062 首跑 w3（061–065 波）：cv v0.10.15（019aed2）；册层 rev 2010239（jiazhu_net_v3、末字回长 60、foreign_hold_nb 0.3、open_set）＋语料钉 77/78 clean；整册从头；GUJI-749",
+ "output": {
+  "change": "qtw062-w3",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": null,
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62"
+}

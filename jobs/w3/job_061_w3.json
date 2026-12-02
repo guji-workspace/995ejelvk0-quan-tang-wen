@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "061",
+ "cv": "7759e3b52f6110693cf1924708456db3987d4329",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 061 首跑 w3（061 起新波）：cv v0.10.14（7759e3b）；册层与语料钉 rev 1943731（总号 77＝书库 v92＋底库 b35；open_set 开；page_map_expect false；键表见书仓 经验/2026-12-01-061钉v0.10.13键表.md）；整册从头；Book 令 12-01；GUJI-749",
+ "output": {
+  "change": "qtw061-w3",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": null,
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "7759e3b52f6110693cf1924708456db3987d4329"
+}

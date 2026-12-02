@@ -1,0 +1,25 @@
+{
+ "kind": "rerun",
+ "book": "061",
+ "cv": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62",
+ "pipeline": "keben_body_v2",
+ "pages": "49,72,87,149,165,172",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 061 w3c：切分线验收后钉 6 列（rev 2022629），只补跑 6 页，从 row_segment 起、force；base w3b-a5；cv v0.10.15；GUJI-749",
+ "output": {
+  "change": "qtw061-w3c",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62",
+ "base": "cv0.10.15-c77-g-252e0c-k13-qtw061-w3b-a5"
+}

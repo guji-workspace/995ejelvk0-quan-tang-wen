@@ -1,0 +1,25 @@
+{
+ "kind": "rerun",
+ "book": "061",
+ "cv": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62",
+ "pipeline": "keben_body_v2",
+ "pages": "149",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 061 w3d：149:1「并」框改宽（切分线 rev 2022774），只补跑 p149，从 row_segment 起、force；base w3c；cv v0.10.15；GUJI-749",
+ "output": {
+  "change": "qtw061-w3d",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62",
+ "base": "cv0.10.15-c77-g-252e0c-k13-qtw061-w3c"
+}
