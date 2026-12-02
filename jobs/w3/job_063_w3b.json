@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "063",
+ "cv": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62",
+ "pipeline": "keben_body_v2",
+ "pages": "35,87",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 063 补跑 w3b：切分线加钉 35,87 页（中心库 rev 2023596），row_segment 起，cv v0.10.15，带 force；GUJI-749",
+ "output": {
+  "change": "qtw063-w3b",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "019aed2a0916f5e33ecb3a8745b4bf0667e09e62"
+}
