@@ -7,9 +7,9 @@
  "force": true,
  "ws_glob": "995ejelvk0-*",
  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
- "why": "QTW 全唐文册 006 收尾批7 补跑：切分线 001–009 扫描批7 改钉（中心库 rev 2029862），第 24,120,131 页 row_segment 起，带 force；cv v0.7.104（6a6e4084，与现行 vj main 同版、不混版本，切分线本机试跑 pinlive 31/31 ok），运行覆盖 cv_version 0.7.104＋corpus 82（同 main）；base cv0.7.104-c82-g-640c04-k11-qtw006-vj1；001–060 整套收尾第 1 项；GUJI-749",
+ "why": "QTW 全唐文册 006 收尾批7 补跑：切分线 001–009 扫描批7 改钉（中心库 rev 2029862），第 24,120,131 页 row_segment 起，带 force；cv v0.7.104（6a6e4084，与现行 vj main 同版、不混版本，切分线本机试跑 pinlive 31/31 ok），运行覆盖 cv_version 0.7.104＋corpus 93（书库 v93＝v92 工作区文件＋底库 b27；main 用的 c82 的 Kanripo 格位表已被 v90/v91 改、执行机校验不过）；base cv0.7.104-c82-g-640c04-k11-qtw006-vj1；001–060 整套收尾第 1 项；GUJI-749",
  "output": {
-  "change": "qtw006-b7",
+  "change": "qtw006-b7b",
   "note": null,
   "pack": true
  },
@@ -60,6 +60,6 @@
  "no_reuse": true,
  "book_overrides": {
   "cv_version": "0.7.104",
-  "corpus": 82
+  "corpus": 93
  }
 }
