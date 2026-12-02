@@ -1,0 +1,65 @@
+{
+ "kind": "rerun",
+ "book": "001",
+ "cv": "6a6e4084bc6bf11e1c23405b6b1617e038317c25",
+ "pipeline": "keben_body_v2",
+ "pages": "74,161",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 001 收尾批7 补跑：切分线 001–009 扫描批7 改钉（中心库 rev 2029862），第 74,161 页 row_segment 起，带 force；cv v0.7.104（6a6e4084，与现行 vj main 同版、不混版本，切分线本机试跑 pinlive 31/31 ok），运行覆盖 cv_version 0.7.104＋corpus 84（同 main）；base cv0.7.104-c84-g-640c04-k11-qtw001-vj1；001–060 整套收尾第 1 项；GUJI-749",
+ "output": {
+  "change": "qtw001-b7",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {
+  "seed_admit": {
+   "group_flow_llm_model": "rulings",
+   "group_flow_vis": false,
+   "group_flow_llm_panel_groups": [],
+   "lane_lib_veto_pairs": [
+    "寇𡨥",
+    "奧奥",
+    "遙遥",
+    "皐臯",
+    "冑胄",
+    "冊𠕋",
+    "稟禀",
+    "污汚",
+    "并幷",
+    "祆祅",
+    "裨禆",
+    "汜氾",
+    "曡疊",
+    "㮣槩",
+    "場塲",
+    "望朢",
+    "襃裦",
+    "豎䜿",
+    "圯圮",
+    "冗宂",
+    "剿勦",
+    "協恊",
+    "柳栁",
+    "類𩔖"
+   ],
+   "group_flow_ref_alias": {
+    "間": "閒"
+   }
+  }
+ },
+ "checks": {},
+ "cv_ref": "6a6e4084bc6bf11e1c23405b6b1617e038317c25",
+ "base": "cv0.7.104-c84-g-640c04-k11-qtw001-vj1",
+ "no_reuse": true,
+ "book_overrides": {
+  "cv_version": "0.7.104",
+  "corpus": 84
+ }
+}
