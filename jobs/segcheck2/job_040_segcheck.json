@@ -1,0 +1,50 @@
+{
+ "kind": "command",
+ "book": "040",
+ "cv": "c4caa54d595b00370cc790a9f58f6c5e90776e92",
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 040 切分收口体检（只读，不出包）：取现行 main cv0.9.4-c83-g-252e0c-k13-qtw040-st2，暖缓存后跑 guji seg check --job；Sheldon 12-01 23:00 PST 定先把 001–060 做成整套，计划第 1 项；GUJI-749",
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn",
+  "GUJI_CODE_DRIFT": "warn"
+ },
+ "run": [
+  [
+   "products",
+   "pack",
+   "fetch",
+   "{book}",
+   "--label",
+   "cv0.9.4-c83-g-252e0c-k13-qtw040-st2",
+   "--force",
+   "-w",
+   "{ws}"
+  ],
+  [
+   "cache",
+   "warm",
+   "--book",
+   "{book}",
+   "--jobs",
+   "4",
+   "-w",
+   "{ws}"
+  ],
+  [
+   "seg",
+   "check",
+   "{book}",
+   "-w",
+   "{ws}",
+   "--job",
+   "--out",
+   "seg-check/{book}"
+  ]
+ ],
+ "output": {
+  "change": null,
+  "note": null,
+  "pack": false
+ }
+}
