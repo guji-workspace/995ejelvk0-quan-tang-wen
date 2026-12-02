@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "067",
+ "cv": "479bfefc8ab64e1187f8766cf9bea312ceb9b282",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 067 首跑 w4（066–070）：cv v0.10.17（479bfef）＋底库 b37；册层 rev 2023581（jiazhu_net_v3、末字回长 60、foreign_hold_nb 0.3、open_set）；corpus 78 clean；整册从头；GUJI-749",
+ "output": {
+  "change": "qtw067-w4",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": null,
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "479bfefc8ab64e1187f8766cf9bea312ceb9b282"
+}
