@@ -1,0 +1,23 @@
+{
+ "kind": "rerun",
+ "book": "090",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 090 首跑 fr（081–090）：cv v0.10.32＋manager v0.7.93＋底库 b37；册层由切分线 mk1027 写（cut_gate 七键、ink_trim false），书库 v97（grid6，含 e6500–e6538 整页重断）；整册从头；GUJI-749",
+ "output": {
+  "change": "qtw090-fr",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": null,
+  "to": null
+ },
+ "params": {},
+ "checks": {}
+}
