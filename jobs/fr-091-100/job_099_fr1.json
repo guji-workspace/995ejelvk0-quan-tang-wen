@@ -5,14 +5,14 @@
  "cv": "9d46a2b2b010f97dad9ba80f44f076d355086b66",
  "pipeline": "keben_body_v2",
  "pages": "all",
- "why": "QTW 全唐文册 099 首跑 fr1（061–120 复工）：书库 v97（n=78）、册层 cv v0.10.32、整册 force、base null；GUJI-749",
+ "why": "QTW 全唐文册 099 首跑 fr1（061–120 复工）：书库 v97＋底库 b37（corpus 79）、册层 cv v0.10.32、整册 force、base null；GUJI-749",
  "output": {
   "change": "qtw099-fr1",
   "note": null,
   "pack": true
  },
  "manager_min": "0.7.93",
- "db_rev": 2052720,
+ "db_rev": 2053277,
  "cv_ref": "v0.10.32",
  "steps": {
   "from": null,
