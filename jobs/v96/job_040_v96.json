@@ -1,0 +1,63 @@
+{
+ "kind": "rerun",
+ "book": "040",
+ "cv": "v0.9.4",
+ "pipeline": "keben_body_v2",
+ "pages": "8,9,18,28,40,44,49,50,59,60,61,62,64,67,68,117,118,137,138,139,140,183,184,186,187,188,195,196,197,198,199,200,201,202,203,204",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 040 书库 v96（grid5 sha 3803c4963b11，global 35／book 96）参照变化页补跑；row_segment 起，cv v0.9.4，force，base cv0.9.4-c83-g-a84863-k13-qtw040-b11；GUJI-749",
+ "output": {
+  "change": "qtw040-v96",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {
+  "seed_admit": {
+   "group_flow_llm_model": "rulings",
+   "group_flow_vis": false,
+   "group_flow_llm_panel_groups": [],
+   "lane_lib_veto_pairs": [
+    "寇𡨥",
+    "奧奥",
+    "遙遥",
+    "皐臯",
+    "冑胄",
+    "冊𠕋",
+    "稟禀",
+    "污汚",
+    "并幷",
+    "祆祅",
+    "裨禆",
+    "汜氾",
+    "曡疊",
+    "㮣槩",
+    "場塲",
+    "望朢",
+    "襃裦",
+    "豎䜿",
+    "圯圮",
+    "冗宂",
+    "剿勦",
+    "協恊",
+    "柳栁",
+    "類𩔖"
+   ],
+   "group_flow_ref_alias": {
+    "間": "閒"
+   },
+   "ruling_anchor_loose": true
+  },
+  "cell_shrink": {
+   "manual_ink_fit": true
+  }
+ },
+ "checks": {},
+ "base": "cv0.9.4-c83-g-a84863-k13-qtw040-b11"
+}
