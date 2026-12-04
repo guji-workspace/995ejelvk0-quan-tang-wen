@@ -1,0 +1,33 @@
+{
+ "kind": "rerun",
+ "book": "096",
+ "ws_glob": "995ejelvk0-*",
+ "cv": "9d46a2b2b010f97dad9ba80f44f076d355086b66",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "why": "QTW 全唐文册 096 首跑 fr1（061–120 复工）：书库 v97（n=78）、册层 cv v0.10.32、整册 force、base null；GUJI-749",
+ "output": {
+  "change": "qtw096-fr1",
+  "note": null,
+  "pack": true
+ },
+ "manager_min": "0.7.93",
+ "db_rev": 2052720,
+ "cv_ref": "v0.10.32",
+ "steps": {
+  "from": null,
+  "to": null
+ },
+ "force": true,
+ "no_reuse": true,
+ "book_overrides": {},
+ "pin_args": null,
+ "base": null,
+ "checks": {},
+ "env": {},
+ "params": null,
+ "compare_to": null,
+ "run": null,
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "manager_min_n": 7093
+}
