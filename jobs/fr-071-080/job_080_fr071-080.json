@@ -1,0 +1,25 @@
+{
+ "kind": "rerun",
+ "book": "080",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 080 整册首跑（061–120 复工）：cv v0.10.32（含 #2593）、manager ≥0.7.93、书库 v97（grid6，新钉子账 global 35／book 97）、册层 mk1027 统一写入；base 无，整册从头；GUJI-749",
+ "output": {
+  "change": "qtw080-fr",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": null,
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": null,
+ "manager_min": "0.7.93"
+}
