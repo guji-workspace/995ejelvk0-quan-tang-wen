@@ -1,0 +1,63 @@
+{
+ "kind": "rerun",
+ "book": "060",
+ "cv": "v0.9.4",
+ "pipeline": "keben_body_v2",
+ "pages": "3,4,37,38,75,76,87,88,89,90,95,96,104,105,124,125,128,129,130,134,135,170,171,176,177,190,191,192,193",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 060 折口勘误后补跑：书库 v94（grid3，guji-manager dev e9b61718 折口 e128–e368＋㴱）、钉子账 n=81、册 yaml corpus 81（中心库 rev 2041898）；参照变了的 29 页 row_segment 起，cv v0.9.4，force，base cv0.9.4-c80-g-a84863-k13-qtw060-fin6；回归通过后解冻；GUJI-749",
+ "output": {
+  "change": "qtw060-fold1",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {
+  "seed_admit": {
+   "group_flow_llm_model": "rulings",
+   "group_flow_vis": false,
+   "group_flow_llm_panel_groups": [],
+   "lane_lib_veto_pairs": [
+    "寇𡨥",
+    "奧奥",
+    "遙遥",
+    "皐臯",
+    "冑胄",
+    "冊𠕋",
+    "稟禀",
+    "污汚",
+    "并幷",
+    "祆祅",
+    "裨禆",
+    "汜氾",
+    "曡疊",
+    "㮣槩",
+    "場塲",
+    "望朢",
+    "襃裦",
+    "豎䜿",
+    "圯圮",
+    "冗宂",
+    "剿勦",
+    "協恊",
+    "柳栁",
+    "類𩔖"
+   ],
+   "group_flow_ref_alias": {
+    "間": "閒"
+   },
+   "ruling_anchor_loose": true
+  },
+  "cell_shrink": {
+   "manual_ink_fit": true
+  }
+ },
+ "checks": {},
+ "base": "cv0.9.4-c80-g-a84863-k13-qtw060-fin6"
+}
