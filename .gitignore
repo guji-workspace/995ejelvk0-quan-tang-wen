@@ -14,3 +14,7 @@ __pycache__/
 *.pyc
 # 本机耗时记录
 perf/
+
+# collect 取出的出单版产物包与收单报告：可再生，不进 git
+_packs/
+reports/
