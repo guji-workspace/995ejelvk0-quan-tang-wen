@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "111",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 111 首跑 fr（111–120）：cv v0.10.32（9d46a2b）＋manager 0.7.93；册层由切分线 mk1027 统一推（corpus 78/79，书库 v97）；整册从头；GUJI-749",
+ "output": {
+  "change": "qtw111-fr",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": null,
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "9d46a2b2b010f97dad9ba80f44f076d355086b66"
+}
