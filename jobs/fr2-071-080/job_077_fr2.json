@@ -1,0 +1,25 @@
+{
+ "kind": "rerun",
+ "book": "077",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "95",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 077 第2大步 2b 切分线钉列（rev 2174613）后按页补跑 p95；base fr 首跑包；GUJI-749",
+ "output": {
+  "change": "qtw077-fr2",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "9d46a2b2b010f97dad9ba80f44f076d355086b66",
+ "base": "cv0.10.32-c79-g-a84863-k13-qtw077-fr"
+}
