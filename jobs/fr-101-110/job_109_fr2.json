@@ -1,0 +1,25 @@
+{
+ "kind": "rerun",
+ "book": "109",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "47,79",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 109 切分线 12-05 钉子（中心库 rev 2167849）后按页补跑 p47,79；base cv0.10.32-c79-g-a84863-k13-qtw109-fr；GUJI-749",
+ "output": {
+  "change": "qtw109-fr2",
+  "note": null,
+  "pack": true
+ },
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "v0.10.32",
+ "base": "cv0.10.32-c79-g-a84863-k13-qtw109-fr",
+ "manager_min": "0.7.93"
+}
