@@ -1,0 +1,25 @@
+{
+ "kind": "rerun",
+ "book": "071",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "81,174",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 071 第2大步 2b：p81 vline_overrides 补跑（从 border_detect 起）、p174 钉列（rev 2172083）补跑；base fr2；GUJI-749",
+ "output": {
+  "change": "qtw071-fr3",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "border_detect",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "9d46a2b2b010f97dad9ba80f44f076d355086b66",
+ "base": "cv0.10.32-c80-g-248b37-k13-qtw071-fr2"
+}
