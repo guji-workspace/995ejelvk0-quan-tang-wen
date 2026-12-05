@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "088",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "52",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 088 p52 切分线重钉 3–6 列（R049，rev 2172905）后补跑：row_segment 起，cv v0.10.32，base 已标 main 的 frp 包；GUJI-749",
+ "output": {
+  "change": "qtw088-frp2",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "cv0.10.32-c79-g-248b37-k13-qtw088-frp"
+}
