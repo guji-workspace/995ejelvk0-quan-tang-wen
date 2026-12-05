@@ -1,0 +1,33 @@
+{
+ "kind": "rerun",
+ "book": "098",
+ "ws_glob": "995ejelvk0-*",
+ "cv": "9d46a2b2b010f97dad9ba80f44f076d355086b66",
+ "pipeline": "keben_body_v2",
+ "pages": "85",
+ "why": "QTW 全唐文册 098 切分钉子补跑 p85（切分线钉子 rev 2172035，12-05 第二批），从 row_segment 起，base cv0.10.32-c79-g-248b37-k13-qtw098-fr2；GUJI-749",
+ "output": {
+  "change": "qtw098-fr3",
+  "note": null,
+  "pack": true
+ },
+ "manager_min": "0.7.93",
+ "db_rev": 2172035,
+ "cv_ref": "v0.10.32",
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "force": true,
+ "no_reuse": true,
+ "book_overrides": {},
+ "pin_args": null,
+ "base": "cv0.10.32-c79-g-248b37-k13-qtw098-fr2",
+ "checks": {},
+ "env": {},
+ "params": null,
+ "compare_to": null,
+ "run": null,
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "manager_min_n": 7093
+}
