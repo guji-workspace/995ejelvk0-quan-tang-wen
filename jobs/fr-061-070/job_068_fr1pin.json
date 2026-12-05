@@ -1,0 +1,17 @@
+{
+ "kind": "rerun",
+ "book": "068",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "107,124,186",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 068 切分小步钉列补跑（切分线 12-05 钉子 rev 2167849，清单 QTW/钉-061-120-1205/README.md）；row_segment 起、force，base cv0.10.32-c80-g-a84863-k13-qtw068-fr1；061–070 线；GUJI-749",
+ "output": {"change": "qtw068-fr1pin", "note": null, "pack": true},
+ "env": {},
+ "steps": {"from": "row_segment", "to": null},
+ "params": {},
+ "checks": {},
+ "base": "cv0.10.32-c80-g-a84863-k13-qtw068-fr1"
+}
