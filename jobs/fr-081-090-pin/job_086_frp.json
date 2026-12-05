@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "086",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "32",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 086 切分线钉子（rev 2167849）后按页补跑：p32 从 row_segment 起，cv v0.10.32，base fr 包（已标 main）；GUJI-749",
+ "output": {
+  "change": "qtw086-frp",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "cv0.10.32-c79-g-a84863-k13-qtw086-fr"
+}
