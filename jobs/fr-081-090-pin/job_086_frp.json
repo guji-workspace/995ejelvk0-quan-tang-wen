@@ -7,7 +7,7 @@
  "force": true,
  "ws_glob": "995ejelvk0-*",
  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
- "why": "QTW 全唐文册 086 切分线钉子（rev 2167849）后按页补跑：p32 从 row_segment 起，cv v0.10.32，base fr 包（已标 main）；GUJI-749",
+ "why": "QTW 全唐文册 086 切分线钉子（rev 2167849）后按页补跑：p32 从 border_detect 起（vline_overrides 要 border_detect 才生效），cv v0.10.32，base fr 包（已标 main）；GUJI-749",
  "output": {
   "change": "qtw086-frp",
   "note": null,
@@ -15,7 +15,7 @@
  },
  "env": {},
  "steps": {
-  "from": "row_segment",
+  "from": "border_detect",
   "to": null
  },
  "params": {},
