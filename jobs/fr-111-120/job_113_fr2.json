@@ -1,0 +1,25 @@
+{
+ "kind": "rerun",
+ "book": "113",
+ "cv": "v0.10.32",
+ "pipeline": "keben_body_v2",
+ "pages": "125",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 113 第2大步 2b 切分钉列（111–120 线 28 列，中心库 rev 2167758）后按页补跑 p125；base fr 包；GUJI-749",
+ "output": {
+  "change": "qtw113-fr2",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "cv_ref": "9d46a2b2b010f97dad9ba80f44f076d355086b66",
+ "base": "cv0.10.32-c79-g-a84863-k13-qtw113-fr"
+}
