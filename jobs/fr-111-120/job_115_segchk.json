@@ -1,0 +1,56 @@
+{
+ "kind": "command",
+ "book": "115",
+ "cv": "9d46a2b2b010f97dad9ba80f44f076d355086b66",
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 115 首跑包 cv0.10.32-c79-g-a84863-k13-qtw115-fr 切分体检（只读，不出包）：先清错位列图缓存（cache verify --fix）再 warm，再 seg check --job；看新包自身结构列；GUJI-749",
+ "env": {},
+ "run": [
+  [
+   "products",
+   "pack",
+   "fetch",
+   "{book}",
+   "--label",
+   "cv0.10.32-c79-g-a84863-k13-qtw115-fr",
+   "--force",
+   "-w",
+   "{ws}"
+  ],
+  [
+   "cache",
+   "verify",
+   "--book",
+   "{book}",
+   "--fix",
+   "-w",
+   "{ws}"
+  ],
+  [
+   "cache",
+   "warm",
+   "--book",
+   "{book}",
+   "--jobs",
+   "4",
+   "-w",
+   "{ws}"
+  ],
+  [
+   "seg",
+   "check",
+   "{book}",
+   "-w",
+   "{ws}",
+   "--job",
+   "--out",
+   "seg-check/{book}"
+  ]
+ ],
+ "output": {
+  "change": null,
+  "note": null,
+  "pack": false
+ }
+}
