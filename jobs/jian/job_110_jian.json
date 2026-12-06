@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "110",
+ "cv": "8116735baec4d7efe0b55f3862766292c833f728",
+ "pipeline": "keben_body_v2",
+ "pages": "25,36,79,120,125",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 110 簡/𥳑 裁定补写（qtw-101-110-jian-1205b，rev 2184037，补 machine 字段）后从 char_decide 起按页补跑；base main cv0.10.32-c79-g-7479f2-k13-qtw110-g18；GUJI-749",
+ "output": {
+  "change": "qtw110-jian",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "char_decide",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.32-c79-g-7479f2-k13-qtw110-g18"
+}
