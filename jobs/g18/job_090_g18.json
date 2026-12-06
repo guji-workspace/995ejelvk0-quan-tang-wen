@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "090",
+ "cv": "9d46a2b2b010f97dad9ba80f44f076d355086b66",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 090 第2大步 2c/2d 合轮：字形库 g18（2c 入库 270 格，rev 2177783；撤 059:153:4:20 巾刻例，Sheldon 12-05 定也）＋簡/𥳑 裁定＋3b（Sheldon 确认）后从 glyph_match 起补跑；base main cv0.10.32-c79-g-248b37-k13-qtw090-frp；GUJI-749",
+ "output": {
+  "change": "qtw090-g18",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "glyph_match",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.32-c79-g-248b37-k13-qtw090-frp"
+}
