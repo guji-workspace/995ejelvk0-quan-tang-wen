@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "120",
+ "cv": "8116735baec4d7efe0b55f3862766292c833f728",
+ "pipeline": "keben_body_v2",
+ "pages": "53,115",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 120 千干 153 格 ctx-m1 子类A 看图裁定（GM3 批 llm-vis-20261206-GM3-qiangan151，rev 2185386）后从 char_decide 按页补跑；base main cv0.10.32-c79-g-7479f2-k13-qtw120-g18；GUJI-749",
+ "output": {
+  "change": "qtw120-qg",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "char_decide",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.32-c79-g-7479f2-k13-qtw120-g18"
+}
