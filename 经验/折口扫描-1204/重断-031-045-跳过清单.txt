@@ -1,0 +1,36 @@
+037	[150, 151, 152, 153, 154, 155, 156, 157]	exit1	,p)] for p in P]; nxt=pins[(V,P[-1]+1)]
+                                        ~~~~^^^^^^^^^^^^^
+KeyError: ('037', 158)
+037	[188]	exit2	ratio 0.953 I 171 R 173
+UNSAFE blank-line breaks not at cuts 1
+039	[65, 66, 67, 68]	exit2	ratio 0.986 I 723 R 723
+UNSAFE blank-line breaks not at cuts 1
+039	[72]	exit2	ratio 0.981 I 160 R 160
+UNSAFE blank-line breaks not at cuts 1
+039	[86, 87, 88]	exit2	ratio 0.984 I 481 R 480
+UNSAFE blank-line breaks not at cuts 1
+039	[94, 95, 96]	exit2	ratio 0.98 I 512 R 512
+UNSAFE blank-line breaks not at cuts 2
+039	[104, 105, 106, 107, 108, 109, 110]	exit2	ratio 0.981 I 1183 R 1181
+UNSAFE blank-line breaks not at cuts 1
+039	[114, 115, 116, 117, 118]	exit1	txt.index(f'⟦pb:{nxt}⟧')
+                                       ~~~~~~~~~^^^^^^^^^^^^^^^
+ValueError: substring not found
+040	[196, 197, 198, 199, 200, 201, 202, 203, 204]	exit2	ratio 0.973 I 1344 R 1339
+UNSAFE blank-line breaks not at cuts 1
+041	[64]	exit2	ratio 0.958 I 167 R 167
+UNSAFE blank-line breaks not at cuts 1
+041	[106, 107, 108]	exit2	ratio 0.981 I 493 R 492
+UNSAFE blank-line breaks not at cuts 1
+041	[110, 111, 112, 113, 114, 115, 116, 117]	exit2	ratio 0.97 I 995 R 994
+UNSAFE blank-line breaks not at cuts 1
+041	[130, 131, 132, 133, 134]	exit2	ratio 0.981 I 874 R 871
+UNSAFE blank-line breaks not at cuts 2
+042	[85]	exit2	ratio 0.958 I 169 R 167
+UNSAFE blank-line breaks not at cuts 1
+043	[140]	exit1	ratio 0.966 I 164 R 159
+NOMAP 140 76
+044	[73]	exit1	V,p)] for p in P]; nxt=pins[(V,P[-1]+1)]
+                                        ~~~~^^^^^^^^^^^^^
+KeyError: ('044', 74)
+036	[22]	ratio 0.833（低于0.9，未写）
