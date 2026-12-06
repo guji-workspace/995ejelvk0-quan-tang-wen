@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "032",
+ "cv": "c4caa54d595b00370cc790a9f58f6c5e90776e92",
+ "pipeline": "keben_body_v2",
+ "pages": "87,88,117,118",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 032 批C 折口勘误（e9000–e9136 中批C 14 界，书库 v99 grid7，rev 2187986，corpus 83）参照变化页按页补跑；第 87,88,117,118 页 row_segment 起，force；base main cv0.9.4-c82-g-a84863-k13-qtw032-v96；GUJI-749",
+ "output": {
+  "change": "qtw032-v99",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.9.4-c82-g-a84863-k13-qtw032-v96"
+}
