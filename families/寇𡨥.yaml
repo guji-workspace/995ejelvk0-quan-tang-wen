@@ -1,0 +1,14 @@
+# 寇／𡨥／冠 刻形字族（全唐文）。Sheldon 11-26/27：按刻形分，宼 并入 𡨥；冠 是对照类（库 same＋整理本一致，不是人裁）。
+name: 寇𡨥
+chars: [寇, 𡨥]            # CV4 12-04：准入范围＝寇／𡨥 两成员组；冠只作「他」类陪衬（非人裁）
+merge: {宼: 𡨥}
+abstain: []
+min_train: 8
+# 他类：库 same＋整理本一致、且不是本族字的格（12-03 分类器取法：outsiders 1054 格，见 ai-team domain/CV/QTW/kou-family-1203/kou_family.spec.json）
+outsiders: {chars: [冠, 宏, 宅, 完, 定, 窺, 翹, 先, 憲, 塞, 宗, 冗, 宣, 官, 害, 容, 宇], per_char: 60, exclude_family: true}
+cand_score: 0.93
+fold: volume_mod_5
+p_min: 0.98
+sim_model: a6afa658f5f4
+sim_model_path: models/glyph_sim_qtw_v2/model.pt
+norm_stroke: 0     # 训练时 normalize_patch 不传 stroke_width（同 kou_family_model.json 的 norm_stroke: null）
