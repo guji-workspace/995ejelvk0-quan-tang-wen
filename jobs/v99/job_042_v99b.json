@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "042",
+ "cv": "c4caa54d595b00370cc790a9f58f6c5e90776e92",
+ "pipeline": "keben_body_v2",
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "env": {},
+ "params": null,
+ "checks": {},
+ "pages": "37",
+ "force": true,
+ "base": "cv0.9.4-c82-g-a84863-k13-qtw042-v96",
+ "steps": {
+  "from": "border_detect",
+  "to": null
+ },
+ "output": {
+  "change": "qtw042-v99b",
+  "note": null,
+  "pack": true
+ },
+ "why": "QTW 全唐文册 042 批C 折口勘误（书库 v99 grid7，rev 2187986）＋切分线批C vline 覆盖（rev 2188500）按页补跑；第 37 页 border_detect 起，force；取代 v99 单（row_segment 起，未含 vline）；base main cv0.9.4-c82-g-a84863-k13-qtw042-v96；GUJI-749"
+}
