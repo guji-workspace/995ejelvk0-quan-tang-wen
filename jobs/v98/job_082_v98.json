@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "082",
+ "cv": "daa937200e378320e1b9b3d0c8bf6da4af370afc",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 082 出 v0.1 前整批重切：书库 v98（折口/行偏移勘误 e9000–e9136，rev 2187626）＋切分线页钉（098p104/100p117/102p236）＋cv 0.10.35 新缺省（column_band #2690、cell_shrink own_ink_trim），从 column_band 起全册补跑；base main cv0.10.35-c80-g-13cb83-k13-qtw082-u35；GUJI-749",
+ "output": {
+  "change": "qtw082-v98",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "column_band",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.35-c80-g-13cb83-k13-qtw082-u35"
+}
