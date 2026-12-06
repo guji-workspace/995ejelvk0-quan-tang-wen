@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "109",
+ "cv": "daa937200e378320e1b9b3d0c8bf6da4af370afc",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 109 统一升 cv 0.10.35＋manager 0.7.105（协调者 12-06 11:51Z 定；consensus_as_unsure／coord_consensus_not_same 缺省开，册 yaml 改钉 rev 2186999，b38 不变）后从 context_decide 起全册补跑；base main cv0.10.34-c80-g-13cb83-k13-qtw109-qg；GUJI-749",
+ "output": {
+  "change": "qtw109-u35",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "context_decide",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.34-c80-g-13cb83-k13-qtw109-qg"
+}
