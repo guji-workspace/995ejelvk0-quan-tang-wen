@@ -346,6 +346,13 @@ def stage_register(a, spec):
     ws, work, droot = paths(a, spec)
     dst = f'{droot}/config/groups'
     new_clf = f'{work}/pair_clf.new.json'; old_clf = f'{dst}/pair_clf.json'
+    if os.path.exists(new_clf) and os.path.exists(old_clf):   # 合并：以中心库现行文件为底，只换本族的对（新文件只含本族对，直接替换会丢掉别的对，12-06 总览发现）
+        o = json.load(open(old_clf)); n = json.load(open(new_clf)); m = json.loads(json.dumps(o)); m['version'] = o['version'] + 1
+        m['snapshot'] = f"{o.get('snapshot', '')}+{spec['name']}{datetime.date.today():%m%d}"
+        for k, v in n['pairs'].items():
+            if v['tier'] != 0 and min(sum(1 for _ in v.get('n', [])), 2) and min(v.get('n', [0, 0])) >= spec.get('min_pair_n', 2): m['pairs'][k] = v
+        json.dump(m, open(f'{work}/pair_clf.merged.json', 'w'), ensure_ascii=False); new_clf = f'{work}/pair_clf.merged.json'
+        print('合并版', len(o['pairs']), '→', len(m['pairs']), '对，写 pair_clf.merged.json')
     if os.path.exists(new_clf) and os.path.exists(old_clf) and not a.force:
         o = json.load(open(old_clf))['pairs']; n = json.load(open(new_clf))['pairs']; rank = lambda t: -1 if t == 'context' else int(t)
         bad = [k for k in n if k in o and rank(n[k]['tier']) < rank(o[k]['tier'])]
