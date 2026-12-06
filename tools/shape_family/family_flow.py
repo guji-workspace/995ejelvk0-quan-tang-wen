@@ -6,6 +6,8 @@
 
 阶段（每步幂等、产物都在 --work 下，下一步只读上一步的文件）：
   gold      找数据：从事件日志取人裁标签（level=human，或 H- 批的旧事件），后写覆盖先写，u 解析成现行格号 → gold.json、gold_report.md
+  scan      全书挖候选：产物里放的字或前3候选含本族字的格 → cands.tsv
+  cluster   候选聚类出标注页材料 items.json（每类问一次是哪个字）
   crops     裁字块＋嵌入：原图按 cell_shrink 的 bbox_page 裁（x 镜像），normalize_patch，相似度 CNN 嵌入 → cells.npz、emb.npz
   outsiders 组外陪衬：字形库里的非本族字 patch → 嵌入，进 emb_out.npz（不用拉原图）
   cluster   聚类标注页材料：对待标格（现行 5a 判法与 gold 不一致、或未标）kmeans，出 clusters.json＋每类样例图（人点一次一类）
@@ -79,16 +81,16 @@ def stage_gold(a, spec):
 
 
 # ───────────── crops + embed ─────────────
-def stage_crops(a, spec):
+def crop_keys(a, spec, keys, tag):
+    """按格号裁字块：原图＋cell_shrink bbox_page（x 镜像）→ normalize_patch → work/<tag>.npz，png 存 work/png。"""
     ws, work, droot = paths(a, spec)
     os.environ['GUJI_WORKSPACE'] = ws
-    gold = json.load(open(f'{work}/gold.json'))
     from guji_manager._cv import load_book, sources as S
     from guji_manager.cli_source import _src, _locate
     from open_guji_cv.clustering.normalize import normalize_patch
     from PIL import Image
     byv = collections.defaultdict(lambda: collections.defaultdict(list))
-    for k in gold:
+    for k in keys:
         v, pg = k.split(':')[:2]; byv[v][int(pg)].append(k)
     src = _src(); ids, bits = [], []; os.makedirs(f'{work}/png', exist_ok=True)
     for v, pages in sorted(byv.items()):
@@ -114,8 +116,67 @@ def stage_crops(a, spec):
             try: book.raw_path(pg).unlink()
             except Exception: pass
         print(v, len(ids), flush=True)
-    np.savez_compressed(f'{work}/cells.npz', ids=np.array(ids), bits=np.packbits(np.stack(bits).astype(bool), axis=1))
-    embed(work, 'cells.npz', 'emb.npz', a.cv)
+    np.savez_compressed(f'{work}/{tag}.npz', ids=np.array(ids), bits=np.packbits(np.stack(bits).astype(bool), axis=1))
+    embed(work, f'{tag}.npz', f'emb_{tag}.npz' if tag != 'cells' else 'emb.npz', a.cv)
+
+
+def stage_crops(a, spec):
+    ws, work, droot = paths(a, spec)
+    crop_keys(a, spec, list(json.load(open(f'{work}/gold.json'))), 'cells')
+
+
+def stage_scan(a, spec):
+    """全书挖候选：产物里 seed_admit 放的字、或 glyph_match 前 3 候选含本族字的格（不含已在 gold 的）→ cands.tsv。
+    读 products/<册>/（`guji pipeline products pack fetch <册>` 取到的主包）。"""
+    ws, work, droot = paths(a, spec)
+    F = set(spec['chars']); gold = json.load(open(f'{work}/gold.json')) if os.path.exists(f'{work}/gold.json') else {}
+    rows = []
+    for vd in sorted(glob.glob(f'{ws}/products/[0-9][0-9][0-9]')):
+        v = os.path.basename(vd); sa = {}
+        for f in glob.glob(f'{vd}/seed_admit/p*.json'):
+            for col in json.load(open(f))['seed_admit']['columns']:
+                for c in col['chars']: sa[c['id']] = c
+        for f in glob.glob(f'{vd}/glyph_match/p*.json'):
+            for col in json.load(open(f))['glyph_match']['columns']:
+                for c in col['chars']:
+                    cs = c.get('candidates', [])[:3]; cur = (sa.get(c['id']) or {}).get('char') or c.get('char')
+                    th = spec.get('cand_score', 0.93)
+                    if cur in F or (cs and cs[0][0] in F) or any(x in F and sc >= th for x, sc in cs):
+                        rows.append((c['id'], cur or '', ' '.join(f'{x}:{s:.2f}' for x, s in cs), (sa.get(c['id']) or {}).get('admit', ''), gold.get(c['id'], {}).get('char', '')))
+    rows.sort()
+    with open(f'{work}/cands.tsv', 'w') as f:
+        f.write('格\t现判\t前3候选\t放行\t金标\n'); [f.write('\t'.join(map(str, r)) + '\n') for r in rows]
+    new = [r for r in rows if not r[4]]
+    print('候选', len(rows), '其中无金标', len(new), '→', f'{work}/cands.tsv')
+
+
+def stage_cluster(a, spec):
+    """无金标候选格 → 嵌入 → kmeans(k≈n/12) → 每类 8 典型＋4 离群 → items.json（页型 pair_whitelist，每类自带选项＝本族字＋混杂＋都不是）。
+    预选 pre＝最近金标类心的字。再用 `guji review-pages build pair_whitelist --items items.json --book 995ejelvk0 --out page.html` 出页。"""
+    ws, work, droot = paths(a, spec)
+    from sklearn.cluster import KMeans
+    gold = json.load(open(f'{work}/gold.json'))
+    keys = [l.split('\t')[0] for l in open(f'{work}/cands.tsv').read().splitlines()[1:] if l.split('\t')[4] == '']
+    if not os.path.exists(f'{work}/emb_cands.npz'): crop_keys(a, spec, keys, 'cands')
+    z = np.load(f'{work}/emb_cands.npz'); ids = [str(i) for i in z['ids']]; E = z['E']
+    g = np.load(f'{work}/emb.npz'); gid = [str(i) for i in g['ids']]; GE = g['E']
+    cent = {c: GE[[i for i, k in enumerate(gid) if gold[k]['char'] == c]].mean(0) for c in set(v['char'] for v in gold.values())}
+    k = max(2, round(len(ids) / 12)); km = KMeans(k, n_init=10, random_state=0).fit(E)
+    opts = list(spec['chars']) + ['混杂（要拆）', '都不是本族字', '看不清']
+    items = []
+    for ci in range(k):
+        m = np.where(km.labels_ == ci)[0]
+        if len(m) == 0: continue
+        d = np.linalg.norm(E[m] - km.cluster_centers_[ci], axis=1); o = np.argsort(d)
+        pick = list(o[:8]) + list(o[-4:][::-1]) if len(o) > 12 else list(o)
+        near = max(cent, key=lambda c: float(km.cluster_centers_[ci] @ cent[c]) / (np.linalg.norm(cent[c]) * np.linalg.norm(km.cluster_centers_[ci]) + 1e-9))
+        tiles = [[ids[m[j]], f'{work}/png/{ids[m[j]].replace(":", "_")}.png', ('典型' if n < 8 else '离群') + ' ' + ids[m[j]]] for n, j in enumerate(pick)]
+        items.append({'key': f'类{ci + 1:02d}', 'label': f'类{ci + 1:02d}（{len(m)} 格）', 'n': int(len(m)), 'pre': near if near in spec['chars'] else None,
+                      'hint': '这一类是哪个字？前 8 个是典型、后 4 个是离群（离群混进别字就选「混杂」）', 'options': opts, 'tiles': tiles})
+    json.dump(items, open(f'{work}/items.json', 'w'), ensure_ascii=False)
+    json.dump({it['key']: [t[0] for t in it['tiles']] for it in items}, open(f'{work}/clusters_shown.json', 'w'), ensure_ascii=False)
+    json.dump({ids[i]: f'类{km.labels_[i] + 1:02d}' for i in range(len(ids))}, open(f'{work}/cl_map.json', 'w'), ensure_ascii=False)
+    print('聚类', len(items), '类，候选', len(ids), '→ items.json、cl_map.json')
 
 
 def embed(work, src, dst, cvroot):
@@ -251,7 +312,7 @@ def stage_register(a, spec):
     print(f'下一步（人手/总览）：cd {ws} && guji db pull --force -w . && guji db push --dry-run -w . --only config/groups/{spec["name"]} ... 确认只增不删后推，推后再 dry-run 读回 0 改动')
 
 
-STAGES = {'gold': stage_gold, 'crops': stage_crops, 'outsiders': stage_outsiders, 'train': stage_train, 'clf': stage_clf, 'report': stage_report, 'emit': stage_emit, 'register': stage_register}
+STAGES = {'gold': stage_gold, 'scan': stage_scan, 'cluster': stage_cluster, 'crops': stage_crops, 'outsiders': stage_outsiders, 'train': stage_train, 'clf': stage_clf, 'report': stage_report, 'emit': stage_emit, 'register': stage_register}
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
