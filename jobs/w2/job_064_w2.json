@@ -1,13 +1,13 @@
 {
  "kind": "rerun",
  "book": "064",
- "cv": "daa937200e378320e1b9b3d0c8bf6da4af370afc",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
  "pipeline": "keben_body_v2",
  "pages": "all",
  "force": true,
  "ws_glob": "995ejelvk0-*",
  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
- "why": "QTW 全唐文册 064 出 v0.1 前第二遍：pair_clf v8（rev 2190727）＋首次进库字头 38 格人裁（H-qtw-first-head-1206），全册 glyph_match 起补跑；base v98 包 cv0.10.35-c81-g-13cb83-k13-qtw064-v98；GUJI-749",
+ "why": "QTW 全唐文册 064 出 v0.1 前第二遍（升 cv 0.10.36：seal_detect.stain_fit 缺省 false，#2708）：pair_clf v8（rev 2190727）＋首次进库字头 38 格人裁（H-qtw-first-head-1206），全册 seal_detect 起补跑；base v98 包 cv0.10.35-c81-g-13cb83-k13-qtw064-v98；GUJI-749",
  "output": {
   "change": "qtw064-w2",
   "note": null,
@@ -15,7 +15,7 @@
  },
  "env": {},
  "steps": {
-  "from": "glyph_match",
+  "from": "seal_detect",
   "to": null
  },
  "params": null,
