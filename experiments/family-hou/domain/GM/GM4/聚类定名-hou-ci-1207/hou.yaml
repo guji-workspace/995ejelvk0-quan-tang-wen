@@ -1,0 +1,11 @@
+# 候侯俟𠋫 刻形字族（全唐文，12-07 聚类定名）。𠋫 样本少，先作弃权类。
+name: hou
+chars: [候, 侯, 俟, 𠋫]
+abstain: [𠋫]
+min_train: 8
+outsiders: {chars: [假, 便, 伏, 保, 使, 倏, 俁, 係, 俗, 佚], per_char: 12, exclude_family: true}
+cand_score: 0.93
+sim_model: a6afa658f5f4
+sim_model_path: models/glyph_sim_qtw_v2/model.pt
+pair_clf_context: [己已, 已巳, 己巳, 日曰, 千干, 天夭]
+cluster_max_tiles: 12

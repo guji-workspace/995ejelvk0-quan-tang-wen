@@ -1,0 +1,11 @@
+# 刺剌 刻形字族（全唐文，12-07 聚类定名）。剌 样本稀缺，不足则弃权。
+name: ci
+chars: [刺, 剌]
+abstain: []
+min_train: 8
+outsiders: {chars: [利, 剃, 制, 刹, 割, 剥, 别, 刊, 刖, 判], per_char: 12, exclude_family: true}
+cand_score: 0.93
+sim_model: a6afa658f5f4
+sim_model_path: models/glyph_sim_qtw_v2/model.pt
+pair_clf_context: [己已, 已巳, 己巳, 日曰, 千干, 天夭]
+cluster_max_tiles: 12
