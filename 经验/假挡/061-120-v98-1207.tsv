@@ -1,0 +1,59 @@
+列号	seg check 标项	切分线结论	图
+062:37:6	回退：需钉子：对位串错(split) OOOOOOOOObbn 14aA1	真错：「銘」下單行小字「并序」被切成夹注 a／b（b 半空格）→ 钉成两个單行小注（jiazhu_solo）	colv 列图（切分线本机）
+064:123:9	premain FEWER	切分无误	colv 列图（切分线本机）
+068:54:5	premain FEWER	切分无误	colv 列图（切分线本机）
+068:82:2	premain FEWER	切分无误	colv 列图（切分线本机）
+074:20:4	premain FEWER	真错：「黃」劈成两格（上半认作「伊」）→ 钉并格	colv 列图（切分线本机）
+075:108:9	premain INK_BLANK	真错：卷末印记 5 格切成字格 → 钉记空	colv 列图（切分线本机）
+080:55:8	回退：需钉子：字块格高离群 格7 高 328＝1.72×中位 191	切分无误（末字「件」下窄条空格是碎墨，已记空）	colv 列图（切分线本机）
+080:55:8	premain TALL	切分无误（末字「件」下窄条空格是碎墨，已记空）	colv 列图（切分线本机）
+081:89:8	premain FEWER	小错：夹注末「齊」为單行小字记成大字 → 钉 jiazhu_solo	colv 列图（切分线本机）
+082:145:1	回退：需钉子：对位串错(split) OOOOOOOOOOOOOOObbbn 20bCLIP 20aCLIP 19CLIP 20aBLEED 20bBLEED 21aA1	真错：「銘」下單行小字「有序」被切成夹注 a／b（b 半空格）→ 钉成两个單行小注	colv 列图（切分线本机）
+085:58:6	premain FEWER	切分无误	colv 列图（切分线本机）
+086:79:9	premain FEWER	切分无误	colv 列图（切分线本机）
+089:67:7	回退：需钉子：对位串错(pair) NNnNNNNnnnNNNNNNNNNnN 9CLIP 8MERGED 4CLIP 3CLIP 字块格高离群 格8 高 515＝2.88×中位 179 8BLEED 3A6 8A6 9A6 10A3	真错：列上半「命京」「監護喪」等格错位并格（格高离群）→ 按墨位整列重排 22 格	colv 列图（切分线本机）
+089:67:7	premain TALL	真错：列上半「命京」「監護喪」等格错位并格（格高离群）→ 按墨位整列重排 22 格	colv 列图（切分线本机）
+090:61:8	premain FEWER	切分无误（末「且」为單行夹注）	colv 列图（切分线本机）
+091:90:9	回退：需钉子：对位串错(pair) nnnN 20CLIP	真错：卷末印记切成字格（末格还被对上「三」）→ 钉记空	colv 列图（切分线本机）
+091:95:2	回退：需钉子：9bCLIP 9aCLIP 18CLIP 对位串错(pair) NNNnnnnnnnnnn 8A6 10A6 9aA6	真错：撰者名下印记切成字格 → 钉记空	colv 列图（切分线本机）
+092:14:2	premain FEWER	真错：列首版框条记成字格、「燕」劈成两格 → 钉首格空、并格	colv 列图（切分线本机）
+092:171:7	premain FEWER	切分无误	colv 列图（切分线本机）
+092:65:8	premain FEWER	切分无误	colv 列图（切分线本机）
+094:125:8	premain FEWER	切分无误	colv 列图（切分线本机）
+094:82:8	premain FEWER	切分无误	colv 列图（切分线本机）
+094:86:2	premain FEWER	切分无误	colv 列图（切分线本机）
+094:95:8	premain FEWER	小错：篇次小字「其一」双行记成一个大字格 → 钉夹注 a／b	colv 列图（切分线本机）
+098:165:8	premain FEWER	切分无误	colv 列图（切分线本机）
+098:57:9	premain FEWER	切分无误	colv 列图（切分线本机）
+099:63:8	premain FEWER	切分无误	colv 列图（切分线本机）
+100:166:5	回退：需钉子：对位串错(split) OOOOOOOBOOOOOOObbbn 20bCLIP 20aCLIP	真错：「銘」下单行小字「并序」切成夹注 a／b（b 半空）→ 钉两个单行小注	colv 列图（切分线本机）
+100:116:3	premain FEWER	切分无误	colv 列图（切分线本机）
+100:147:8	premain FEWER	切分无误	colv 列图（切分线本机）
+102:129:7	premain FEWER	切分无误（「闕」单行小字已是夹注 a）	colv 列图（切分线本机）
+102:238:1	premain FEWER	切分无误	colv 列图（切分线本机）
+103:106:2	premain FEWER	切分无误	colv 列图（切分线本机）
+104:106:1	premain FEWER	切分无误	colv 列图（切分线本机）
+104:179:7	premain FEWER	切分无误	colv 列图（切分线本机）
+104:196:2	premain FEWER	切分无误	colv 列图（切分线本机）
+105:54:2	premain FEWER	切分无误	colv 列图（切分线本机）
+105:54:8	premain FEWER	切分无误	colv 列图（切分线本机）
+105:60:1	premain FEWER	切分无误	colv 列图（切分线本机）
+105:62:2	premain FEWER	切分无误	colv 列图（切分线本机）
+105:99:8	premain FEWER	切分无误	colv 列图（切分线本机）
+108:142:9	回退：需钉子：对位串错(pair) nnnn 20BLEED	真错：卷末印记切成字格 → 钉记空	colv 列图（切分线本机）
+108:142:8	premain FEWER	真错：卷末印记切成夹注格 → 钉记空	colv 列图（切分线本机）
+108:142:9	premain FEWER	真错：卷末印记切成字格 → 钉记空	colv 列图（切分线本机）
+110:150:9	premain INK_BLANK	真错：列首版框条与卷末印记切成字格 → 钉记空	colv 列图（切分线本机）
+111:141:9	premain FEWER	切分无误	colv 列图（切分线本机）
+111:143:9	premain FEWER	切分无误	colv 列图（切分线本机）
+111:35:5	premain FEWER	小错：夹注末单出「及」，b 半空格 → 钉记空	colv 列图（切分线本机）
+112:156:1	premain FEWER	切分无误	colv 列图（切分线本机）
+112:63:7	premain FEWER	切分无误	colv 列图（切分线本机）
+114:105:7	premain FEWER	切分无误	colv 列图（切分线本机）
+115:107:9	premain FEWER	切分无误	colv 列图（切分线本机）
+115:111:9	premain FEWER	切分无误	colv 列图（切分线本机）
+115:134:3	premain FEWER	小错：夹注末单出「累」，b 半空格 → 钉记空	colv 列图（切分线本机）
+115:19:9	premain FEWER	切分无误	colv 列图（切分线本机）
+117:121:8	premain FEWER	切分无误	colv 列图（切分线本机）
+117:182:8	premain FEWER	真错：卷末印记切成字格 → 钉记空	colv 列图（切分线本机）
+117:182:9	premain FEWER	真错：卷末印记切成字格 → 钉记空	colv 列图（切分线本机）

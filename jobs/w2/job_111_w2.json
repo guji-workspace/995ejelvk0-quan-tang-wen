@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "111",
+ "cv": "daa937200e378320e1b9b3d0c8bf6da4af370afc",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 111 出 v0.1 前第二遍：切分线 v98 gate 钉列（第 35 页）／书库 v100 折口 5 界（rev 2191196）＋pair_clf v8（rev 2190727）＋首次进库字头 38 格人裁，全册 row_segment 起补跑；base v98 包 cv0.10.35-c81-g-13cb83-k13-qtw111-v98；GUJI-749",
+ "output": {
+  "change": "qtw111-w2",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.35-c81-g-13cb83-k13-qtw111-v98"
+}

@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "072",
+ "cv": "daa937200e378320e1b9b3d0c8bf6da4af370afc",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 072 出 v0.1 前第二遍：pair_clf v8（rev 2190727）＋首次进库字头 38 格人裁（H-qtw-first-head-1206），全册 glyph_match 起补跑；base v98 包 cv0.10.35-c82-g-13cb83-k13-qtw072-v98；GUJI-749",
+ "output": {
+  "change": "qtw072-w2",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "glyph_match",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.35-c82-g-13cb83-k13-qtw072-v98"
+}
