@@ -1,0 +1,69 @@
+{
+ "kind": "rerun",
+ "book": "003",
+ "cv": "6a6e4084bc6bf11e1c23405b6b1617e038317c25",
+ "pipeline": "keben_body_v2",
+ "pages": "100",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 003 第 100 页钉子事件按页补跑（GM2 自动重算因语料 82 格位表对不上停单）；语料换钉子账总号 83（global 32＋书库 v93，rev 2201161）；cv v0.7.104＋k11@33f4bb8f，row_segment 起；base main cv0.7.104-c82-g-640c04-k11-qtw003-vj1；GUJI-749",
+ "output": {
+  "change": "qtw003-c83",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {
+  "seed_admit": {
+   "group_flow_llm_model": "rulings",
+   "group_flow_vis": false,
+   "group_flow_llm_panel_groups": [],
+   "lane_lib_veto_pairs": [
+    "寇𡨥",
+    "奧奥",
+    "遙遥",
+    "皐臯",
+    "冑胄",
+    "冊𠕋",
+    "稟禀",
+    "污汚",
+    "并幷",
+    "祆祅",
+    "裨禆",
+    "汜氾",
+    "曡疊",
+    "㮣槩",
+    "場塲",
+    "望朢",
+    "襃裦",
+    "豎䜿",
+    "圯圮",
+    "冗宂",
+    "剿勦",
+    "協恊",
+    "柳栁",
+    "類𩔖"
+   ],
+   "group_flow_ref_alias": {
+    "間": "閒"
+   }
+  }
+ },
+ "checks": {},
+ "cv_ref": "6a6e4084bc6bf11e1c23405b6b1617e038317c25",
+ "base": "cv0.7.104-c82-g-640c04-k11-qtw003-vj1",
+ "book_code": {
+  "k": 11,
+  "rev": "33f4bb8ffe4b2bb532f54467e20ebd26c26629a0"
+ },
+ "book_overrides": {
+  "code": 11,
+  "corpus": 83,
+  "cv_version": "0.7.104"
+ }
+}
