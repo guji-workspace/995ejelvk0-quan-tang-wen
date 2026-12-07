@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "050",
+ "cv": "c4caa54d595b00370cc790a9f58f6c5e90776e92",
+ "pipeline": "keben_body_v2",
+ "pages": "21",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 050 批C v99b gate 后切分线钉列（rev 2191237，050:21:9）按页补跑第 21 页，row_segment 起，force；base cv0.9.4-c82-g-c07e2d-k13-qtw050-v99b；GUJI-749",
+ "output": {
+  "change": "qtw050-v99c",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.9.4-c82-g-c07e2d-k13-qtw050-v99b"
+}
