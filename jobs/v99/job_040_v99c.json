@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "040",
+ "cv": "c4caa54d595b00370cc790a9f58f6c5e90776e92",
+ "pipeline": "keben_body_v2",
+ "pages": "93",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 040 切分线删 040.yaml 残留 table_cols {93:[9]}（列网右移后第 9 列为正文）后按页补跑 p93，row_segment 起；base main cv0.9.4-c85-g-13cb83-k13-qtw040-v99b；GUJI-749",
+ "output": {
+  "change": "qtw040-v99c",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.9.4-c85-g-13cb83-k13-qtw040-v99b"
+}
