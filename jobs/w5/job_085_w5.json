@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "085",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 085 第2批上站前整册补跑（manager v0.7.107＋cv 0.10.36 冻结版）：吃进 2d 钉列（切分线 061–065 13 列、CV2 066–120 17 列 rev 2204881、085:88:9 rev 2204897）＋折口批 v101（e9142–e9159，撤 e9137–e9140）＋册层印框记空两键（rev 2201161）＋pair_clf v8；seal_detect 起 pages all；base main cv0.10.36-c81-g-3c4474-k13-qtw085-w2；GUJI-749",
+ "output": {
+  "change": "qtw085-w5",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "seal_detect",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.36-c81-g-3c4474-k13-qtw085-w2"
+}
