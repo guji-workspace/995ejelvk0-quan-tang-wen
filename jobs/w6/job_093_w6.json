@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "093",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 093 第2批上站前 w6 补跑（cv 0.10.36 冻结版）：吃字形线 12-08 九批聚类定名刻例 1396 格（中心库 rev 2209209）＋12-08 H-sheldon 人裁＋形近字配置改动；glyph_match 起 pages all；base main；GUJI-749",
+ "output": {
+  "change": "qtw093-w6",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "glyph_match",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main"
+}
