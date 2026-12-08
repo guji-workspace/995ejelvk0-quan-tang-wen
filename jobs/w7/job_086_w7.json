@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "086",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": false,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 086 第2批预检 1a：册配置 vline_overrides 整字典进 border_detect 指纹，非钉列页被判过期；从 border_detect 起按指纹补一遍（不 force，产物应逐字同、只更新指纹）；cv 0.10.36；GUJI-749",
+ "output": {
+  "change": "qtw086-w7",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "border_detect",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main"
+}
