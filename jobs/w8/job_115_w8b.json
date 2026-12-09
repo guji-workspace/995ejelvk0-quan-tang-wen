@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "115",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "113",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 115 w8b：切分线 115:113:1 钉子（12-09 rev 2246620，17 行双行小注重切）从 row_segment 起补跑 p113，base＝115 w8 包；GUJI-749",
+ "output": {
+  "change": "qtw115-w8b",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.36-c83-g-731744-k13-qtw115-w8"
+}
