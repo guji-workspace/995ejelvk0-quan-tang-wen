@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "073",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "9,42,59,65,67,79,100,109,113,119,121,135,138,142",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 073 参校对位勘误后（书库 v104＝b38＋grid12，册 corpus 84）受影响页 14 页从 align_ref 起补跑（cv 0.10.36，base main）；GUJI-749",
+ "output": {
+  "change": "qtw073-w11",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "align_ref",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main"
+}
