@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "106",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "9,16,17,20,23,28,29,32,35,37,50,53,73,78,91,93,95,97,103,104,109,111,139",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 106 对位排查勘误后（书库 v103＝b38＋grid11，册 corpus 83）受影响页 23 页从 align_ref 起补跑（cv 0.10.36 冻结版，base main）；GUJI-749",
+ "output": {
+  "change": "qtw106-w10",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "align_ref",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main"
+}
