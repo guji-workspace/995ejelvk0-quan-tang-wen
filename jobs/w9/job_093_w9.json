@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "093",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "68",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 093 阶段盘点切分类页补跑（cv 0.10.36 冻结版）：切分线 12-09 钉列 manual-cells 11 列（中心库 rev 2353656），第 68 页从 row_segment 起；base main；GUJI-749",
+ "output": {
+  "change": "qtw093-w9",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main"
+}
