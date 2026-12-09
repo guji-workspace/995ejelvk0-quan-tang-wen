@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "113",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "all",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 113 第2批首发前整册补跑（cv 0.10.36 冻结版）：吃成片页列 v102（册 corpus 钉 82，书库 v102＝b38＋grid10，中心库 rev 2236377）＋切分线 113 p126 页钉／115 印页 4 列钉；row_segment 起 pages all；base main；GUJI-749",
+ "output": {
+  "change": "qtw113-w8",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main"
+}
