@@ -18,6 +18,8 @@ params:
     jiazhu_single_head: true
     # 2026-11-05 切分线（S3）：格位表 half 的格整字发右半（cv #1133 32a6786）
     jiazhu_half_a: true
+    # 2026-12-10 切分线（QTW 夹注并格）：墨框扁（宽高比 ≥1.4）、两半通高、中段不空的段格是两个小字并排，不当整字（cv jiazhu_pair_wide_aspect）
+    jiazhu_pair_wide_aspect: 1.4
   column_gate:
     # 2026-11-04 切分线：全唐文没有抬头，列闸不认抬头（r9b 23 格列 40→7）
     max_raised_hint: 0

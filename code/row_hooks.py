@@ -132,6 +132,12 @@ def single_row_heads(entries: list[tuple[int, tuple[float, float] | None]], runs
     # 前后都不连段、左半没字，`solo_notes`（右半墨 ≥0.93）常漏。记成段（只一行），缝取小字左缘，发格时左半无墨只发 a 半。
     # 格位表／配页记成正文的格，cv 随后按 `forced_main` 摘回整格——那些要表里同时标 half（台账 R031）；这里管表标了 half
     # 而列里没有雙行段（cv 不并段、`solo_notes` 又不认）和表里没有这列的格。紧接其后的右半字（「并序」的「序」）由段端收编收。
+    for i in sorted(patches):
+        if i in runs or i in out or (eligible is not None and i not in eligible):
+            continue
+        wx = waist_pair_seam(patches[i], ink_threshold)
+        if wx is not None:
+            out[i] = wx
     centers = [b for b in (_ink_box(patches[i], ink_threshold) for i in sorted(patches)
                            if eligible is None or i in eligible) if b is not None]
     wide = [(b[0] + b[1]) / 2.0 for b in centers if b[1] - b[0] >= RH_WIDE]
@@ -139,6 +145,15 @@ def single_row_heads(entries: list[tuple[int, tuple[float, float] | None]], runs
     for i in sorted(patches):
         if i in runs or i in out or i - 1 in runs or i - 1 in out or (eligible is not None and i not in eligible):
             continue                     # 段下一格归 `adopt_run_tails` 收單字尾，不抢
+        x0 = lone_right_small(patches[i], col_c, ink_threshold)
+        if x0 is not None:
+            out[i] = float(x0)
+    # k14（2026-12-10，QTW 并序类：068:32:4、076:17:2、114:105:1 等）：右半窄条里上下叠两小字（「并」「序」），`gap_center`／`link_runs`
+    # 在两字笔画之间量出一条假缝（序的撇探进左边），已记成段、缝落在条中间，a 只剩一小截、b 吞了「序」的撇（a92／b254）。
+    # 墨框整体仍满足 `lone_right_small`（只占右半、宽 ≤ RH_W）的段，把缝改成整条墨的左缘，左半无墨只发 a 半。
+    for i in sorted(runs):
+        if i in out or (eligible is not None and i not in eligible) or i not in patches:
+            continue
         x0 = lone_right_small(patches[i], col_c, ink_threshold)
         if x0 is not None:
             out[i] = float(x0)
@@ -427,7 +442,78 @@ def wide_touching_pair(patch: np.ndarray, ink_threshold: int = INK_THRESHOLD) ->
 def jiazhu_pair_ok(patch: np.ndarray, ink_threshold: int, forced: bool) -> bool:
     return (has_mid_gap(patch, ink_threshold, FORCED_BAND if forced else PAIR_BAND)
             or wide_touching_pair(patch, ink_threshold)
-            or lone_right_small(patch, None, ink_threshold) is not None)   # k10：右半孤立小字本来就不是并排两字
+            or lone_right_small(patch, None, ink_threshold) is not None   # k10：右半孤立小字本来就不是并排两字
+            or (waist_pair_seam(patch, ink_threshold) is not None))   # k14：扁格细腰
+
+
+# ── 扁格的「细腰」并排两字（k14，2026-12-10，QTW 并格清单：「八｜其」「一｜闕」两字挨着、笔画在中缝连上）──────────
+# 并排两个小字挤成一个整宽格：墨框宽高比 ≥ `WAIST_ASPECT`（左右结构整字近方，≤1.33；并排两小字 1.5–2.5），
+# 中段（墨宽 30–70%）最细的一列墨 ≤ `WAIST_INK`×墨高（两字笔画连着时 `gap_center`／`has_mid_gap` 都量不出缝，但中间仍明显比两侧细）。
+# 缝取这个最细处。比例都按墨框记，不写像素。
+WAIST_ASPECT = 1.65
+WAIST_INK = 0.10
+WAIST_SEAM = (0.38, 0.62)
+WAIST_H = 0.60       # 墨高要占格高这么多（「一」「二」「三」这类扁字只占 0.3–0.5，并排两小字 ≥0.8）
+WAIST_FILL = 0.80     # 并排两小字几乎占满格宽；单个扁字（冥、八、之、昭）只占 0.45–0.75
+
+
+def _strip_thin_rules(binary: np.ndarray) -> np.ndarray:
+    """去掉格上下各 20% 里横贯大半墨宽的薄框线（连续厚度 ≤ 0.04 格高；字的粗横画更厚）。同 cv `jiazhu_split.strip_edge_rules`。"""
+    b = binary.copy()
+    xs = np.flatnonzero(b.sum(axis=0) > 0)
+    if xs.size < 10:
+        return b
+    span = int(xs[-1]) - int(xs[0]) + 1
+    k = max(9, int(0.08 * span))
+    horiz = cv2.morphologyEx(b, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_RECT, (k, 1)))
+    h = b.shape[0]
+    rows = np.flatnonzero(horiz.sum(axis=1) >= 0.5 * span)
+    rows = rows[(rows < 0.2 * h) | (rows >= 0.8 * h)]
+    if rows.size == 0:
+        return b
+    for g in np.split(rows, np.flatnonzero(np.diff(rows) > 1) + 1):
+        if g.size <= max(6, 0.04 * h):
+            for y in g:
+                b[max(0, y - 2):y + 3] = 0
+    return b
+
+
+def waist_pair_seam(patch: np.ndarray, ink_threshold: int = INK_THRESHOLD) -> float | None:
+    """扁格里两字笔画连着：返回缝（格内 x，墨宽中段最细处）；不是返回 None。
+    横贯大半墨宽的行（行墨 ≥ 0.45×墨宽，列末斜框线）不算墨高；量最细处时只看格高 12%–88% 的行，框线再斜也不干扰。"""
+    binary = (patch < ink_threshold).astype(np.uint8)
+    binary = _strip_thin_rules(binary)
+    xs = np.flatnonzero(binary.sum(axis=0) >= 2)
+    if len(xs) < 10:
+        return None
+    x0, x1 = int(xs[0]), int(xs[-1])
+    span = x1 - x0 + 1
+    rs = binary.sum(axis=1)
+    ys = np.flatnonzero(rs >= 2)
+    if len(ys) < 10:
+        return None
+    h = binary.shape[0]
+    # 列末斜着压进来的版框线（行墨 ≥ 0.25×墨宽、连续 ≥3 行、在格高最下 25% 里、到格底不超过 0.2 格高）起，往下的行不算墨高
+    hv = rs >= 0.25 * span
+    low = [y for y in range(int(0.75 * h), h - 2) if hv[y] and hv[y + 1] and hv[y + 2]]
+    if low and ys[-1] - low[0] + 1 <= 0.2 * h and bool((rs[max(0, low[0] - 8):low[0]] < 2).any()):
+        ys = ys[ys < low[0]]          # 只认薄带（≤0.2 格高），且和字身之间隔着白行；字自己的底横（光、土）连着字身，不算框线
+    if len(ys) < 10:
+        return None
+    ih = int(ys[-1]) - int(ys[0]) + 1
+    hh = binary.shape[0]
+    mx = np.flatnonzero(binary[int(0.2 * hh):int(np.ceil(0.8 * hh))].sum(axis=0) >= 2)      # 填充度只看格高中段：上下框线不算宽
+    if ih < WAIST_H * hh or span < WAIST_ASPECT * ih or len(mx) < 10 or (int(mx[-1]) - int(mx[0]) + 1) < WAIST_FILL * binary.shape[1]:
+        return None
+    xp = binary[int(0.12 * h):int(np.ceil(0.88 * h))].sum(axis=0)
+    lo, hi = x0 + int(span * 0.30), x0 + int(np.ceil(span * 0.70))
+    sm = np.convolve(xp.astype(float), np.ones(5) / 5.0, mode="same")
+    k = lo + int(np.argmin(sm[lo:hi + 1]))
+    if sm[k] > WAIST_INK * ih:
+        return None
+    if not (WAIST_SEAM[0] <= (k - x0) / span <= WAIST_SEAM[1]):     # 缝要居中：「往」「佳」左窄右宽，最细处偏左
+        return None
+    return float(k)
 
 
 # ── 只占右半的孤立小字（k10，2026-11-16，台账 R029）──────────────────────────────
