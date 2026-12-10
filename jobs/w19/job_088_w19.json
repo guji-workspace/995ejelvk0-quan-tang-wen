@@ -1,0 +1,32 @@
+{
+ "kind": "rerun",
+ "book": "088",
+ "cv": "v0.10.56",
+ "pipeline": "keben_body_v2",
+ "pages": "26,101",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 088 夹注并格修（CV2 12-10，cv 0.10.56＋书级 k14@91fe212，jiazhu_pair_wide_aspect 1.4）：受影响 2 页从 row_segment 起补跑，base main；GUJI-749",
+ "output": {
+  "change": "qtw088-w19",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.56",
+  "code": 14
+ },
+ "book_code": {
+  "k": 14,
+  "rev": "91fe212bc54f000dc3212153bda66dc4d5af8a46"
+ }
+}

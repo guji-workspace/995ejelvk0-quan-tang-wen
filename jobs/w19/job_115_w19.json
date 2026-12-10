@@ -1,0 +1,32 @@
+{
+ "kind": "rerun",
+ "book": "115",
+ "cv": "v0.10.56",
+ "pipeline": "keben_body_v2",
+ "pages": "4,5,20,21,23,24,37,42,45,46,48,50,51,53,58,60,61,62,63,86,107,112",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 115 夹注并格修（CV2 12-10，cv 0.10.56＋书级 k14@91fe212，jiazhu_pair_wide_aspect 1.4）：受影响 22 页从 row_segment 起补跑，base main；GUJI-749",
+ "output": {
+  "change": "qtw115-w19",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.56",
+  "code": 14
+ },
+ "book_code": {
+  "k": 14,
+  "rev": "91fe212bc54f000dc3212153bda66dc4d5af8a46"
+ }
+}
