@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "070",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "175",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 070 p175：切分线改钉 070:175:6（11 格，rev 2378281）从 row_segment 起补跑（cv 0.10.36，base main）；GUJI-749",
+ "output": {
+  "change": "qtw070-w16",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main"
+}
