@@ -1,0 +1,28 @@
+{
+ "kind": "rerun",
+ "book": "103",
+ "cv": "v0.10.55",
+ "pipeline": "keben_body_v2",
+ "pages": "85",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 册 103 全量环墨扫描钉列补跑（85:1 列首框线残墨记空，看图钉，12-10）：cv v0.10.55（同铺底包），p85 从 row_segment 起；GUJI-749",
+ "output": {
+  "change": "qtw103-w24",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.55",
+  "code": 13
+ }
+}
