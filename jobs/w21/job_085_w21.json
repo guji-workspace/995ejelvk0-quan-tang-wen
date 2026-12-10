@@ -1,0 +1,32 @@
+{
+ "kind": "rerun",
+ "book": "085",
+ "cv": "v0.10.57",
+ "pipeline": "keben_body_v2",
+ "pages": "13,71",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 册 085 夹注并格修 w21：cv v0.10.57（CV2 中缝白度判据，修「遺」类误拆）＋书级 k14@91fe212，w19 的页从 row_segment 起重跑；GUJI-749",
+ "output": {
+  "change": "qtw085-w21",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.57",
+  "code": 14
+ },
+ "book_code": {
+  "k": 14,
+  "rev": "91fe212bc54f000dc3212153bda66dc4d5af8a46"
+ }
+}
