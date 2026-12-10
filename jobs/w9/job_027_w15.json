@@ -1,0 +1,69 @@
+{
+ "kind": "rerun",
+ "book": "027",
+ "cv": "6a6e4084bc6bf11e1c23405b6b1617e038317c25",
+ "pipeline": "keben_body_v2",
+ "pages": "1",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 027 p1 高/宗界偏下（切分复查线 12-10 钉列，rev 2371067）：cv 0.7.104＋k11 按页补跑（001–030 配方，钉子账 n=85＝b32＋v93）；GUJI-749",
+ "output": {
+  "change": "qtw027-w15",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {
+  "seed_admit": {
+   "group_flow_llm_model": "rulings",
+   "group_flow_vis": false,
+   "group_flow_llm_panel_groups": [],
+   "lane_lib_veto_pairs": [
+    "寇𡨥",
+    "奧奥",
+    "遙遥",
+    "皐臯",
+    "冑胄",
+    "冊𠕋",
+    "稟禀",
+    "污汚",
+    "并幷",
+    "祆祅",
+    "裨禆",
+    "汜氾",
+    "曡疊",
+    "㮣槩",
+    "場塲",
+    "望朢",
+    "襃裦",
+    "豎䜿",
+    "圯圮",
+    "冗宂",
+    "剿勦",
+    "協恊",
+    "柳栁",
+    "類𩔖"
+   ],
+   "group_flow_ref_alias": {
+    "間": "閒"
+   }
+  }
+ },
+ "checks": {},
+ "base": "cv0.7.104-c83-g-a84863-k13-qtw027-b9",
+ "book_code": {
+  "k": 11,
+  "rev": "33f4bb8ffe4b2bb532f54467e20ebd26c26629a0"
+ },
+ "book_overrides": {
+  "corpus": 85,
+  "cv_version": "0.7.104",
+  "code": 11
+ },
+ "manager_min": "0.7.84"
+}
