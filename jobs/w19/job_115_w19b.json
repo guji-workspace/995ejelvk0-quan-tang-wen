@@ -1,0 +1,32 @@
+{
+ "kind": "rerun",
+ "book": "115",
+ "cv": "v0.10.56",
+ "pipeline": "keben_body_v2",
+ "pages": "62",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 115 p62 重跑：切分复查线把 62:7「洛」钉成单个正文格（rev 2390684），在 w19 包上只补这一页；GUJI-749",
+ "output": {
+  "change": "qtw115-w19b",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "cv0.10.56-c86-g-731744-k13-qtw115-w19",
+ "book_overrides": {
+  "cv_version": "0.10.56",
+  "code": 14
+ },
+ "book_code": {
+  "k": 14,
+  "rev": "91fe212bc54f000dc3212153bda66dc4d5af8a46"
+ }
+}
