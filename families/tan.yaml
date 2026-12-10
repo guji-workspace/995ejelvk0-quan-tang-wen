@@ -1,0 +1,12 @@
+name: tan
+chars: [探, 按]
+abstain: []
+min_train: 8
+outsiders: {chars: [採, 揉, 接, 授, 掇], per_char: 40, exclude_family: true}
+cand_score: 0.93
+fold: volume_mod_5
+p_min: 0.98
+sim_model: a6afa658f5f4
+sim_model_path: models/glyph_sim_qtw_v2/model.pt
+norm_stroke: 0
+pair_clf_context: [己已, 已巳, 己巳, 日曰, 千干, 天夭]
