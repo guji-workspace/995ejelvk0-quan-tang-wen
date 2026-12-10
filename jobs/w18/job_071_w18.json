@@ -1,0 +1,28 @@
+{
+ "kind": "rerun",
+ "book": "071",
+ "cv": "99f5796eefa65e8819ce0c92bf4a4700805a5c39",
+ "pipeline": "keben_body_v2",
+ "pages": "103",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 071 待审标签清理：机器＝参校的 seg_defect 残留格（字框外来墨闸／撤库重审闸晚序降级，看图 90/90 字对框对）1 页从 seed_admit 起补跑，cv v0.10.55（v0.10.36＋hold_keep_ref_agree，commit 99f5796）spec 参数 seed_admit.hold_keep_ref_agree=0.95；base main；GUJI-749",
+ "output": {
+  "change": "qtw071-w18",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "seed_admit",
+  "to": null
+ },
+ "params": {
+  "seed_admit": {
+   "hold_keep_ref_agree": 0.95
+  }
+ },
+ "checks": {},
+ "base": "main"
+}
