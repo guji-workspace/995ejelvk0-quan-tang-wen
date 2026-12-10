@@ -61,7 +61,7 @@
  "checks": {},
  "base": "cv0.9.4-c81-g-c07e2d-k13-qtw054-v99c",
  "book_overrides": {
-  "corpus": 83,
+  "corpus": 82,
   "cv_version": "0.10.57",
   "code": 13
  }
