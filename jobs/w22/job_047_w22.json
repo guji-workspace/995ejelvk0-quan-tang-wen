@@ -1,0 +1,68 @@
+{
+ "kind": "rerun",
+ "book": "047",
+ "cv": "v0.10.57",
+ "pipeline": "keben_body_v2",
+ "pages": "5,8,12,13,14,16,19,20,22,24,25,26,28,29,30,31,32,35,36,37,38,40,41,47,48,51,52,54,56,57,58,60,61,62,63,64,65,66,67,68,69,70,74,75,76,77,82,83,84,85,86,87,88,90,92,94,95,96,97,98,99,100,101,102,107,108,109,110,111,112,113,116,117,121,122,123,124,125,126,127,129,130,131,132,134,135,136,137,138,139,140,141,142,143,144,146,147,148,149,150,151,152,155,156,157,158,159,160,161,162,163,164,165,166,167,168",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 047 列端格带版框线（CV2 12-10）：031–060 钉 cv0.9.4 无 end_rule_trim；054 试点 278→4 格、char_decide 变 137/21590 格且均有来由，Sheldon 12-10 同意按受影响页补跑；cv v0.10.57 从 cell_shrink 起补跑 116 页，corpus 83（yaml 现钉）、字形钉不动；GUJI-749",
+ "output": {
+  "change": "qtw047-w22",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "cell_shrink",
+  "to": null
+ },
+ "params": {
+  "seed_admit": {
+   "group_flow_llm_model": "rulings",
+   "group_flow_vis": false,
+   "group_flow_llm_panel_groups": [],
+   "lane_lib_veto_pairs": [
+    "寇𡨥",
+    "奧奥",
+    "遙遥",
+    "皐臯",
+    "冑胄",
+    "冊𠕋",
+    "稟禀",
+    "污汚",
+    "并幷",
+    "祆祅",
+    "裨禆",
+    "汜氾",
+    "曡疊",
+    "㮣槩",
+    "場塲",
+    "望朢",
+    "襃裦",
+    "豎䜿",
+    "圯圮",
+    "冗宂",
+    "剿勦",
+    "協恊",
+    "柳栁",
+    "類𩔖"
+   ],
+   "group_flow_ref_alias": {
+    "間": "閒"
+   },
+   "ruling_anchor_loose": true
+  },
+  "cell_shrink": {
+   "manual_ink_fit": true
+  }
+ },
+ "checks": {},
+ "base": "cv0.9.4-c82-g-19c30b-k13-rc047-2197837",
+ "book_overrides": {
+  "corpus": 83,
+  "cv_version": "0.10.57",
+  "code": 13
+ }
+}

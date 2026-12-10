@@ -1,0 +1,68 @@
+{
+ "kind": "rerun",
+ "book": "033",
+ "cv": "v0.10.57",
+ "pipeline": "keben_body_v2",
+ "pages": "5,6,18,22,28,51,67,76,82,111,112,114,115,117,119,123,125,131,132,136",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 033 列端格带版框线（CV2 12-10）：031–060 钉 cv0.9.4 无 end_rule_trim；054 试点 278→4 格、char_decide 变 137/21590 格且均有来由，Sheldon 12-10 同意按受影响页补跑；cv v0.10.57 从 cell_shrink 起补跑 20 页，corpus 84（yaml 现钉）、字形钉不动；GUJI-749",
+ "output": {
+  "change": "qtw033-w22",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "cell_shrink",
+  "to": null
+ },
+ "params": {
+  "seed_admit": {
+   "group_flow_llm_model": "rulings",
+   "group_flow_vis": false,
+   "group_flow_llm_panel_groups": [],
+   "lane_lib_veto_pairs": [
+    "寇𡨥",
+    "奧奥",
+    "遙遥",
+    "皐臯",
+    "冑胄",
+    "冊𠕋",
+    "稟禀",
+    "污汚",
+    "并幷",
+    "祆祅",
+    "裨禆",
+    "汜氾",
+    "曡疊",
+    "㮣槩",
+    "場塲",
+    "望朢",
+    "襃裦",
+    "豎䜿",
+    "圯圮",
+    "冗宂",
+    "剿勦",
+    "協恊",
+    "柳栁",
+    "類𩔖"
+   ],
+   "group_flow_ref_alias": {
+    "間": "閒"
+   },
+   "ruling_anchor_loose": true
+  },
+  "cell_shrink": {
+   "manual_ink_fit": true
+  }
+ },
+ "checks": {},
+ "base": "cv0.9.4-c83-g-13cb83-k13-qtw033-v99b",
+ "book_overrides": {
+  "corpus": 84,
+  "cv_version": "0.10.57",
+  "code": 13
+ }
+}
