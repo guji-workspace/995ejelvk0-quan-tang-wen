@@ -1,0 +1,24 @@
+{
+ "kind": "rerun",
+ "book": "099",
+ "cv": "b765532b4f19bf0736dc1e015966bf5e30715518",
+ "pipeline": "keben_body_v2",
+ "pages": "82",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 全唐文册 099 碎片勘误 e5450–e5483 后（书库 v107＝grid15，册 corpus qtw_kanripo_grid12.txt→grid15）受影响页 1 页从 align_ref 起补跑（cv 0.10.36，base main）；GUJI-749",
+ "output": {
+  "change": "qtw099-w17",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "align_ref",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main"
+}
