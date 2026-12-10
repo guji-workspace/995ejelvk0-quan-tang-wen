@@ -1,0 +1,343 @@
+列号	seg check 标项	切分线结论	图
+001:117:7	需钉子：字块格高离群 格17 高 271＝1.68×中位 161	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+001:161:3	已钉·复核：3A5 15A5 16A5	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+001:176:2	版式不符：异数：版式有产物无 1；产物有版式无 -	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+001:176:6	需钉子：字块格高离群 格6 高 249＝1.69×中位 147	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+001:71:6	已钉·复核：1A5 2A5 8A5 10A5	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+001:71:9	版式不符：异数：版式有产物无 19；产物有版式无 -	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+001:74:5	已钉·复核：3A5 9A5 10A5	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+002:124:6	需钉子：字块格高离群 格2 高 210＝1.60×中位 131	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+002:35:9	需钉子：字块格高离群 格2 高 225＝1.67×中位 135	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+002:52:2	需钉子：字块格高离群 格2 高 195＝1.65×中位 118	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+002:58:8	需钉子：字块格高离群 格2 高 214＝1.64×中位 130	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+003:35:7	需钉子：字块格高离群 格2 高 208＝1.64×中位 126	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+014:51:6	需钉子：1CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+015:82:9	已钉·复核：22A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+020:74:7	需钉子：字块格高离群 格22 高 288＝1.62×中位 178	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+033:54:7	已钉·复核：字块格高离群 格21 高 281＝1.67×中位 168	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+039:69:9	已钉·复核：22A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+046:120:6	已钉·复核：10bA3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+047:139:9	已钉·复核：1BLEED 10BLEED 16bA1	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+050:66:3	已钉·复核：12A9	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+052:64:6	需钉子：5CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+055:187:4	已钉·复核：12A3 13A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+059:16:8	已钉·复核：16A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+059:63:4	需钉子：字块格高离群 格22 高 298＝1.61×中位 186	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+059:63:5	需钉子：字块格高离群 格22 高 296＝1.64×中位 180	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+061:92:2	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+061:98:2	已钉·复核：字块格高离群 格1 高 281＝1.75×中位 161	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+062:146:8	需钉子：20CLIP 19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+062:90:7	需钉子：19CLIP 19A5 20A5	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+063:11:6	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+063:152:1	需钉子：2CLIP 1CLIP 1BLEED	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+063:40:3	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+064:121:8	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+064:14:3	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+064:186:1	需钉子：16CLIP 15CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+064:39:7	需钉子：15CLIP 14CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+064:90:1	需钉子：17CLIP 16CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+064:94:9	需钉子：2CLIP 1CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+065:132:9	需钉子：15CLIP 14CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+065:164:3	需钉子：17CLIP 16CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+065:17:9	需钉子：对位串错(pair) NnNNNnnNNNNNNNNNNNNNNN 6A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+066:122:5	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+066:176:4	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+066:1:8	需钉子：对位串错(pair) nNNNnNNnn 4A3 8A3 11A3 12A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+066:38:3	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+067:101:2	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+067:119:5	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+067:176:7	需钉子：20CLIP 19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:162:7	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:163:5	需钉子：16CLIP 15CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:165:2	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:168:1	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:169:1	已钉·复核：1A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:17:8	已钉·复核：20CLIP 19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:191:2	需钉子：9CLIP 8CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:193:5	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:29:4	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:41:8	需钉子：7CLIP 6CLIP 4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+068:66:5	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+069:124:6	已钉·复核：22A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+069:13:1	需钉子：8CLIP 7CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+069:26:1	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+069:34:2	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+069:3:2	需钉子：19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+069:47:3	需钉子：6CLIP 5CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+069:62:2	需钉子：2CLIP 1CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:108:7	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:10:7	需钉子：17CLIP 16CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:114:4	需钉子：13CLIP 12CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:125:9	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:129:2	已钉·复核：3A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:132:3	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:138:3	需钉子：7CLIP 6CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:147:5	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:185:1	已钉·复核：9A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:44:7	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:47:1	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:73:8	需钉子：字块格高离群 格8 高 303＝1.60×中位 189 7A6 8A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:84:7	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+070:8:2	需钉子：字块格高离群 格20 高 335＝1.74×中位 193 20A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+071:112:5	已钉·复核：1A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+071:38:1	需钉子：16CLIP 15CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+071:77:4	已钉·复核：对位串错(pair) NNNNNNNNNnnNNNNNNNNNNnN 10A3 12A3 11aA6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+072:29:8	已钉·复核：22A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+072:37:5	需钉子：对位串错(pair) bbbbN	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+073:105:6	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+073:129:5	需钉子：4CLIP 3CLIP 2A5 3A5	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+073:68:7	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+074:4:4	已钉·复核：17bA3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+074:74:1	需钉子：对位串错(split) OOOOOOOOOOOOOOOOOOOObn 22A1	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+075:115:9	已钉·复核：对位串错(pair) NNNNnnNNNNNnNNN 6A6 7A3 13A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+075:13:7	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+075:18:1	已钉·复核：1A6 2A9	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+075:53:2	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+075:71:3	已钉·复核：对位串错(pair) NNNNNNNNNNnNnn 13A3 15A3 16A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+075:81:2	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+076:31:9	需钉子：9CLIP 8CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+076:60:6	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+076:92:2	已钉·复核：对位串错(pair) NNNNNNNNNNnNnn 11aCLIP 11aA3 12aA6 12bA6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+078:117:7	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+079:115:3	需钉子：7CLIP 6CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+079:141:9	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+079:159:5	需钉子：21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+079:165:8	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+081:118:8	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+081:128:1	已钉·复核：20aA3 20bA3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+081:152:4	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+081:167:4	需钉子：对位串错(split) nbOOOOOOOOOOOOOOOOOOOO 1A1	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+081:36:3	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+081:47:7	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+082:17:1	需钉子：8CLIP 7CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+082:21:1	需钉子：15CLIP 14CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+083:10:9	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+083:127:2	需钉子：对位串错(pair) NNnnNNNNNNNNNnNNNNNNNN 3A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+083:19:5	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+083:37:5	需钉子：8CLIP 7CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+084:13:2	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+084:32:9	需钉子：21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+084:87:7	需钉子：17CLIP 16CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+085:123:7	已钉·复核：对位串错(pair) NNNNNNnnnNNNNN 10A3 11A6 12A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+085:13:5	已钉·复核：12aA6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+085:145:7	需钉子：2CLIP 1CLIP 字块格高离群 格2 高 331＝1.75×中位 190	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+085:157:5	需钉子：2CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+085:18:5	已钉·复核：1A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+086:119:5	已钉·复核：12A6 13A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+086:21:1	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+086:21:9	已钉·复核：4bA6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+086:56:7	需钉子：8CLIP 7CLIP 22BLEED	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+086:61:7	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+086:93:6	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+087:107:9	需钉子：20CLIP 19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+087:120:5	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+087:148:2	需钉子：字块格高离群 格7 高 319＝1.66×中位 192 6A3 7A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+087:72:9	需钉子：6CLIP 5CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+088:113:3	需钉子：3CLIP 2CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+088:136:6	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+088:76:5	需钉子：17CLIP 16CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+088:7:3	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+090:19:3	需钉子：对位串错(pair) NNNNNnNNNNnnNNNNNNNNNN 6A3 11A3 12A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+090:53:1	需钉子：5MERGED 字块格高离群 格5 高 396＝2.04×中位 194 5A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+090:75:2	已钉·复核：1A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+091:28:1	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+091:37:4	需钉子：对位串错(pair) NNNNNNNNnnNNNNNNnnNNNN 17CLIP 9A4 10A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+092:103:7	需钉子：8CLIP 7CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+092:175:8	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+092:190:4	需钉子：15CLIP 14CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+092:44:6	需钉子：2CLIP 1CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+092:59:4	需钉子：对位串错(pair) nNnnN	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+092:59:8	需钉子：对位串错(pair) nNnnN	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+092:71:7	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+093:122:9	需钉子：20CLIP 19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+093:152:9	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+093:170:1	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+093:22:1	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+093:28:1	需钉子：15CLIP 14CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+093:44:3	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+093:73:9	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+093:77:8	需钉子：17CLIP 16CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+094:106:3	需钉子：17CLIP 16CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+094:118:5	需钉子：对位串错(pair) NNNNNNnnNNNNnNNNNNNNNN 7A4 8A4 13A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+094:147:5	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+094:29:7	需钉子：7CLIP 6CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+095:108:8	需钉子：3CLIP 2CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+095:115:4	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+095:168:9	需钉子：19CLIP 4A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+095:7:8	已钉·复核：10A3 15A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:100:9	需钉子：19CLIP 22aBLEED 22bBLEED	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:124:2	需钉子：2CLIP 1CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:130:2	需钉子：字块格高离群 格16 高 288＝1.60×中位 180	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:139:1	需钉子：对位串错(pair) nnNNNNNNNnnNNNNNNNNNNN 1A3 2A3 10A6 11A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:145:4	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:147:2	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:147:4	需钉子：16CLIP 15CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:150:7	需钉子：对位串错(split) nbO 4A1	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:15:4	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:160:5	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:168:8	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:174:8	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:175:9	需钉子：16CLIP 15CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:177:7	需钉子：4CLIP 3CLIP 2A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:177:9	需钉子：20CLIP 19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+096:24:3	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:100:6	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:101:9	需钉子：9CLIP 8CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:123:2	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:124:7	需钉子：4CLIP 3CLIP 3BLEED	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:12:5	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:12:6	需钉子：9CLIP 8CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:139:6	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:159:4	需钉子：15CLIP 14CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:163:2	需钉子：8CLIP 7CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:169:2	需钉子：2CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:26:8	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:28:1	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:40:7	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:49:2	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:66:5	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:72:9	需钉子：9CLIP 8CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:81:7	需钉子：6CLIP 5CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:86:9	需钉子：18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+097:95:1	需钉子：16CLIP 15CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+098:113:5	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+098:134:9	需钉子：13CLIP 12CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+098:151:5	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+098:35:3	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+098:61:8	需钉子：对位串错(pair) NNNnNNNNNNNnNNNNNNnnnn 4A3 12A3 19A3 20A3 21A3 22A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+098:62:1	需钉子：对位串错(pair) NNNNNNNNNNNNNNNNnnNNNn 17A3 18A3 22A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+098:62:7	需钉子：对位串错(pair) nNNnnNNNNNNNNNNNNNNNNN 1A3 4A3 5A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+098:63:7	需钉子：对位串错(pair) NNNnNNNNNNnnnNNNNNNNNN 4A4 11A4 12A4 13A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+098:68:3	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+099:117:9	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+099:20:7	需钉子：2CLIP 1CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+099:42:5	需钉子：7CLIP 6CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+100:110:5	需钉子：12CLIP 11CLIP 12A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+100:130:8	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+100:49:3	已钉·复核：12CLIP 11CLIP 16A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+101:120:7	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+101:151:5	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+101:152:4	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+101:39:2	需钉子：8CLIP 7CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+102:137:1	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+102:190:6	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+102:252:8	需钉子：19CLIP 21BLEED 22BLEED	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+102:43:8	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+102:62:1	需钉子：11CLIP 10CLIP 22BLEED	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+102:69:8	需钉子：3CLIP 2CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+102:73:9	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+102:95:1	需钉子：字块格高离群 格2 高 311＝1.74×中位 179	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:120:7	需钉子：13CLIP 12CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:127:3	需钉子：对位串错(pair) NNNNNNNNnnNNNNNNNNnNNN 9A3 10A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:138:9	需钉子：2CLIP 1CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:141:2	需钉子：对位串错(pair,run) OOOOOOOOBBbbbOOOOOOOOO	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:178:1	需钉子：14CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:17:6	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:187:1	需钉子：4CLIP 4A6 5A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:68:7	需钉子：对位串错(pair) NNNnnNNNNNNNNnNNNNNNNN 21BLEED 4A4 5A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:78:5	需钉子：6CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:88:8	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+103:95:1	需钉子：12CLIP 11CLIP 11A4 12A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+104:12:7	需钉子：8CLIP 7CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+104:136:3	需钉子：21CLIP 21BLEED 19A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+104:172:8	需钉子：3CLIP 2CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+104:196:8	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+104:22:9	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+104:48:1	需钉子：7CLIP 6CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+104:84:4	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+104:92:4	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:128:6	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:179:9	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:187:2	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:190:6	需钉子：13CLIP 12CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:192:5	需钉子：15CLIP 14CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:193:9	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:208:2	需钉子：7CLIP 6CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:208:3	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:209:2	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:2:7	需钉子：对位串错(split) nbO 4A1	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:3:8	需钉子：对位串错(split) nbO 4A1	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:5:1	需钉子：字块格高离群 格8 高 337＝1.76×中位 192 8A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:78:5	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+105:82:1	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+106:104:3	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+106:113:7	需钉子：15CLIP 14CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+106:115:2	需钉子：6CLIP 5CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+106:117:4	需钉子：20CLIP 13CLIP 12CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+106:15:4	需钉子：6CLIP 5CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+106:26:3	需钉子：20CLIP 19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+106:54:7	需钉子：9CLIP 8CLIP 8BLEED	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+106:63:3	需钉子：6CLIP 5CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+106:67:1	需钉子：17CLIP 16CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+107:111:1	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+107:146:2	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+107:8:9	需钉子：9CLIP 8CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+107:91:7	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+108:110:4	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+108:122:7	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+108:22:1	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+109:17:1	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+109:25:6	需钉子：5CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+109:43:3	已钉·复核：对位串错(pair) NNNNNNNnNNNNNnn 10A6 16A3 17A6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+110:103:8	需钉子：对位串错(pair) OOOOOOOObRbbbBOOOOOOOO 13CLIP 12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+110:112:7	需钉子：4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+110:129:4	需钉子：11CLIP 10CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+110:35:4	需钉子：8CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:113:9	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:117:2	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:141:7	需钉子：对位串错(pair) NNNNNNNNNNNnNNnnNNNNNN 12A4 15A4 16A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:143:1	需钉子：对位串错(pair) NNNNNNNnnNNNNnnNNNNNNN 8A4 9A4 14A4 15A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:143:5	需钉子：对位串错(pair) NNNNNNNNNNNNNNNnnnNNNN 16A3 17A3 18A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:175:6	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:192:4	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:193:8	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:203:6	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:21:9	已钉·复核：10A4	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+111:94:4	需钉子：13CLIP 12CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+112:108:8	需钉子：8CLIP 7CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+112:151:8	需钉子：6CLIP 5CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+112:163:4	需钉子：13CLIP 12CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+112:2:8	需钉子：对位串错(pair) nnn 4A3 5A3 6A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+112:39:7	已钉·复核：16A6 17A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+112:85:6	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+112:92:9	需钉子：17CLIP 16CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:106:4	已钉·复核：4A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:10:7	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:120:8	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:162:5	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:169:8	已钉·复核：22A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:169:9	需钉子：对位串错(pair) nnnnNNNNNNNNNNNNNNNNNN 1A3 2A3 3A3 4A3	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:173:5	需钉子：12CLIP 11CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:19:9	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:204:3	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:36:4	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:42:2	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+114:66:2	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+115:63:5	已钉·复核：13bA6	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+116:100:3	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+116:102:3	需钉子：4CLIP 3CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+116:112:1	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+116:127:9	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+116:12:4	需钉子：9CLIP 8CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+116:43:7	需钉子：7CLIP 6CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+116:50:6	需钉子：10CLIP 9CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+117:169:6	需钉子：18CLIP 17CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+117:172:8	需钉子：6CLIP 6A9	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+117:31:4	需钉子：8CLIP 7CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+117:41:5	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+117:6:1	需钉子：20CLIP 19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+118:101:5	需钉子：16CLIP 15CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+118:102:2	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+118:57:2	需钉子：21CLIP 20CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+118:65:5	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+118:71:2	需钉子：5CLIP 4CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+119:130:1	需钉子：14CLIP 13CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+119:170:5	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+119:189:2	需钉子：19CLIP 18CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+119:26:9	需钉子：19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+119:63:2	需钉子：对位串错(split) nbOOO 4A1	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+119:70:1	需钉子：7CLIP 6CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+119:70:3	需钉子：20CLIP 19CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+119:92:6	需钉子：对位串错(split) nbOOO 4A1	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+120:144:8	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
+120:148:8	需钉子：22CLIP 21CLIP	切分无误（seg-detect 1210 放大看图：一字一格；框偏／邻字笔画入框，不并不拆）	QTW/segdetect-1210/thumbs-v4 批图
