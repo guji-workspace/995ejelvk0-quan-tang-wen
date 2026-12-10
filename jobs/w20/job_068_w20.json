@@ -1,0 +1,29 @@
+{
+ "kind": "rerun",
+ "book": "068",
+ "cv": "e7e64bdb4baafeabfb6175838572c27310c554e5",
+ "pipeline": "keben_body_v2",
+ "pages": "32,54,143,193",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 册 068 CV4 要的 evict／hold 拆开后对比：cv dev e7e64bdb，两个开关都 0.95，4 页从 seed_admit 起；产物只做离线对比、不标 main；GUJI-749",
+ "output": {
+  "change": "qtw068-ev1210",
+  "note": "离线对比，不标 main",
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "seed_admit",
+  "to": null
+ },
+ "params": {
+  "seed_admit": {
+   "hold_keep_ref_agree": 0.95,
+   "evict_keep_ref_agree": 0.95
+  }
+ },
+ "checks": {},
+ "base": "main"
+}
