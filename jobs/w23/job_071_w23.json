@@ -1,0 +1,28 @@
+{
+ "kind": "rerun",
+ "book": "071",
+ "cv": "v0.10.58",
+ "pipeline": "keben_body_v2",
+ "pages": "3,74,115",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 071 目录/篇题页补参照（对位排查线 12-10，书库 v108＝grid16，页钉＋撤 none 段）：3 页从 row_segment 起补跑，cv v0.10.58；GUJI-749",
+ "output": {
+  "change": "qtw071-w23",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.58",
+  "code": 13
+ }
+}
