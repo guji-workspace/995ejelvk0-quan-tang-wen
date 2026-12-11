@@ -1,0 +1,27 @@
+{
+ "kind": "rerun",
+ "book": "063",
+ "cv": "v0.10.63",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 063 待审原因重标：cv v0.10.63（ref=□ 归 ref_lacuna）从 char_decide 起，只改标签；GM2 12-11 令；GUJI-785",
+ "output": {
+  "change": "qtw063-w31",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "char_decide",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.63",
+  "code": 13
+ }
+}
