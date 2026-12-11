@@ -1,0 +1,13 @@
+# 𠎝 𠍴 𠌤 三字刻形近字组（Sheldon 12-11 同意登记；样本来自 H-sheldon-qtw-ya-confirm-20261211，81 格人裁）
+name: ya
+chars: [𠎝, 𠍴, 𠌤]
+abstain: []
+min_train: 8
+outsiders: {chars: [億, 儀, 憶, 偲, 倦, 僿], per_char: 40, exclude_family: true}
+cand_score: 0.93
+fold: volume_mod_5
+p_min: 0.98
+sim_model: a6afa658f5f4
+sim_model_path: models/glyph_sim_qtw_v2/model.pt
+norm_stroke: 0
+pair_clf_context: [己已, 已巳, 己巳, 日曰, 千干, 天夭]
