@@ -1,0 +1,27 @@
+{
+ "kind": "rerun",
+ "book": "107",
+ "cv": "v0.10.60",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 107 GUJI-785 待审原因最终重标：cv v0.10.60＋底库 b39（corpus 钉随册 yaml），整册从 char_decide 起；hold_keep_ref_agree 0.95 已在书层；GM2 12-11 统一重标令；GUJI-749",
+ "output": {
+  "change": "qtw107-w28",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "char_decide",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.60",
+  "code": 13
+ }
+}
