@@ -23,3 +23,6 @@
 100:110:5	w21（k14 并格后）premain	切分无误（12-11 切分复查线叠框看图：整页各列一字一格，夹注并/序/一作 各占单格，列数变化为目录页从 none 改 column 的预期）	QTW/segdetect-1210/pins2/g23（本机叠框拼图）
 073:130:2	premain 回退（对位串错 split，bbn 6A1，w23）	切分无误（叠框看图：六藝賦一字一格）	QTW/segdetect-1210/pins2/g23/073_130.png
 091:136:4	premain 新增 FEWER（w23，对比 w21）	切分无误（叠框看图：「蒲盧賦」三字一字一格，其余列同；目录页参照 none 改 column 的预期）	QTW/segdetect-1210/pins2/g23/091_136.png
+114:95:2	premain 新增 FEWER（w23，对比 w21）	切分无误（叠框看图：整页 9 列一字一格，并/序 夹注各占单格；目录页列数变化为预期）	QTW/segdetect-1210/pins2/g23/114_95.png
+114:95:3	premain 新增 FEWER（w23，对比 w21）	切分无误（叠框看图：整页 9 列一字一格，并/序 夹注各占单格；目录页列数变化为预期）	QTW/segdetect-1210/pins2/g23/114_95.png
+114:95:5	premain 新增 FEWER（w23，对比 w21）	切分无误（叠框看图：整页 9 列一字一格，并/序 夹注各占单格；目录页列数变化为预期）	QTW/segdetect-1210/pins2/g23/114_95.png
