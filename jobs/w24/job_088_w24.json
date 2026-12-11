@@ -1,0 +1,27 @@
+{
+ "kind": "rerun",
+ "book": "088",
+ "cv": "v0.10.58",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 088 GUJI-785 待审原因标签修复：cv v0.10.58＋manager v0.7.135，整册从 char_decide 起重标（出包后 land 就地覆盖）；GUJI-749",
+ "output": {
+  "change": "qtw088-w24",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "char_decide",
+  "to": null
+ },
+ "params": null,
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.58",
+  "code": 13
+ }
+}
