@@ -1,0 +1,28 @@
+{
+ "kind": "rerun",
+ "book": "119",
+ "cv": "v0.10.58",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 119 GUJI-787 框偏页（切分线钉 rev 2397362）：从 row_segment 起补跑 p[131]，cv v0.10.58；GUJI-749",
+ "output": {
+  "change": "qtw119-w25",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.58",
+  "code": 13
+ },
+ "pages": "131"
+}

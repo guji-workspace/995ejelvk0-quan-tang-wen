@@ -1,0 +1,27 @@
+{
+ "kind": "rerun",
+ "book": "072",
+ "cv": "v0.10.58",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 072 试点：3a 形近字对放行名单（glyph_match.stages.pair.final_pairs，12-10 写册层）从 glyph_match 起重跑，cv v0.10.58（Sheldon 12-10 要 3a 判掉更多）；GUJI-749",
+ "output": {
+  "change": "qtw072-w26",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "glyph_match",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.58",
+  "code": 13
+ }
+}
