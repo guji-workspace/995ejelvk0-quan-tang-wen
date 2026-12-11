@@ -1,0 +1,27 @@
+{
+ "kind": "rerun",
+ "book": "082",
+ "cv": "v0.10.61",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 082 3a 重跑：glyph_match 起（册层 final_pairs 18 对此前未生效），cv v0.10.61＋b40，与 w29 对比待审；Sheldon 12-11 要 3a 判掉更多；GUJI-785",
+ "output": {
+  "change": "qtw082-w30",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "glyph_match",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.61",
+  "code": 13
+ }
+}
