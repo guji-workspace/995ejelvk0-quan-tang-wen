@@ -1,0 +1,27 @@
+{
+ "kind": "rerun",
+ "book": "103",
+ "cv": "v0.10.67",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 103 Kanripo 缺字占位统一判据（□■▢◻◼⬤▲）：cv v0.10.67 从 align_ref 起只重标标签；协调者 12-12 令；GUJI-785",
+ "output": {
+  "change": "qtw103-w32",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "align_ref",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.67",
+  "code": 13
+ }
+}
