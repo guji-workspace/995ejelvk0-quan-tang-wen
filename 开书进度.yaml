@@ -1,3 +1,6 @@
+# ⚠ 12-14 标注：本文件停在 11-06（册 005–015、r13b），**已不是当前状态**，只作开书阶段（先行册到粗校 r13b）的历史记录。
+#   现状：001–060 已出 v0.1、061–120 在 4a 压待审（1–120 册待审 2175，12-14），册号 3 位（001–248），书库 corpus v108 起，cv 0.10.x。
+#   现在的进度看：项目聊天里的目标与待办卡、书仓 经验/、/mnt/project-files/QTW/（4a-trial-1213/ 问题清单等）。
 # 开书进度：本书开书流程的唯一当前状态（格式见 guji-manager doc/01-开新书/开书全流程.md 第五节）
 # 会话换了、容器回收了，读这份就能续上。改动随进度提交。
 book_id: 995ejelvk0
@@ -5,7 +8,7 @@ title: 欽定全唐文（嘉慶內府本）
 ws_repo: guji-workspace/995ejelvk0-quan-tang-wen
 goal: v0.1
 pilot_vols: ["04", "05"]          # 用户 10-31 定册 05 为第二先行册
-vols: {registered: "01-64", total: 248, by_ws_pointer: "01-64（10-31 补写）"}
+vols: {registered: "001-248（3 位册号，11-03 起；此行 12-14 更新，原为 01-64）", total: 248}
 reference: {source: "Kanripo KR4h0168", file: qtw_kanripo_grid.txt, line_is_column: true}
 glyph_borrow: [siku-zongmu]
 approvals:
