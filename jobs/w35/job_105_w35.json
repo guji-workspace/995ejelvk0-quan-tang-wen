@@ -3,11 +3,11 @@
  "book": "105",
  "cv": "v0.10.67",
  "pipeline": "keben_body_v2",
- "pages": "64",
+ "pages": "64,126",
  "force": true,
  "ws_glob": "995ejelvk0-*",
  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
- "why": "QTW 105 切分线 12-15 三批疑格新钉补跑页 64：cv v0.10.67（同 ★main）从 row_segment 起，corpus 钉随册 yaml 87，glyph_candidate 关（老 cv 不认 font_rerank）；GUJI-749",
+ "why": "QTW 105 切分线 12-15 三批疑格新钉补跑页 64,126：cv v0.10.67（同 ★main）从 row_segment 起，corpus 钉随册 yaml 87，glyph_candidate 关（老 cv 不认 font_rerank）；GUJI-749",
  "output": {
   "change": "qtw105-w35",
   "note": null,
