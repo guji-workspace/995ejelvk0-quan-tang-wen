@@ -1,0 +1,33 @@
+{
+ "kind": "rerun",
+ "book": "105",
+ "cv": "v0.10.67",
+ "pipeline": "keben_body_v2",
+ "pages": "64",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 105 切分线 12-15 三批疑格新钉补跑页 64：cv v0.10.67（同 ★main）从 row_segment 起，corpus 钉随册 yaml 87，glyph_candidate 关（老 cv 不认 font_rerank）；GUJI-749",
+ "output": {
+  "change": "qtw105-w35",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "cv0.10.67-c87-g-731744-k13-qtw105-w32-a4",
+ "book_overrides": {
+  "corpus": 87,
+  "cv_version": "0.10.67",
+  "code": 13
+ }
+}
