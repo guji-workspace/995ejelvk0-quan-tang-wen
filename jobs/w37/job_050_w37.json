@@ -1,0 +1,33 @@
+{
+ "kind": "rerun",
+ "book": "050",
+ "cv": "v0.10.74",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 050 ref_* 无 kind，GM2 改标矩阵要求从 char_decide 重标：cv v0.10.74；glyph_candidate 关；GUJI_CORPUS_DRIFT=warn；GUJI-749",
+ "output": {
+  "change": "qtw050-w37",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "steps": {
+  "from": "char_decide",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.74",
+  "code": 13
+ }
+}
