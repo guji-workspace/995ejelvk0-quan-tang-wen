@@ -1,0 +1,27 @@
+{
+ "kind": "rerun",
+ "book": "064",
+ "cv": "v0.10.74",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 064 切分类待审重标（扁字并格豁免、strong_agree 认码位异体、稀见异体人定对、形近护栏认全部登记对、字史通道）：cv v0.10.74 从 char_decide 起；协调者 12-16 令",
+ "output": {
+  "change": "qtw064-w36",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "char_decide",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "cv_version": "0.10.74",
+  "code": 13
+ }
+}
