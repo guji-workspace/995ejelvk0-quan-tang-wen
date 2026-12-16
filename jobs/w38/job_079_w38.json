@@ -1,0 +1,33 @@
+{
+ "kind": "rerun",
+ "book": "079",
+ "cv": "v0.10.67",
+ "pipeline": "keben_body_v2",
+ "pages": "122",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 079 切分线 12-16 参校不一致线新钉补跑页 122：cv v0.10.67（同 ★main）row_segment 起，corpus 85，glyph_candidate 关；GUJI-749",
+ "output": {
+  "change": "qtw079-w38",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "cv0.10.67-c85-g-731744-k13-qtw079-w35",
+ "book_overrides": {
+  "corpus": 85,
+  "cv_version": "0.10.67",
+  "code": 13
+ }
+}
