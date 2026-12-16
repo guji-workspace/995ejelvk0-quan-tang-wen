@@ -1,0 +1,33 @@
+{
+ "kind": "rerun",
+ "book": "077",
+ "cv": "v0.10.67",
+ "pipeline": "keben_body_v2",
+ "pages": "47",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 077 CV2 三批切分判读 12-16 钉补跑页 47：cv v0.10.67（同 ★main）row_segment 起，corpus 88，glyph_candidate 关；GUJI-749",
+ "output": {
+  "change": "qtw077-w39",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "cv0.10.67-c88-g-731744-k13-qtw077-w32-a5",
+ "book_overrides": {
+  "corpus": 88,
+  "cv_version": "0.10.67",
+  "code": 13
+ }
+}
