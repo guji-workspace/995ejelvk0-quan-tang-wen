@@ -1,0 +1,35 @@
+{
+ "kind": "rerun",
+ "book": "043",
+ "cv": "v0.10.74",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 043 戶→户 书级码位参数生效（码位线 09d97e6）：按 CV0 配方，沿现 main 包 cv0.10.74，只含戶/戸的页，seed_admit 起；对比后只有戶→户 变才收；GUJI-793",
+ "output": {
+  "change": "qtw043-w43",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "steps": {
+  "from": "seed_admit",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "corpus": 83,
+  "cv_version": "0.10.74",
+  "code": 13
+ },
+ "pages": "6,14,49,63,72,114,118,124,141,144,150,160,166"
+}
