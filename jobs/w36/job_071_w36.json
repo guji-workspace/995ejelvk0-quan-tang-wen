@@ -6,7 +6,7 @@
  "force": true,
  "ws_glob": "995ejelvk0-*",
  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
- "why": "QTW 071 切分类待审重标（扁字并格豁免、strong_agree 认码位异体、稀见异体人定对、形近护栏认全部登记对、字史通道）：cv v0.10.74 从 char_decide 起；协调者 12-16 令",
+ "why": "QTW 071 切分类待审重标（扁字并格豁免、strong_agree 认码位异体、稀见异体人定对、形近护栏认全部登记对、字史通道）：cv v0.10.74 从 char_decide 起；协调者 12-16 令；glyph_candidate 关（老 cv 不认 font_rerank）",
  "output": {
   "change": "qtw071-w36",
   "note": null,
