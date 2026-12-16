@@ -1,0 +1,35 @@
+{
+ "kind": "rerun",
+ "book": "079",
+ "cv": "v0.10.74",
+ "pipeline": "keben_body_v2",
+ "pages": "57",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 079 语料 v109（折行重排＋参校明显错勘误＋目录块）出号后，受影响页从 align_ref 起补跑；cv 0.10.74，glyph_candidate 关，GUJI_CORPUS_DRIFT=warn；GUJI-793",
+ "output": {
+  "change": "qtw079-w42",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "steps": {
+  "from": "align_ref",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "corpus": 86,
+  "cv_version": "0.10.74",
+  "code": 13
+ }
+}
