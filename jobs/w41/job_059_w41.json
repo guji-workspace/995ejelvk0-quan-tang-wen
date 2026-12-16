@@ -1,0 +1,34 @@
+{
+ "kind": "rerun",
+ "book": "059",
+ "cv": "v0.10.74",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 059 p185 从 cell_shrink 补跑：钉成 blank 的藏书印下沿格22 旧 cv0.9.4 包当字块，v0.10.74 不再出字块致 char_decide 失败（CV2 12-16 查）；不改钉不改码；GUJI-749",
+ "output": {
+  "change": "qtw059-w41",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "steps": {
+  "from": "cell_shrink",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "cv0.9.4-c80-g-c07e2d-k13-qtw059-v99b-a2",
+ "book_overrides": {
+  "cv_version": "0.10.74",
+  "code": 13
+ },
+ "pages": "185"
+}
