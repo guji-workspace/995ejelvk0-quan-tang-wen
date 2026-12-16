@@ -1,0 +1,33 @@
+{
+ "kind": "rerun",
+ "book": "109",
+ "cv": "v0.10.67",
+ "pipeline": "keben_body_v2",
+ "pages": "108",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 109 CV2 12-16 钉子补跑页 108（GUJI-794）：row_segment 起，base=现 ★main",
+ "output": {
+  "change": "qtw109-w40",
+  "note": null,
+  "pack": true
+ },
+ "env": {},
+ "steps": {
+  "from": "row_segment",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "cv0.10.67-c85-g-731744-k13-qtw109-w35",
+ "book_overrides": {
+  "corpus": 85,
+  "cv_version": "0.10.67",
+  "code": 13
+ }
+}
