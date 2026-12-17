@@ -1,0 +1,31 @@
+{
+ "kind": "rerun",
+ "book": "109",
+ "cv": "v0.11.22",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 109 page_fill:2（CV2 A/B：已有对位不改，只补页内缺字）：cv 0.11.22、书库 v111＋b42，局部 5 页 align_ref 起；GUJI-793/794",
+ "output": {
+  "change": "qtw109-w49",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "steps": {
+  "from": "align_ref",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "corpus": 89,
+  "cv_version": "0.11.22",
+  "code": 13
+ },
+ "pages": "12,47,73,97,150"
+}
