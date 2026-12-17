@@ -1,0 +1,31 @@
+{
+ "kind": "rerun",
+ "book": "080",
+ "cv": "v0.11.29",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 080 8 对异体「区分开」（cv v0.11.29）受影响页，char_decide 起 --force，局部 1 页；GUJI-793",
+ "output": {
+  "change": "qtw080-w50",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "steps": {
+  "from": "char_decide",
+  "to": null
+ },
+ "params": {},
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "corpus": 87,
+  "cv_version": "0.11.29",
+  "code": 13
+ },
+ "pages": "98"
+}
