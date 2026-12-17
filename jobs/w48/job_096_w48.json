@@ -1,0 +1,35 @@
+{
+ "kind": "rerun",
+ "book": "096",
+ "cv": "8d81165f4045833d91adcf100993b63ea50ed13d",
+ "pipeline": "keben_body_v2",
+ "pages": "129",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 096 语料 v111（grid19：折行重排补 e9244–e9246，096册第129页错位起点改到真起点）；从 align_ref 起单页补跑；cv 0.11.20，GUJI_CORPUS_DRIFT=warn",
+ "output": {
+  "change": "qtw096-w48",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "steps": {
+  "from": "align_ref",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "corpus": 88,
+  "cv_version": "0.11.20",
+  "code": 13
+ }
+}
