@@ -1,0 +1,34 @@
+{
+ "kind": "rerun",
+ "book": "061",
+ "cv": "v0.10.74",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 061 戶→户 书级码位改为 戶→戸（Sheldon 12-17 看图）已推中心库，重跑，从 char_decide 起重跑；GUJI_CORPUS_DRIFT=warn，glyph_candidate 关；GUJI-793",
+ "output": {
+  "change": "qtw061-w45",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "steps": {
+  "from": "align_ref",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "corpus": 88,
+  "cv_version": "0.10.74",
+  "code": 13
+ }
+}
