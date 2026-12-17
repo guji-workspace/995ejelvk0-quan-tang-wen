@@ -1,7 +1,7 @@
 {
  "kind": "rerun",
  "book": "055",
- "cv": "347b9586698da5ce3064b6a9b4d4f85a7fb0a784",
+ "cv": "8d81165f4045833d91adcf100993b63ea50ed13d",
  "pipeline": "keben_body_v2",
  "pages": "41",
  "force": true,
@@ -28,8 +28,8 @@
  "checks": {},
  "base": "main",
  "book_overrides": {
-  "corpus": 84,
-  "cv_version": "0.10.57",
+  "corpus": 85,
+  "cv_version": "0.11.20",
   "code": 13
  }
 }

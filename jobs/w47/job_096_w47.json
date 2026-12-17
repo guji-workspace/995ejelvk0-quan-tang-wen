@@ -1,13 +1,13 @@
 {
  "kind": "rerun",
  "book": "096",
- "cv": "07367310e072caa0ca7d9b9f6d5c4c17a886f6e8",
+ "cv": "8d81165f4045833d91adcf100993b63ea50ed13d",
  "pipeline": "keben_body_v2",
  "pages": "129",
  "force": true,
  "ws_glob": "995ejelvk0-*",
  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
- "why": "QTW 096 语料 v110（grid18：折行重排 e9200–e9243＋参校明显错勘误＋目录块；册 yaml 改指 grid18）受影响页从 align_ref 起补跑，接 w42（w42 因册 yaml 仍指旧 grid，没用上新语料）；cv 0.10.74，GUJI_CORPUS_DRIFT=warn；GUJI-793",
+ "why": "QTW 096 语料 v110（grid18：折行重排 e9200–e9243＋参校明显错勘误＋目录块；册 yaml 改指 grid18）受影响页从 align_ref 起补跑，接 w42（w42 因册 yaml 仍指旧 grid，没用上新语料）；cv 0.11.20（底库 b42），GUJI_CORPUS_DRIFT=warn；GUJI-793",
  "output": {
   "change": "qtw096-w47",
   "note": null,
@@ -28,8 +28,8 @@
  "checks": {},
  "base": "main",
  "book_overrides": {
-  "corpus": 86,
-  "cv_version": "0.10.74",
+  "corpus": 87,
+  "cv_version": "0.11.20",
   "code": 13
  }
 }
