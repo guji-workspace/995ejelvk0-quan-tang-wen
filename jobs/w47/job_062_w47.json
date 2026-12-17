@@ -1,0 +1,35 @@
+{
+ "kind": "rerun",
+ "book": "062",
+ "cv": "07367310e072caa0ca7d9b9f6d5c4c17a886f6e8",
+ "pipeline": "keben_body_v2",
+ "pages": "74",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 062 语料 v110（grid18：折行重排 e9200–e9243＋参校明显错勘误＋目录块；册 yaml 改指 grid18）受影响页从 align_ref 起补跑，接 w42（w42 因册 yaml 仍指旧 grid，没用上新语料）；cv 0.10.74，GUJI_CORPUS_DRIFT=warn；GUJI-793",
+ "output": {
+  "change": "qtw062-w47",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "steps": {
+  "from": "align_ref",
+  "to": null
+ },
+ "params": {
+  "glyph_candidate": {
+   "enabled": false
+  }
+ },
+ "checks": {},
+ "base": "main",
+ "book_overrides": {
+  "corpus": 89,
+  "cv_version": "0.10.74",
+  "code": 13
+ }
+}
