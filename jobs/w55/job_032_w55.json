@@ -1,27 +1,25 @@
 {
  "kind": "rerun",
  "book": "032",
- "cv": "v0.9.4",
+ "cv": "v0.12.19",
  "pipeline": "keben_body_v2",
  "force": true,
  "ws_glob": "995ejelvk0-*",
  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
- "why": "QTW 032 p68 短页被判 label 整页跳过、书文 0 字；册 yaml 写 page_kinds.body: [68]；只补跑这一页（base:null 整页从头，包里只放这页），cv 按本册现役主包 0.9.4。",
+ "why": "QTW 032 短页（page_kinds.body）单页补跑：cv v0.12.19＋现行语料（钉 85＝b45＋书库 v111），CV0 12-23 定；产物单独存包、不标 main、不自动落书文，之后用 land --only-pages 只给这一页补字，逐字对原图，定不了挂待审；原主包不动。",
  "output": {
-  "change": "qtw032-w55",
+  "change": "qtw032-w55-p",
   "note": null,
   "pack": true
- },
- "env": {
-  "GUJI_CORPUS_DRIFT": "warn"
  },
  "params": {},
  "checks": {},
  "book_overrides": {
-  "corpus": 84,
-  "cv_version": "0.9.4",
+  "corpus": 85,
+  "cv_version": "0.12.19",
   "code": 13
  },
  "pages": "68",
- "base": null
+ "base": null,
+ "env": {}
 }
