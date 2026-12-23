@@ -6,7 +6,7 @@
  "force": true,
  "ws_glob": "995ejelvk0-*",
  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
- "why": "QTW 062 p189 册末短页（3 列祭文末段）被判 label 整页跳过、书文 0 字；册 yaml 写 page_kinds.body=[189] 后只补这一页，整页从头跑（--fresh，铺底包 062/main 记了混版本不能按页铺底）（cv v0.11.29 主包版本，页级开关表）；缺字页诊断，问题归类表 D13",
+ "why": "QTW 062 p189 册末短页（3 列祭文末段）被判 label 整页跳过、书文 0 字；册 yaml 写 page_kinds.body=[189] 后只补这一页，整页从头跑（--fresh，铺底包 062/main 记了混版本不能按页铺底）（cv v0.11.29 主包版本，页级开关表）；缺字页诊断，问题归类表 D13 带邻页 187-189（自动配页 page_map strict 单页配不上，CV0 12-23）：邻页产物只进本单的包、不落书文、不进主包，书文只落缺字的那一页。",
  "output": {
   "change": "qtw062-w55",
   "note": null,
@@ -22,6 +22,6 @@
   "cv_version": "0.11.29",
   "code": 13
  },
- "pages": "189",
+ "pages": "187-189",
  "base": null
 }

@@ -6,7 +6,7 @@
  "force": true,
  "ws_glob": "995ejelvk0-*",
  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
- "why": "QTW 032 短页（page_kinds.body）单页补跑：cv v0.12.19＋现行语料（钉 85＝b45＋书库 v111），CV0 12-23 定；产物单独存包、不标 main、不自动落书文，之后用 land --only-pages 只给这一页补字，逐字对原图，定不了挂待审；原主包不动。",
+ "why": "QTW 032 短页（page_kinds.body）单页补跑：cv v0.12.19＋现行语料（钉 85＝b45＋书库 v111），CV0 12-23 定；产物单独存包、不标 main、不自动落书文，之后用 land --only-pages 只给这一页补字，逐字对原图，定不了挂待审；原主包不动。 带邻页 66-70（自动配页 page_map strict 单页配不上，CV0 12-23）：邻页产物只进本单的包、不落书文、不进主包，书文只落缺字的那一页。",
  "output": {
   "change": "qtw032-w55-p",
   "note": null,
@@ -19,7 +19,7 @@
   "cv_version": "0.12.19",
   "code": 13
  },
- "pages": "68",
+ "pages": "66-70",
  "base": null,
  "env": {}
 }
