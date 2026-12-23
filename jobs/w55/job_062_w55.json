@@ -1,0 +1,27 @@
+{
+ "kind": "rerun",
+ "book": "062",
+ "cv": "v0.11.29",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 062 p189 册末短页（3 列祭文末段）被判 label 整页跳过、书文 0 字；册 yaml 写 page_kinds.body=[189] 后只补这一页，整页从头跑（--fresh，铺底包 062/main 记了混版本不能按页铺底）（cv v0.11.29 主包版本，页级开关表）；缺字页诊断，问题归类表 D13",
+ "output": {
+  "change": "qtw062-w55",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "params": {},
+ "checks": {},
+ "book_overrides": {
+  "corpus": 91,
+  "cv_version": "0.11.29",
+  "code": 13
+ },
+ "pages": "189",
+ "base": null
+}
