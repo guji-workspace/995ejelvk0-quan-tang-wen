@@ -1,0 +1,27 @@
+{
+ "kind": "rerun",
+ "book": "032",
+ "cv": "v0.9.4",
+ "pipeline": "keben_body_v2",
+ "force": true,
+ "ws_glob": "995ejelvk0-*",
+ "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+ "why": "QTW 032 p68 短页被判 label 整页跳过、书文 0 字；册 yaml 写 page_kinds.body: [68]；只补跑这一页（base:null 整页从头，包里只放这页），cv 按本册现役主包 0.9.4。",
+ "output": {
+  "change": "qtw032-w55",
+  "note": null,
+  "pack": true
+ },
+ "env": {
+  "GUJI_CORPUS_DRIFT": "warn"
+ },
+ "params": {},
+ "checks": {},
+ "book_overrides": {
+  "corpus": 84,
+  "cv_version": "0.9.4",
+  "code": 13
+ },
+ "pages": "68",
+ "base": null
+}
