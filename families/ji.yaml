@@ -1,0 +1,15 @@
+# 𣗥棘 刻形近字族（补齐仓库 spec：对应中心 D1 config/groups/family/ji.json）
+# rev=2396353 ingested_at=2026-12-11T02:34:27.009Z n_train={"𣗥": 52, "棘": 162, "他": 166} held=(n=380, err_hard=0, give=172, give_err=0)
+# 注：中心模型 JSON 未保存原始 outsiders 字符列表（仅记录 他 类样本数 166）；重跑 outsiders 阶段前需补全。
+name: ji
+chars: [𣗥, 棘]
+abstain: []
+min_train: 8
+outsiders: {chars: [], per_char: 40, exclude_family: true}
+cand_score: 0.93
+fold: volume_mod_5
+p_min: 0.98
+sim_model: a6afa658f5f4
+sim_model_path: models/glyph_sim_qtw_v2/model.pt
+norm_stroke: 0
+pair_clf_context: [己已, 已巳, 己巳, 日曰, 千干, 天夭]
