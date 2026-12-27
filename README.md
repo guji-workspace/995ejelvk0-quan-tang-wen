@@ -4,7 +4,7 @@
 |---|---|
 | book-index 条目 | `Book/…/995ejelvk0-…json`；作品 Work `d59f2nqla48x`，一千卷首四卷 |
 | 底本 | 清華大學圖書館藏，CADAL 扫描，Commons `Category:欽定全唐文`（`CADAL01022799`–`CADAL01023293` 的「卷N-N+1」件） |
-| 页表 | R2 `995ejelvk0/<册>`；册名 01…，约 184 页/册，分册表见 ai-team／项目文件 A31/全唐文选本/分册表.md |
+| 页表 | R2 `995ejelvk0/<册>`；册名 `001–248`（3 位，2026-11-03 迁移），约 184 页/册，分册表见 ai-team／项目文件 A31/全唐文选本/分册表.md |
 | 控制台 URL id | `995ejelvk0`（`workspace.yaml`，书 ID） |
 
 2026-10-28 A31 开档。取代九月 `qtw-draft` 的旧登记（旧 06–10 册的页表被新册覆盖）。通用步骤见 ai-team `通用/新开一部书.md`。
@@ -28,7 +28,7 @@
 2026-10-30 起一部书一个仓：本仓根目录即工作区（`GUJI_WORKSPACE` 指向本仓根），原先在
 `open-guji/guji-workspace` 的 `995ejelvk0-欽定全唐文清嘉慶二十一年揚州刻本內府本/` 搬来，内容不变。
 册配置、字形库、人裁、参校语料在中心库（工作区 id `995ejelvk0`（书 ID；2026-10-30 由短 id `qtw` 改来）），搬仓不动它们：`guji db pull -w <本仓根>`。
-字形库借库 `glyph_lib.borrow: [siku-zongmu]` 指的是中心库里的字形库，不是 git 仓；旧仓 `siku-zongmu-workspace` 已归档。
+字形库自 2026-11-05 r11 起已停止借用 `siku-zongmu`（独立使用本书字形库；旧仓 `siku-zongmu-workspace` 已归档）。
 
 书级代码打 tag（`code/` 出新版 k<N> 后）：本地 `git tag k<N> <提交> && git push origin k<N>`；云端会话走 ai-team 中转站
 `python3 process/tag.py guji-workspace/<本仓> <40 位提交号> k<N> "说明"`（只认 main 上的提交）。别改 `code/` 下已发版的文件来记这些说明——
