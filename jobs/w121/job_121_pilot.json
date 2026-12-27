@@ -1,0 +1,34 @@
+{
+  "kind": "rerun",
+  "book": "121",
+  "cv": "v0.12.48",
+  "cv_ref": "v0.12.48",
+  "pipeline": "keben_body_v2",
+  "pages": "all",
+  "base": null,
+  "steps": {
+    "from": null,
+    "to": null
+  },
+  "force": true,
+  "no_reuse": true,
+  "ws_glob": "995ejelvk0-*",
+  "ws_repo": "guji-workspace/995ejelvk0-quan-tang-wen",
+  "why": "QTW 册 121（卷471–474，158页）试点首跑：v0.12.48 + corpus=1（b51+v111 qtw_kanripo_grid19.txt）+ code=13，不标 main、不自动推 uid，待验收后再放开 122–125。",
+  "output": {
+    "change": "qtw121-pilot-r1",
+    "note": "pilot 121 (v0.12.48 + b51 + v111)",
+    "pack": true,
+    "no_main": "QTW 121 试点首跑，待验收后再标 main"
+  },
+  "params": null,
+  "checks": {},
+  "env": {
+    "GUJI_UID_AUTO_PUSH": "0"
+  },
+  "book_overrides": {
+    "corpus": 1,
+    "cv_version": "0.12.48",
+    "code": 13
+  }
+}
