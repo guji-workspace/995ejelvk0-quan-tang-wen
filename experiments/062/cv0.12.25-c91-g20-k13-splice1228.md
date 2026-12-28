@@ -181,3 +181,4 @@ reference_profile:
 
 ## 记事
 
+- 2026-12-28T22:40:36Z ★ 标为 main
