@@ -1,0 +1,27 @@
+{
+ "corpus_version": 50,
+ "created": "2026-11-11",
+ "built_with": {
+  "cv_version": "0.6.38",
+  "cv_commit": "eafd98e1"
+ },
+ "note": "切分线 11-11 f3：短列与帝号列 cuts、017 p163 目录帝号行、两列表空",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27662776,
+   "sha256": "b4ce540b1008539ee490e0098eccb8220b8c1de59b856657c95f7c33d00f533e",
+   "store": "r2"
+  }
+ ]
+}

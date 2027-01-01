@@ -1,0 +1,27 @@
+{
+ "corpus_version": 38,
+ "created": "2026-11-10",
+ "built_with": {
+  "cv_version": "0.6.31",
+  "cv_commit": "d42e895e"
+ },
+ "note": "切分线：冷启动/难认字页标切分有问题 13 格，qtw_layout 9 行 cuts/notes（001 p72/105/162/171/182、002 p118、003 p1/p122）",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27617797,
+   "sha256": "ac5da8ca62a86b7a7021fd3552b0c9f3b6be78db4c01591f1b5207b73df62865",
+   "store": "r2"
+  }
+ ]
+}

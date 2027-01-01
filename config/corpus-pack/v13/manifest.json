@@ -1,0 +1,20 @@
+{
+ "corpus_version": 13,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.2",
+  "cv_commit": "f731ebef"
+ },
+ "note": "切分线：r9b 审页切分有问题——删 7 行短列／错格位表行（010:114:9 011:17:9 008:186:6 007:190:8 009:136:2 012:113:9 009:97:3），补 008:149:2、011:45:2 卷首帝名列 pitch free",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615732,
+   "sha256": "ad8e6b85af9c941d624ea37f6bf32093af40218cdcac7ca3101ac0d808e3c54e",
+   "store": "r2"
+  }
+ ]
+}

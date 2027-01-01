@@ -1,0 +1,20 @@
+{
+ "corpus_version": 22,
+ "created": "2026-11-05",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列 e017：013p151 第 9 列末「兮」挪回（guji-manager #216）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615723,
+   "sha256": "64750a9979ef866c5d055774466d3969e2165e154e6e9c75ac2f317f7344c46a",
+   "store": "r2"
+  }
+ ]
+}

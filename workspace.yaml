@@ -5,3 +5,4 @@ id: 995ejelvk0
 # 缺例字放行格自动回库（Sheldon 11-17 16:15 PST 定；要 guji-manager 含 #617；GUJI_AUTO_BACKFILL=0 临时关；回库后 db sync 只在有全量库的机器做）
 glyph_lib:
   auto_backfill: true
+storage: git   # 书仓为真源（12-31）；去掉这行回 D1 模式

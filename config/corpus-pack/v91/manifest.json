@@ -1,0 +1,27 @@
+{
+ "corpus_version": 91,
+ "created": "2026-11-29",
+ "built_with": {
+  "cv_version": "0.9.6",
+  "cv_commit": "543fca67"
+ },
+ "note": "书库 v91：Kanripo 半叶分界挪正 618 处（卷117–238，册 031–060；待审 S2 首列／末列 ref_gap 查出；book-text #538）（切分线 11-29）",
+ "base": 35,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27867739,
+   "sha256": "47c207c3184e4f8bb52f5d976d18a112a9498b359ba7f475acdf2b15a2d69758",
+   "store": "r2"
+  }
+ ]
+}

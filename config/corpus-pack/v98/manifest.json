@@ -1,0 +1,67 @@
+{
+ "corpus_version": 98,
+ "created": "2026-12-06",
+ "built_with": {
+  "cv_version": "0.10.35",
+  "cv_commit": "daa937200"
+ },
+ "note": "书库 v98：dev＋qtw-fold-batch（e9000–e9136 折口/扫描缺叶/批C）后的新 qtw_kanripo_grid7.txt（ORD_HALF 关，目录尾用 v92）；只给 061–120 换号（成片页列 12-06）",
+ "base": 38,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27868533,
+   "sha256": "d5fe8f8365a94cd1b9a15676dc5f834d5bab8b78ee75dd4a931d95e259c48d84",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid3.txt",
+   "size": 27869225,
+   "sha256": "f6fe491d66d138ac751665ca999094173f2be937e38b73e987866853fa0e2376",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid4.txt",
+   "size": 27867995,
+   "sha256": "8cfb5141eb92da1c85bd225391d1b44b06469116479216cb82f94f5cb85c7b44",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid5.txt",
+   "size": 27867367,
+   "sha256": "3803c4963b11bf29dbf37471b5fc83ab6134ab6369f277ad42744691cea4d2d3",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid6.txt",
+   "size": 27867054,
+   "sha256": "2addbcba3b1cfb7276ba6e8d6c6341ff17c66e665a51e726ac3ec11681bc4575",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid7.txt",
+   "size": 27866967,
+   "sha256": "306534b0643146345453f657714098071d1caba291374515210500275910b3f2",
+   "store": "r2"
+  }
+ ]
+}

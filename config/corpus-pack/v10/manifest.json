@@ -1,0 +1,20 @@
+{
+ "corpus_version": 10,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.2",
+  "cv_commit": "c4f2b29c"
+ },
+ "note": "切分线：卷首题下帝名列 69 行标 pitch: free（cv #1022，不套等距格网）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615732,
+   "sha256": "b52e9a1d0d64c3c61f13d8fe65b8107ec521152000d6cf85d337c5e10a9041b4",
+   "store": "r2"
+  }
+ ]
+}

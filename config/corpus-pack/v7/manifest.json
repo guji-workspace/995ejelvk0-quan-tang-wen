@@ -1,0 +1,20 @@
+{
+ "corpus_version": 7,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列 errata-7：Kanripo 编坏的走之底组字「楃□X」按 1 字计，全书 12 处（guji-manager #66）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615712,
+   "sha256": "43ca085cb62b14538dcb1585b5fba47d79c746651622053baf1cf4c3928ed744",
+   "store": "r2"
+  }
+ ]
+}

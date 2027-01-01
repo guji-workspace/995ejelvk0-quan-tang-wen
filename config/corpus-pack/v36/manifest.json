@@ -1,0 +1,27 @@
+{
+ "corpus_version": 36,
+ "created": "2026-11-09",
+ "built_with": {
+  "cv_version": "0.6.30",
+  "cv_commit": "bdba0c81"
+ },
+ "note": "切分线 c35 第一层：15 列格位表",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27617797,
+   "sha256": "ac5da8ca62a86b7a7021fd3552b0c9f3b6be78db4c01591f1b5207b73df62865",
+   "store": "r2"
+  }
+ ]
+}

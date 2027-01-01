@@ -1,0 +1,20 @@
+{
+ "corpus_version": 14,
+ "created": "2026-11-05",
+ "built_with": {
+  "cv_version": "0.6.2",
+  "cv_commit": "76b74316"
+ },
+ "note": "切分线：r9b 审页第四波，短尾列 013:16:6、015:102:9、014:20:1 pitch free",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615732,
+   "sha256": "ad8e6b85af9c941d624ea37f6bf32093af40218cdcac7ca3101ac0d808e3c54e",
+   "store": "r2"
+  }
+ ]
+}

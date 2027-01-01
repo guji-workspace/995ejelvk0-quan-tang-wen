@@ -1,0 +1,20 @@
+{
+ "corpus_version": 8,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.1",
+  "cv_commit": "62b64e2f"
+ },
+ "note": "切分线：格位表去假抬头（raised>0 的 164 行顺移成 1 起、5 行 23 格的删，全唐文无抬头）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615712,
+   "sha256": "43ca085cb62b14538dcb1585b5fba47d79c746651622053baf1cf4c3928ed744",
+   "store": "r2"
+  }
+ ]
+}

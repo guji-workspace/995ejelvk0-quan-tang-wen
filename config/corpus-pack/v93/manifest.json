@@ -1,0 +1,27 @@
+{
+ "corpus_version": 93,
+ "created": "2026-12-02",
+ "built_with": {
+  "cv_version": "0.10.0",
+  "cv_commit": "9cfb19a79"
+ },
+ "note": "书库 v93：工作区文件同 v92（含 Kanripo 半叶分界挪正），底库 b27，专供 001–030 在 cv v0.7.104（同 vj main）上按页补跑（总览 12-02 切分批7；v82 的 qtw_kanripo_grid 已被 v90/v91 改，执行机校验不过）",
+ "base": 27,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27868533,
+   "sha256": "d5fe8f8365a94cd1b9a15676dc5f834d5bab8b78ee75dd4a931d95e259c48d84",
+   "store": "r2"
+  }
+ ]
+}

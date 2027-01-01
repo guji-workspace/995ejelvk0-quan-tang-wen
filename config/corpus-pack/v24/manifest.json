@@ -1,0 +1,20 @@
+{
+ "corpus_version": 24,
+ "created": "2026-11-07",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列：e018/e019 毌→毋（005p182、007p107，guji-manager #301）；目录尾 㣥→羣 5 处、07p67 毌→毋",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615723,
+   "sha256": "3dbe31e3381ef3d4921bcb639e1448581802484189eb326634edba6787bced2f",
+   "store": "r2"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "corpus_version": 53,
+ "created": "2026-11-12",
+ "built_with": {
+  "cv_version": "0.7.13",
+  "cv_commit": "ee09504d"
+ },
+ "note": "v53 切分线 11-12 031–045 开工：15 册正文页按卷逐页钉 2,416 页、勘误 e025 补 0113-07b／e026 删 0164-19b 半叶头",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27662746,
+   "sha256": "3132e975b0c47ca21dda5b4f1f28b632ecf51f4cf39fb8b835775716e66c9062",
+   "store": "r2"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+# 全唐文形近字对归属表 v1（2026-11-19 Sheldon 定）。没列的对缺省刻形。由码位表、分类器归文意名单、暂归一兜底生成，
+schema: pair_attribution/1
+pairs:
+  㕔廳: {attr: merge, to: 㕔}
+  㕔𠫊: {attr: merge, to: 㕔}
+  㝠冥: {attr: merge, to: 冥}
+  㫖旨: {attr: merge, to: 㫖}
+  㸃點: {attr: merge, to: 㸃}
+  䇿策: {attr: merge, to: 策}
+  䜟讖: {attr: merge, to: 䜟}
+  䟽疏: {attr: merge, to: 䟽}
+  候𠋫: {attr: merge, to: 𠋫}
+  偽僞: {attr: merge, to: 僞}
+  兖兗: {attr: merge, to: 兖}
+  內内: {attr: merge, to: 内}
+  兹茲: {attr: merge, to: 兹}
+  凛凜: {attr: merge, to: 凜}
+  刊刋: {attr: merge, to: 刊}
+  劍劒: {attr: merge, to: 劒}
+  劒劔: {attr: merge, to: 劒}
+  勗朂: {attr: merge, to: 勗}
+  勲勳: {attr: merge, to: 勲}
+  千干: {attr: context, by: Sheldon}
+  即卽: {attr: merge, to: 即}
+  厯歴: {attr: merge, to: 厯}
+  厯歷: {attr: merge, to: 厯}
+  吕呂: {attr: merge, to: 吕}
+  吞呑: {attr: merge, to: 吞}
+  嘗甞: {attr: merge, to: 嘗}
+  垂埀: {attr: merge, to: 垂}
+  壞壤: {attr: context, note: 机器判分不开，暂按文意（11-18）}
+  天夭: {attr: context, by: Sheldon}
+  媯嬀: {attr: merge, to: 嬀}
+  宫宮: {attr: merge, to: 宫}
+  宼𡨥: {attr: merge, to: 𡨥}
+  寛寬: {attr: merge, to: 寬}
+  寳寶: {attr: merge, to: 寶}
+  嵗歲: {attr: merge, to: 歲}
+  己已: {attr: context, by: Sheldon}
+  己巳: {attr: context, by: Sheldon}
+  已巳: {attr: context, by: Sheldon}
+  彙彚: {attr: merge, to: 彚}
+  彝彞: {attr: merge, to: 彝}
+  徴徵: {attr: merge, to: 徵}
+  愠慍: {attr: merge, to: 愠}
+  愼慎: {attr: merge, to: 愼}
+  慿憑: {attr: merge, to: 憑}
+  戶戸: {attr: merge, to: 戸}
+  既旣: {attr: merge, to: 旣}
+  日曰: {attr: context, by: Sheldon}
+  暨曁: {attr: merge, to: 曁}
+  樹𣗳: {attr: merge, to: 樹}
+  步歩: {attr: merge, to: 步}
+  毀毁: {attr: merge, to: 毀}
+  沒没: {attr: merge, to: 没}
+  為爲: {attr: merge, to: 爲}
+  獲𫉬: {attr: merge, to: 獲}
+  皐臯: {attr: context, note: 机器判分不开，暂按文意（11-18）}
+  盖蓋: {attr: merge, to: 蓋}
+  祇祗: {attr: context, note: 机器判分不开，暂按文意（11-18）}
+  祕秘: {attr: merge, to: 祕}
+  祿禄: {attr: merge, to: 祿}
+  簡𥳑: {attr: merge, to: 𥳑}
+  粤粵: {attr: merge, to: 粤}
+  絕絶: {attr: merge, to: 絶}
+  緒緖: {attr: merge, to: 緒}
+  荆荊: {attr: merge, to: 荆}
+  莽莾: {attr: merge, to: 莽}
+  藴蘊: {attr: merge, to: 藴}
+  衛衞: {attr: merge, to: 衞}
+  變𬽠: {attr: merge, to: 𬽠}
+  賓賔: {attr: merge, to: 賓}
+  迥迴: {attr: context, note: 机器判分不开，暂按文意（11-18）}
+  鄉鄕: {attr: merge, to: 鄉}
+  鎭鎮: {attr: merge, to: 鎭}
+  陜陝: {attr: merge, to: 陜}
+  陰隂: {attr: merge, to: 隂}
+  隠隱: {attr: merge, to: 隱}
+  顏顔: {attr: merge, to: 顏}
+  駭駴: {attr: merge, to: 駭}
+  鬰鬱: {attr: merge, to: 鬱}
+  默黙: {attr: merge, to: 黙}
+  𠮓𬽠: {attr: merge, to: 𬽠}
+  淸清: {attr: shape, variant: true, by: Sheldon, date: 2026-11-19}
+  靑青: {attr: shape, variant: true, by: Sheldon, date: 2026-11-19}
+  侯候: {attr: shape, by: Sheldon, date: 2026-11-19}
+  嗚鳴: {attr: shape, by: Sheldon, date: 2026-11-19}
+  日目: {attr: shape, by: Sheldon, date: 2026-11-19}
+  木本: {attr: shape, by: Sheldon, date: 2026-11-19}
+  寇𡨥: {attr: shape, variant: true, by: Sheldon规矩, date: 2026-11-19, note: 同字异形按刻形}
+  遙遥: {attr: shape, variant: true, by: Sheldon规矩, date: 2026-11-27, note: 同字异形按刻形（遙遥 275 格聚类人标）}
+  奥奧: {attr: shape, variant: true, by: Sheldon规矩, date: 2026-11-19, note: 同字异形按刻形}
+  廄廏: {attr: shape, variant: true, by: Sheldon规矩, date: 2026-11-19, note: 同字异形按刻形}
+  厦廈: {attr: shape, variant: true, by: Sheldon规矩, date: 2026-11-19, note: 同字异形按刻形}
+  剌刺: {attr: shape, variant: true, by: Sheldon, date: 2026-11-24, note: 異體按刻形（束＝剌、朿＝刺），分类器档3按 Sheldon 网格 480 格训}
+  䕶護: {attr: shape, variant: true, by: Sheldon, date: 2026-12-07, note: 同义异体码位结局页：照刻（人裁 11 䕶／1 護）}
+  纏纒: {attr: shape, variant: true, by: Sheldon, date: 2026-12-07, note: 同义异体码位结局页：照刻（人裁 纒7 纏3）}
+  曡疊: {attr: shape, variant: true, by: Sheldon, date: 2026-12-07, note: 同义异体码位结局页：照刻（人裁 8 全 曡）}

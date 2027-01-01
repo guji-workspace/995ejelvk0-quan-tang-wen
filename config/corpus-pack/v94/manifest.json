@@ -1,0 +1,35 @@
+{
+ "corpus_version": 94,
+ "created": "2026-12-04",
+ "built_with": {
+  "cv_version": "0.9.0",
+  "cv_commit": "f03f4a57"
+ },
+ "note": "书库 v94：Kanripo 折口勘误 060/057 等（kanripo_errata e128–e368，guji-manager dev e9b61718）＋㴱 96 条；新 qtw_kanripo_grid3.txt（ORD_HALF 关，卷名栏数字照书影），专供 057/060 按页补跑；001–060 其余册不动（成片页列线 12-04）",
+ "base": 35,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27868533,
+   "sha256": "d5fe8f8365a94cd1b9a15676dc5f834d5bab8b78ee75dd4a931d95e259c48d84",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid3.txt",
+   "size": 27869225,
+   "sha256": "f6fe491d66d138ac751665ca999094173f2be937e38b73e987866853fa0e2376",
+   "store": "r2"
+  }
+ ]
+}

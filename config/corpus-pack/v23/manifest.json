@@ -1,0 +1,20 @@
+{
+ "corpus_version": 23,
+ "created": "2026-11-06",
+ "built_with": {
+  "cv_version": "0.6.12",
+  "cv_commit": "cbb19172"
+ },
+ "note": "解决已知切分问题线：012:99:1 卷首题列格位表人定格线 cuts（列首「欽」漏切、印沿被切成第 9 格）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615723,
+   "sha256": "64750a9979ef866c5d055774466d3969e2165e154e6e9c75ac2f317f7344c46a",
+   "store": "r2"
+  }
+ ]
+}

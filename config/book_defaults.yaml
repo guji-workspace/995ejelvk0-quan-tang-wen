@@ -1,0 +1,170 @@
+# 2026-11-03 册号统一 3 位（Sheldon 定，guji-manager doc/参考/册配置.md「册号」）
+book_id: 995ejelvk0
+book_title: 欽定全唐文
+volume_width: 3
+corpus: 73             # 语料总号：书库 v73＋底库 b24（v73 切分线 11-15：w1 闸修补，qtw_layout 改 34 行、qtw_pagemap_overrides 加 4 行，台账 R026）；书库 v72＋底库 b24（v72 总览 11-15：切分线 t1 闸钉子 30 列＋R024 列首小格 72 列，qtw_pagemap_overrides 614 行）；书库 v71＋底库 b24（v71 总览 11-14：q1 层1 列首粗条 hline_hints 8 页（切分线 hints_q1）；v70 v70 切分线 11-13：106–120 目录页 QTW_TOC 170 页、hline_hints 1082 页；v69 切分线 11-13：106–120 开工逐页钉 2349 页、n1/k2 层1 列首粗条 hline_hints 15 页；v68 总览 11-13：底库换 b24（cv v0.7.31，wu 嗚/鳴 规则），书库同 v67；v67 切分线 11-13：091–105 目录页 QTW_TOC 222 页、hline_hints 1297 页、104p7 改钉目录；v66 切分线 11-13：091–105 开工逐页钉 2600 页、086p20–22 策问页 text、058p115／055p99 格位覆盖；v65 切分线 11-13 j1：076–090 目录页 QTW_TOC 168 页、夹注格位覆盖 43 列、㴱 勘误 96 处；v64 切分线 11-13：g5 层 1 列页雙行小注 159 列格位覆盖；v63 076–090 开工）
+code: 13              # 2026-11-30 切分线：基础配置 k9→k13（= 001–120 册 yaml 现钉；k13＝k11＋admit_lanes 钩子）。只影响没自钉 code 的 121–248（尚无产物），bench layout 等单读基础配置被「书仓 code/ 与 k9 清单不一致」拦（GM2 11-30）。之前：书级代码 k9（书仓 8087790：雙行小注两字挨着也拆 wide_touching_pair，台账 R026，cv>=0.7.36，11-15 切分线）；k8（书仓 df5dd05：row_boundaries／jiazhu_split 两份 fork 撤掉改 cv row_hooks 钩子；edge_frame_only 空列首格只有上框粗条＋细线记空，台账 R018；cv>=0.7.36，11-14 切分线）；k7（书仓 code/defaults.yaml：book_defaults 里 8 个单书切分开关搬进书仓，值不变，A22 开关收敛，11-14 切分线）；k6（书仓 code/ 8bcad1e：中间没有空白列的格不拆成左右小注，去下框线后量缝；Sheldon 11-13 人审，11-13 切分线）；k5（19c8992：正文页孤立宽格〔雙行小注成对未拆〕按中缝拆，细笔护栏、去版框横线，11-13 切分线）；k4（e64e795：节末短列等距格网按字段重定相位 rephase_short_grid，11-11 切分线；改 code/ 须先 guji code release 出 k5）
+# 2026-11-04 A22：全唐文自己的切分套书（cv #1034 books/quantangwen，Step3 行切分从殿本分叉）；jiazhu_single_head 只有这套书有
+seg_set: quantangwen
+# 全唐文（995ejelvk0）工作区基础配置。
+# 2026-11-01 Sheldon 定：文意 L3 在线（Claude 读上下文判形近字，花 API 费）先在册 05、06 试点、量用量，再铺开。
+# 2026-11-08 起书级写 rulings（只读裁定库），见 params.seed_admit。
+# 2026-11-19 总览（Sheldon 11-18 20:11 PST 定先开全唐文，11-19 01:41 PST 决策卡放行；cv #1701 / v0.7.74 起）：5-b 库字档，本书字形库人裁过、基集里没有的字另开一档进候选；从 rare_candidates 起重跑，库长了产物会过期。回退：删这段。
+font:
+  charset:
+    lib_chars: true
+
+params:
+  # 2026-12-15 Sheldon：全部册开逐字体取最大重排（CV3 cv≥v0.11.8；康熙体已获授权（Sheldon 12-15））；不重跑，新出待审格用。
+  glyph_candidate:
+    enabled: true
+    font_rerank: max
+  # 2026-12-05 CV3（Sheldon 12-05「3b 和收尾对全唐文是关的，尽快打开，不怕改指纹」）：开 3b 形近字组分析＋收尾。组与方法照 dataset glyph-near/bench3b/bench.json 的全唐文九组（rr wu hou dt wyu yh men qg _guard），
+  # 模型文件都在本书 config/groups/；只产证据与 p，不改 3a、不放行（第四步 group_flow_near_from_3b 仍关，CV4 12-05 定）。要 cv ≥0.9.13（061 起各册钉 ≥0.10.15；001–060 钉 0.9.x 的册不认这两个键、忽略）。
+  glyph_near:
+    groups:
+      rr: {"ref": "rr", "trigger": "cands", "methods": {"rr_shape": "config/groups/rr_shape.json"}}
+      wu: {"ref": "wu", "trigger": "cands", "methods": {"wu_shape": "config/groups/wu_shape.json"}}
+      hou: {"ref": "hou", "trigger": "cands", "methods": {"hou_shape": "config/groups/hou_shape.json"}}
+      dt: {"ref": "dt", "trigger": "cands", "methods": {"pair_shape": {"path": "config/groups/pair_shape_dt.json", "pair": ["大", "太"]}}}
+      wyu: {"ref": "wyu", "trigger": "cands", "methods": {"pair_shape": {"path": "config/groups/pair_shape_wyu.json", "pair": ["王", "玉"]}}}
+      yh: {"ref": "yh", "trigger": "cands", "methods": {"pair_shape": {"path": "config/groups/pair_shape_yh.json", "pair": ["還", "遺"]}}}
+      men: {"ref": "men", "trigger": "cands", "methods": {"book_knn": "config/groups/book_knn/men.json"}}
+      qg: {"ref": "zy", "chars": ["千", "干"], "trigger": "cands", "methods": {"stroke_veto": {"path": "config/groups/stroke_veto.json", "group": "qg"}}}
+      _guard: {"trigger": "guard", "gap": true, "methods": {"near_knn": "config/groups/near_knn.json"}}
+  glyph_analyzer:
+    enabled: true
+  seed_admit:
+    human_unbound_shift_ok: false   # CV4 11-25：seed_admit 缺省改成 true（三书共设值），全唐文照旧写死；要不要开放到下次从切分起的整轮先 replay 再定（QTW 11-25）
+    ruling_by_u: true   # CV0 11-25 u 项目 T3：裁定窗口键没中按字格永久编号 u 查（Sheldon 11-25「尽快完成转换」；全唐文要 cv ≥0.7.104＝v0.7.101＋ruling_by_u）
+    # 2026-11-13 形近字线（总览定，cv #1487 / v0.7.24 起）：笔画反向护栏。已放行非人裁 己/已巳、千/干 格，笔画判与放行字相反 → 降审（doubt stroke_veto）。
+    # 模型只看 group_flow＋iron 通道、t=3；001–030 按册留出退 61 错 24。要 cv ≥8620f7e。回退：删这行重落 seed_admit。
+    # 2026-11-13 关（总览定）：线上 n1 千/干 退 22 格只 2 格真错、m2 己/已 退 375 格只 11 格真错——刻形与文意裁定天然相抵，模型又是页裁图非 char_patch 训的；己/已 不再重训。
+    # stroke_veto: config/groups/stroke_veto.json
+    # 2026-11-07 Sheldon 定（第 7 轮，cv #1216，要 cv ≥7fceb27）：共识升档的 same 退回原档——库字≠对位整理本字（或整理本缺字）时按 unsure 走原通道；配 context_decide.consensus_as_unsure。
+    consensus_fallback: true
+    # 2026-11-19 Sheldon 定（形近字判别线决策卡「打开，随下一轮带上」）：放行字与 5a.3 分类器证据里过门槛的刻形字不同则改刻形字（要 cv ≥v0.7.77；归属表见 config/groups/pair_attribution.yaml，分类器 config/groups/pair_clf.json）。回退：删这行重落 seed_admit，并删 glyph_match.stages.pair。
+    pair_form: config/groups/pair_attribution.yaml
+    # 2026-11-26 CV3（Sheldon 11-25 同意）：witness3／coord_fallback 照刻形（cv #1734），寇𡨥 按异体办（归属表已标 variant）；CV4 回放 368 格／45 册：213 待审放对 211 个𡨥、真寇 0 变、新放行 295 全对、新增错放 0（ai-team domain/CV/A24/pending分布-1126/寇𡨥回放结果-2026-11-26.md）
+    lane_shape_first: config/groups/pair_attribution.yaml
+    # 2026-11-07 第 6 轮与殿本、史記一致先关（cv #1196 原属第 7 轮）；第 7 轮删此行。
+    edge_pair_group_seam: false
+    # 2026-11-07 A24 Z02 判法打架（Sheldon 定「先都开」；cv #1205，要 cv ≥dev 合入 #1205 之后）：复核时放行字＝整理本、反对只有弱图像票 → 不降审（留痕 dissent_keep）；补放／联合判卡住且整理本字＝本组解法所给字、反对只有图像路 → 取之（留痕 ref_pair）。rr、ry 不开（图像不稳）。回退：删这四行重落 seed_admit。
+    group_flow_dissent_keep: [em, fc, ly, wj, yh, yt, js, zh, yr, rr]
+    group_flow_ref_pair: [men, chuo, zy, yr, wm, zh, ts, sy, rm, rr, yz]
+    # 2026-11-07 第 7 轮（Sheldon 经 A24 定）：ref_pair 名单补 yz；联合判搭档没表态时认坐标对位字，要 seed_admit ≥1.55（v0.6.17）
+    group_flow_ref_pair_coord: true
+    # 2026-11-07 A24 Z02 按新码重做（Sheldon「都按建议来」；cv #1223，seed_admit 1.60）：入人八 rr 加进上面两个名单，但要本组文意同意（group_flow_ctx_agree，整理本24对3错、「整理本＝文意」9格8对0错）；dissent_l1：复核时只有 L1 规则孤证反对、整理本×ids 同意放行字不降审（新旧标签并集19格0错）。回退：删这两行重落 seed_admit，并把 rr 从上面两个名单拿掉。
+    group_flow_ctx_agree: [rr]
+    group_flow_dissent_l1: [zh, yh, yt, js]
+    # 2026-11-08 总览：rulings 三项从 spec 挪进书级（r13 起每轮 spec 都带；只读裁定库、不调 API，11-05 用户定），免得漏写的单子读不到裁定（如 llm-session-dianjiao-20261108 21 条）。
+    group_flow_llm_model: "rulings"
+    # 2026-11-14 形近字线（总览定，cv #1526/#1531，v0.7.34 起）：jys 先查裁定库；没命中而 L2 头给了字的格记 ask_rf，下轮 llm_queue 导出按文意裁定
+    # （Sheldon 11-13「己已巳 字形是乱的，靠文意＋AI」）。回退：删这行重落 seed_admit。
+    group_flow_ruling_first: [jys]
+    # 2026-11-18 形近字线（总览定，cv #1655 / v0.7.65 起）：第4层文意终审裁定（ctx-m1，group O）收子类 A＝两路独立会话同字双 high、参校本同字或缺；金标44格放22、0错。回退：删这行重落 seed_admit。
+    vis_ruling_ctx_subclasses: A
+    # 2026-11-21 形近字线（总览定方案二，cv #1778 / v0.7.93 起）：5c vis_ruling 放行后对还没被 hou_shape 判过的 候／𠋫 格补判刻形，免得被码位 候→𠋫 兜底折掉（ve1 044:66:8:7、053:23:9:6、053:34:2:9）。要 cv ≥v0.7.93。回退：删这行。
+    group_flow_hou_shape_late: true
+    # 2026-11-19 形近字线（Sheldon 11-19 01:41 PST 决策卡放行，cv #1707 / v0.7.73 起）：witness3／坐标回退放行格，库首位不同且 cov≥0.98 时退回待审（回放 127 格：53 格放行对已出 ctx 裁定 rev 1147743、23 真错）。回退：删这行重落 seed_admit。
+    lane_lib_veto: 0.98
+    group_flow_vis: false
+    group_flow_llm_panel_groups: []
+    # 2026-11-06 Sheldon 定（决策卡 18:48 PST「开，只判日」；A24 H01 深挖，005/006/007/011 重标）：日曰组按字块宽高比，≤0.85 判日、不判曰（≥1.0 那侧约 4% 是日，上限放到 9 等于关掉）；
+    # 不取整理本字；组内另一字文意概率 ≥0.5 时宽高结论作废；库首位须在组内。要 cv ≥7fceb27（含 #1197），从 seed_admit 起。r14 预计放 H01 日 14 格、0 错。
+    fold_groups: [ry]
+    fold_ref_char: false
+    fold_aspect: [0.85, 9]
+    fold_aspect_ctx_veto: 0.5
+    fold_lib_top_in_group: true
+    # 2026-11-08 形近字线（A24 经总览转，H01 标定）：r16 回放上面这组配置 0 格放——日曰待审格现役对位多为空、没进字组；加坐标对位补缺（cv #1109）后 r16 多放 6 格日（006:40:5:8 007:188:7:21 010:73:1:15 010:80:1:19 014:113:7:8 015:170:9:4），看图＋文意全对。另 9 格宽高判日但被 shadow_veto 拦下留审。回退：删下一行重落 seed_admit。
+    fold_coord_ref: true
+    # 2026-11-06 逐类复核线：参校字＝库首位＝本格字三方一致才放（r14 离线回放 1 格 005:54:1:1 割、0 错；殿本看图 28/28）
+    ref_lib_coord: true
+    # 2026-11-07 Sheldon（「刻形应该是可以识别的」）：大太／王玉／還遺 按刻形二选一（cv #1219 #1226 #1231，要 cv ≥afca156，从 seed_admit 起）。
+    # 主笔画紧框 32×32 墨量图＋多类逻辑回归（两字＋组外形近字各一类）；r15 按册留出 大太 给 2,608 错 1、王玉 1,910 错 1、還遺 380 错 0（错的 2 格是切坏的框，与库首位、整理本都不一，不会放）。
+    # 只补放待审格（给字须＝库首位或整理本字）；veto：已放行格刻形强烈反对（|分|≥6）→ 降审 pair_shape_veto（r15 抓到 荆山之玉、衞伯玉 放成王）。r15 回放 补放 14、降审 3。
+    # 模型与材料 /mnt/project-files/qtw-tools/刻形二字-2026-11-07/；回退：删这两键重落 seed_admit。
+    group_flow_pair_shapes: {大太: config/groups/pair_shape_dt.json, 王玉: config/groups/pair_shape_wyu.json, 還遺: config/groups/pair_shape_yh.json}
+    group_flow_pair_shape_veto: true
+    # 2026-11-01／11-02 Sheldon 码位对照页（两页）定「分开」的五对：照录整理本形（双向），见 guji-manager doc/01-开新书/按组看图定夺.md
+    follow_ref: "獵=𤢪,𤢪=獵,妃=𡚱,𡚱=妃,賛=贊,贊=賛,歲=歳,歳=歲,敎=教,教=敎"
+    # 2026-11-04 码位线：R4 坐标兜底放过本书 codepoints 已归一的异体对（cv #1000，要 cv ≥36ead1e；r9b 放 78 格）
+    lane_coord_codepoint_variant: true
+    # 2026-11-05 形近字线：近邻指向库首位时不让 witness3 放行（cv #1028）；r9b 挡约 20 错，r10 spec 试开退审 33 格、只留审方向，转书级
+    witness3_knn_veto: true
+    # 2026-11-05 形近字线：near_knn 补缺口（cv #1061／#1087 挪到各补放通道后）r11 试开独占放 14 格、看图 0 错 → 转书级（要 cv ≥0563cea）
+    near_knn_gap: true
+    # 2026-11-05 形近字线：彝组兜底暂归一照本书刻形 彝、不归殿本 𢑱（cv #1092；006/015 A/B 13 格 𢑱→彝、余不变；要 cv ≥069d7e6）
+    group_flow_provisional_to: {yi_560: 彝}
+    # 2026-11-06 形近字线：坐标对位与现役对位语义不同时不走 ref_lib（cv #1092）；r12 试开触 4 格全该人看、0 误伤 → 转书级（要 cv ≥069d7e6）
+    ref_lib_coord_dissent: true
+    # 2026-11-06 码位线：match_replace 取库首位刻形（cov≥0.95），不跟整理本字形；假边表里的另一半不换（cv #1092）。r12 试开改 349 格错 7（都是刻例少的字，交字形线补），往/住 不再出 → 转书级
+    replace_form: lib
+    replace_form_edge_exclude: true
+    # 2026-11-05 A31／A23：终审「字形证人」口径（首位、≥0.95、领先次优异体 ≥0.02；cv #1072，只进 params_hash，本步放行不读）
+    ruling_glyph_min_score: 0.95
+    ruling_glyph_min_margin: 0.02
+    # 2026-11-04 A24（cv #1039 将改 group_flow 缺省、去殿本码位组 cp_*，Sheldon 同意）：先把旧缺省全集 183 组显式写死，
+    # 参数 dump 与旧缺省逐字相同、产物不变；来源 ai-team domain/CV/规范/group_flow-旧缺省全集-2026-11-04.txt（d42fd84）
+    # 2026-11-07 码位线：去 shu（疏䟽 Sheldon 11-05 定分开·不同字，组的暂归一兜底会把足旁 䟽 放成 疏，r16 9 格）；11-06 去 yinv（陰隂 已在码位表统一）
+    # 2026-11-13 总览：加 wu（嗚/鳴 按文意，cv v0.7.31 起，须底库 b24）；m2 130 格离线回测 124 对、4 弃权、2 冲突（v0.7.31 已修）。回退：从名单删 wu。
+    group_flow: [jys, ry, rr, wxs, ss, wm, ts, ly, dt, wj, zh, yh, xz, wyu, yt, rm, mz, yr, sb, js, em, fc, mb, yi_560, dian, chen, shen, zhi, can, ji, qing, hui, kan, jiw, qx, dx, zx, qy, wei, shuo, xu, ce, jiao, qik, lih, jue, lv, zy, sy, sz, gm, xb, weiw, shan, di, nei, chu, juan, wan, huo, kui, lie, lei, cuan, lang, zheng, cek, cp_ji4, cp_ji2, cp_ye, cp_xun2, cp_li2, cp_bao3, cp_tai4, cp_bu4, cp_xu1, cp_zhen1, cp_heng2, cp_mei3, cp_jie2, cp_yin3, cp_bu3, cp_sou1, cp_ping2, cp_xu4, cp_kou4, cp_ming2, cp_fei1, cp_she4, cp_su4, cp_yang4, cp_jing1, cp_feng4, cp_ta4, cp_shu4, cp_yu4, cp_yan2, cp_hui1, cp_jiu1, cp_fa4, cp_shu4b, cp_huai2, cp_han2, cp_yi3, cp_lu4, cp_sui4, cp_yin3b, cp_lu4b, cp_shou4, cp_zan4, cp_mo4, cp_lian2, cp_lian2b, cp_chu3, cp_shuang1, cp_shu4c, cp_dou4, cp_yan4, cp_gao1b, cp_sheng2, cp_xie2, cp_yuan4, cp_xiao3, cp_kuan1, cp_zeng1, cp_zao3, cp_feng4b, cp_mao4, cp_gao1, cp_du2, cp_li2b, cp_yin3c, cp_huang1, cp_fen1, kgc, tsh, qin, kou, shang, gai, ba, zhun, mi, zhuan, sang, bian, suo, suan, guanm, shi, fa, pai, qi, sui, li, mn, xian, ning, yao, jim, xun, jian, chi, bi, huiq, xuan, xiang, weim, bie, fu, zhen, guang, men, chuo, xjz, yz, guan, hou, liang, ci, feng, wu]
+  # 2026-11-02 A31：全唐文无污渍页，D 类 30 格是误报 → stain_pages 置空（seal_detect 不在任何页做污渍判定）
+  # 2026-11-05 切分线：坐标对位与现役冲突时要邻格互证才退回（cv #1086）；r11 试开 11 册 25 列放对 23 列、错的 2 列没导致错定字 → 转书级（要 cv ≥73f189b）
+  align_ref:
+    # 2026-11-07 Sheldon 定（第 7 轮，cv #1216）：坐标对位冲突闸不把共识 same 当库 same（史記 r18 空格位「○」整列退回）。
+    coord_consensus_not_same: true
+    coord_shift_needs_pair: true
+    # 2026-11-06 切分线：两格互证不管夹注半格（cv #1090）；r12 试开 007:47:3 按设计退回、无错定字 → 转书级（要 cv ≥1ac4809）
+    coord_pair_no_sub: true
+  seal_detect:
+    stain_pages: []
+  # 2026-11-13 切分线（A22 切分开关收敛 P1）：cell_shrink 四个、row_segment 三个、column_gate.max_raised_hint 单书开关搬进书仓 code/defaults.yaml（k7）；inner_frame_cut、inner_frame_profile 是 cv 缺省，删掉
+  # 2026-11-03 切分线：表没出行的页末列不当整列空、照无表切（cv #952；r6 全书 143 列格高乱，117 页 A/B 改字全是改对）
+  row_segment:
+    # 2026-11-05 解决已知切分问题线（S9，Sheldon 定 r14 起开）：切点判官双精度，跨 CPU 逐位一致（cv #1136 1d99f07；与下面 column_warp.det_warp 同开）
+    cut_judge: unet_f64
+  # 2026-11-05 解决已知切分问题线（S9）：列射影改 numpy 双精度，执行机与本机列图逐字节相同（cv #1136 1d99f07；006/010 40 页四种 CPU 设置下逐字节同，格框变 3 列、看图都切在字缝）
+  column_warp:
+    det_warp: true
+    # 2026-11-18 切分线（R033／R038，cv #1658 v0.7.66）：贴界行的字竖笔不当第二道线抹（十→亠、恪丢忄）；要 cv ≥v0.7.66；只定向重跑受影响页（Sheldon 11-18）
+    inner_bar_span: true
+  # 2026-11-18 切分线（R038，cv #1658 v0.7.66）：剥竖框线只认贴列窗外沿的（单字成列「制」丢刂）
+  cell_shrink:
+    long_rule_outer_only: true
+    # 2026-11-30 总览（CV2 再更正）：cv #2287（约 v0.10.9）起 ink_trim 改缺省开，全唐文不开（网点图墨点规则整页动 500+ 框）。旧 cv 没这个键就是关，写 false 会报参数错、写 null 新旧都不对；全唐文 cv 钉升到含 #2287 的版本时，在这里写 ink_trim: false。
+  # 2026-11-06 Sheldon 定（决策卡 10:31 PST）：共识升档「≥3 例，auto（看图确认）也算」＋形近护栏 rival（cv #1174 d52c501，留一法全唐文 1,393 升 0 错）；单子须 cv ≥d52c501，从 glyph_match 起生效
+  context_decide:
+    # 2026-11-07 Sheldon 定（第 7 轮，cv #1216）：共识升档的 same 照 unsure 交上下文裁决（全唐文 r15 簡 等 35 格），配 seed_admit.consensus_fallback。
+    consensus_as_unsure: true
+  glyph_match:
+    # 2026-12-01 总览（CV0 #2285）：cv v0.10.9 起 near_shape 缺省开，全唐文保持旧行为关；写 false 不写 null。0.9.2／0.9.4 都认这个键。
+    near_shape: false
+    # 5a kNN 每字限额＋共识升档按书重标（Sheldon 11-06：史記、总目、全唐文都用这套；A23 比对基准第十、十一节）：
+    # 首选字验 5 个刻例、其余字各 2 个，候选里有真对手；共识升档 cov≥0.95、比次优异字高≥0.05、该字≥1 例人裁。
+    # 2026-11-07 Sheldon 定（第 7 轮）：限额放宽到 k15、首选字 10 个、其余字各 3 个——其余各 2 个时真字只验 2 例、分被压，
+    # 首位换形近字（天→夭、干→于），史記对位断开；01 册对位净丢 −44→−3，基准 rank@1 不降（A23 比对基准第十二节）。
+    knn_k: 15
+    knn_per_char: 3
+    knn_per_char_top: 10
+    consensus_cov: 0.95
+    consensus_margin: 0.05
+    consensus_min_confirmed: 1
+    consensus_count: human+auto
+    consensus_family_guard: rival
+    # 2026-11-14 Sheldon 定（决策卡 13:53 PST，A23 5a 四册 A/B，ai-team f8805321）：开 5a 相似度 CNN，与覆盖分取平均；第一波 w1 起生效
+    # 2026-11-24 Sheldon 定：5a 换重训相似度模型 glyph_sim_qtw_v2（cv ≥v0.7.101，CV3 #1849／#1852）；pair_clf 同日在 v2 嵌入上重训（sim_model a6afa658f5f4），两者须配套
+    sim_model: {path: models/glyph_sim_qtw_v2/model.pt, fuse: mean}
+    # 2026-11-16 Sheldon 定（OCR 研究线程 20:59 PST，020 整册开关前后对比：29688 格放行字零变化、多 2 格待审）：全唐文全面打开 5a 分段。
+    # 落形近字组表的格与近邻不一致的格转待审（护栏 never_match／conflict），final 里的 9 组（人裁刻例实测给判≥30、零错）由字形方法直接定字。
+    # 须 cv ≥32a77648（#1589＋#1609，v0.7.51 之后），更早的版本不认这一项、按原样跑；从 glyph_match 起生效。用法见 guji-manager doc/01-粗校/待审原因/near_form_guard/5a分段与形近字组表.md
+    # 2026-11-16 夜 Sheldon 定（OCR 研究线程 23:15 PST「按这个推进」）：形近字组表改成按实际出错建的书级表 config/near_groups.json（七册 5a 判 same 而放行字不同的 87 对），
+    # 不再用仓里按 CNN 近度建的大表、不再「属于注册字组就拦」。七册实测旧表拦 21.8% 的 same 格只对上 198 个错里的 21 个；020 留出验证新表转待审 3400→791 格、拦到的错 17→18。
+    # 须 cv ≥5db7543a（#1610，v0.7.53 之后）：更早的版本不按数据目录找这个相对路径，会当成没有表。表的重建：ai-team domain/CV/字形领域/5a相似度CNN深化-2026-11-15/code/evid_build.py
+    stages: {route: {table: config/near_groups.json, level: all, registry: false, knn_min: 1.0}, final: [xb, di, qin, yt, js, zhi, jiao, lih, kou], shape: true, pair: {unsure: true, final: false}}
+
+# ── 版框框型规则（2026-11-23 CV1；cv #1813，layout-gold 79 页验证）──────────────────────────────
+# 框型是书的版式，不逐页猜：算法只量外框位置和粗细。frame_layers 也被 column_warp／row_boundaries 读。
+# side_frame：纸边侧（远离版心、有外框）按页码奇偶；靠版心一侧没有外框。outer_gap（实测先验）不许写在这里，按册写在 books/*.yaml 里。
+# frame_layers 已撤（11-24 CV4：钉旧版 column_warp 按它重渲列图，vh2 待审暴涨）

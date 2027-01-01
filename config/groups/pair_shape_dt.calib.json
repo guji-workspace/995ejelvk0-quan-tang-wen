@@ -1,0 +1,59 @@
+{
+ "format": "near-calib/1",
+ "version": "gold-2026-11-30.1",
+ "use": "正式表（定向金标 test 留出验过），收尾写进 cands[].p，第四步可据以放行",
+ "method": "pair_shape",
+ "group": "dt",
+ "book": "995ejelvk0",
+ "gold_group": "dt",
+ "fit_on": {
+  "vol": "031",
+  "n": 127,
+  "n_pos": 37,
+  "src": {
+   "silver": 113,
+   "gold": 14
+  },
+  "labels": "dataset char-groups/gold 金标优先，其余 seed_admit 放行字（去掉 3b 方法自己的放行通道）＋人裁",
+  "algo": "保序回归 PAV，段值 (正例+0.5)/(n+1)"
+ },
+ "knots": {
+  "太": [
+   [
+    0.0002,
+    0.0094,
+    0.9701,
+    1.0
+   ],
+   [
+    0.0055,
+    0.0055,
+    0.9868,
+    0.9868
+   ]
+  ]
+ },
+ "in_rate": {
+  "r": 0.6447,
+  "n": 197,
+  "r_top": 0.9961,
+  "r_off": 0.007,
+  "n_top": 127,
+  "n_off": 70,
+  "why": "fit 册真字落在 pos／neg 两类的比例（r_top＝3a 首位是这两类之一，r_off＝不是），收尾 oog_norm 用"
+ },
+ "gold_test": {
+  "n": 40,
+  "n_pos": 20,
+  "acc": 1.0,
+  "ece": 0.0176,
+  "brier": 0.0028,
+  "high_wrong": 0,
+  "version": "gold-2026-11-30.1"
+ },
+ "admit": {
+  "ok": true,
+  "why": [],
+  "hard_condition": "decide-bench 放错 0（另跑）"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "corpus_version": 52,
+ "created": "2026-11-11",
+ "built_with": {
+  "cv_version": "0.6.38",
+  "cv_commit": "eafd98e1"
+ },
+ "note": "切分线 11-11 f4：019:91:1、020:93:1 卷题大字 cuts，018:146:4 道進整格",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27662746,
+   "sha256": "19ab5998066a8635229bfeeae3d60151d6a0f3df6f4895338d8af35a31b80347",
+   "store": "r2"
+  }
+ ]
+}

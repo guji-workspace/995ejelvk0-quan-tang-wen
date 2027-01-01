@@ -1,0 +1,20 @@
+{
+ "corpus_version": 12,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列 errata-12：造字 7 种按图定真字（尅緜弃廐麪驘蓚，664 处，guji-manager #70）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615732,
+   "sha256": "ad8e6b85af9c941d624ea37f6bf32093af40218cdcac7ca3101ac0d808e3c54e",
+   "store": "r2"
+  }
+ ]
+}

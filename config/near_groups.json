@@ -1,0 +1,847 @@
+{
+ "_doc": "按实际出错建的书级形近字组表：5a 判 same 而第 7 步放行字不同的字对，err 记「放行字>5a 的字」的格数。生成脚本 ai-team domain/CV/字形领域/5a相似度CNN深化-2026-11-15/code/evid_build.py。配 glyph_match.stages.route: {table: config/near_groups.json, level: all, registry: false}。 手工剔除：候𠋫（2026-11-17 A24：全唐文 𠋫 照刻形记，b1 全书表拦 𠋫 103 格看图刻形一致、无真错；重建表时别再加回）。",
+ "vols": [
+  "003",
+  "008",
+  "012",
+  "016",
+  "020",
+  "024",
+  "028"
+ ],
+ "min_count": 1,
+ "pairs": {
+  "榭樹": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "樹>榭": 30
+   }
+  },
+  "蟲蠱": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "蟲>蠱": 11
+   }
+  },
+  "妄妾": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "妄>妾": 10
+   }
+  },
+  "財貯": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "貯>財": 7
+   }
+  },
+  "痊瘞": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "瘞>痊": 7
+   }
+  },
+  "膺鷹": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "鷹>膺": 7
+   }
+  },
+  "射豺": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "豺>射": 6
+   }
+  },
+  "僁𠎝": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "𠎝>僁": 6
+   }
+  },
+  "佶信": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "佶>信": 4
+   }
+  },
+  "慨概": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "慨>概": 4
+   }
+  },
+  "校狡": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "狡>校": 3
+   }
+  },
+  "笙筮": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "筮>笙": 3
+   }
+  },
+  "堪湛": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "堪>湛": 3
+   }
+  },
+  "日目": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "日>目": 3
+   }
+  },
+  "暇瑕": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "瑕>暇": 3
+   }
+  },
+  "濕隰": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "隰>濕": 3
+   }
+  },
+  "殊珠": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "珠>殊": 3
+   }
+  },
+  "鄆鄲": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "鄲>鄆": 3
+   }
+  },
+  "㝏芥": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "㝏>芥": 3
+   }
+  },
+  "橐櫜": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "櫜>橐": 2
+   }
+  },
+  "代伐": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "伐>代": 2
+   }
+  },
+  "害窖": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "窖>害": 2
+   }
+  },
+  "爵羈": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "羈>爵": 2
+   }
+  },
+  "寂菽": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "菽>寂": 2
+   }
+  },
+  "憮撫": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "憮>撫": 2
+   }
+  },
+  "口已": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "已>口": 2
+   }
+  },
+  "孟盂": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "盂>孟": 2
+   }
+  },
+  "昨胙": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "胙>昨": 2
+   }
+  },
+  "侣侶": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "侶>侣": 2
+   }
+  },
+  "塞寒": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "塞>寒": 2
+   }
+  },
+  "蟊蠧": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "蟊>蠧": 1
+   }
+  },
+  "康慷": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "慷>康": 1
+   }
+  },
+  "庥麻": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "庥>麻": 1
+   }
+  },
+  "崔萑": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "萑>崔": 1
+   }
+  },
+  "鑒鑿": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "鑿>鑒": 1
+   }
+  },
+  "丐弓": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "丐>弓": 1
+   }
+  },
+  "湖潮": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "湖>潮": 1
+   }
+  },
+  "厯瀝": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "瀝>厯": 1
+   }
+  },
+  "琬碗": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "碗>琬": 1
+   }
+  },
+  "皿血": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "皿>血": 1
+   }
+  },
+  "洒酒": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "洒>酒": 1
+   }
+  },
+  "寵籠": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "籠>寵": 1
+   }
+  },
+  "材村": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "村>材": 1
+   }
+  },
+  "別剔": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "剔>別": 1
+   }
+  },
+  "懈解": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "懈>解": 1
+   }
+  },
+  "戕狀": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "戕>狀": 1
+   }
+  },
+  "亷廉": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "亷>廉": 1
+   }
+  },
+  "瀚翰": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "瀚>翰": 1
+   }
+  },
+  "陋陲": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "陋>陲": 1
+   }
+  },
+  "尸戸": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "戸>尸": 1
+   }
+  },
+  "玕𤣳": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "𤣳>玕": 1
+   }
+  },
+  "孽糵": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "糵>孽": 1
+   }
+  },
+  "主至": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "至>主": 1
+   }
+  },
+  "宅定": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "宅>定": 1
+   }
+  },
+  "斤斥": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "斥>斤": 1
+   }
+  },
+  "二示": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "二>示": 1
+   }
+  },
+  "殤讓": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "殤>讓": 1
+   }
+  },
+  "答荅": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "荅>答": 1
+   }
+  },
+  "治沿": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "沿>治": 1
+   }
+  },
+  "争爭": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "争>爭": 1
+   }
+  },
+  "祖袒": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "袒>祖": 1
+   }
+  },
+  "愷豈": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "愷>豈": 1
+   }
+  },
+  "負貧": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "貧>負": 1
+   }
+  },
+  "茶荼": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "茶>荼": 1
+   }
+  },
+  "萊葉": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "葉>萊": 1
+   }
+  },
+  "諱譁": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "諱>譁": 1
+   }
+  },
+  "清濟": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "清>濟": 1
+   }
+  },
+  "廄廏": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "廄>廏": 1
+   }
+  },
+  "粕粗": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "粗>粕": 1
+   }
+  },
+  "浩涪": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "涪>浩": 1
+   }
+  },
+  "制刷": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "刷>制": 1
+   }
+  },
+  "酷醑": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "酷>醑": 1
+   }
+  },
+  "盞蓋": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "盞>蓋": 1
+   }
+  },
+  "怒恕": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "怒>恕": 1
+   }
+  },
+  "漕遭": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "遭>漕": 1
+   }
+  },
+  "岡罔": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "岡>罔": 1
+   }
+  },
+  "值植": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "值>植": 1
+   }
+  },
+  "燭觸": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "觸>燭": 1
+   }
+  },
+  "瑀璃": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "璃>瑀": 1
+   }
+  },
+  "恓栖": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "恓>栖": 1
+   }
+  },
+  "翮翻": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "翮>翻": 1
+   }
+  },
+  "日曰": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "日>曰": 1
+   }
+  },
+  "令命": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "令>命": 1
+   }
+  },
+  "跌𨁂": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "𨁂>跌": 1
+   }
+  },
+  "詔認": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "認>詔": 1
+   }
+  },
+  "郁都": {
+   "src": [
+    "evidence"
+   ],
+   "core": true,
+   "err": {
+    "郁>都": 1
+   }
+  }
+ },
+ "char_groups": {
+  "二": [
+   "yr"
+  ],
+  "亷": [
+   "cp_lian2b"
+  ],
+  "令": [
+   "xjz"
+  ],
+  "別": [
+   "bie"
+  ],
+  "厯": [
+   "lih"
+  ],
+  "命": [
+   "qin"
+  ],
+  "已": [
+   "jys"
+  ],
+  "廉": [
+   "cp_lian2b"
+  ],
+  "撫": [
+   "fu"
+  ],
+  "日": [
+   "ry",
+   "rm"
+  ],
+  "曰": [
+   "ry"
+  ],
+  "樹": [
+   "cp_shu4b"
+  ],
+  "治": [
+   "xjz"
+  ],
+  "清": [
+   "qx"
+  ],
+  "目": [
+   "rm",
+   "mz"
+  ],
+  "羈": [
+   "jim"
+  ],
+  "蓋": [
+   "gai"
+  ],
+  "遭": [
+   "chuo"
+  ]
+ }
+}

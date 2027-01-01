@@ -1,0 +1,27 @@
+{
+ "corpus_version": 40,
+ "created": "2026-11-10",
+ "built_with": {
+  "cv_version": "0.6.38",
+  "cv_commit": "eafd98e1"
+ },
+ "note": "004 待审分析线：004 参照修补（卷三～六卷名栏、脱簡 10 处、蠢陻耻突、篇题断行、目录尾 3 处），勘误层 manager #463",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27617940,
+   "sha256": "6fc9b3ab26d174f1b480d54278370850a4aa489f39a10761efd289fd4810c042",
+   "store": "r2"
+  }
+ ]
+}

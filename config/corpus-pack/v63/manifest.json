@@ -1,0 +1,27 @@
+{
+ "corpus_version": 63,
+ "created": "2026-11-13",
+ "built_with": {
+  "cv_version": "0.6.17",
+  "cv_commit": "b66ce03b"
+ },
+ "note": "切分线 11-13：076–090 开工（逐页钉 2370 页、闕字密页 text 65 页、勘误 e029–e031 半叶头）",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27760003,
+   "sha256": "d72072d3da5078e69f1d0d6dfb07758b2c3f8c11f686b9fb495e82c9e2e2a1d5",
+   "store": "r2"
+  }
+ ]
+}

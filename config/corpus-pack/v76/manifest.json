@@ -1,0 +1,27 @@
+{
+ "corpus_version": 76,
+ "created": "2026-11-16",
+ "built_with": {
+  "cv_version": "0.7.42",
+  "cv_commit": "4a35dab9"
+ },
+ "note": "切分线 11-16：右半小字「闕」（阙文标记）改半格——qtw_layout 78 行 half 加 134 格（003–015），qtw_pagemap_overrides 加 132 行 half（016–030，199 格）；Sheldon 11-16 提，台账 R029；底库 b27",
+ "base": 27,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27867739,
+   "sha256": "5b91b6aeab452557a1bc13d294dcecbb19dda3b371b7c2cbaffc0f8a58f16bf3",
+   "store": "r2"
+  }
+ ]
+}

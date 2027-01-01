@@ -1,0 +1,20 @@
+{
+ "corpus_version": 1,
+ "created": "2026-11-03",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "8d79dc3d"
+ },
+ "note": "A20 11-04：钉语料前置（config 语料表搬出 cv）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615348,
+   "sha256": "b9d8cf82d69919a3a3d25ea49ac65ef9e5fe03f9eccf4a86578b81cec08458c5",
+   "store": "r2"
+  }
+ ]
+}

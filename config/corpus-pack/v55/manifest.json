@@ -1,0 +1,27 @@
+{
+ "corpus_version": 55,
+ "created": "2026-11-12",
+ "built_with": {
+  "cv_version": "0.6.17",
+  "cv_commit": "b66ce03b"
+ },
+ "note": "切分线 11-12：新加 page_pins_seg.jsonl（page_pins 去掉 reference_profile text 页 221 页的钉，row_segment 用；v0.7.10 不许 text 页再钉半叶）",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27662720,
+   "sha256": "f56e343d000fcfa256f87e30efb643aea1556551c33d56c064bc867815cbbac5",
+   "store": "r2"
+  }
+ ]
+}

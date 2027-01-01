@@ -1,0 +1,20 @@
+{
+ "corpus_version": 6,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列 errata-6：半叶头 013p25 晚一行、006p114 早一行（e014/e015，guji-manager #65）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615766,
+   "sha256": "8ab0a0659c69a2f8ffd6a446697103e5f59845247de3ca3bcb4a635a43b077fb",
+   "store": "r2"
+  }
+ ]
+}

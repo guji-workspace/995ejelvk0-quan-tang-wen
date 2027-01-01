@@ -1,0 +1,20 @@
+{
+ "corpus_version": 15,
+ "created": "2026-11-05",
+ "built_with": {
+  "cv_version": "0.6.4",
+  "cv_commit": "0303728d"
+ },
+ "note": "切分线：格位表按书影改 5 列——010:10:9（6→8 字）、010:162:9（20→22 字）、007:204:8（补 8 字行）、010:182:8／9（卷末空列，印不成字）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615732,
+   "sha256": "ad8e6b85af9c941d624ea37f6bf32093af40218cdcac7ca3101ac0d808e3c54e",
+   "store": "r2"
+  }
+ ]
+}

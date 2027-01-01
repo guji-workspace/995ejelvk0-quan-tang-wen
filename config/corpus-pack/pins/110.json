@@ -1,0 +1,129 @@
+{
+ "rows": [
+  {
+   "n": 73,
+   "global": 24,
+   "book": 73,
+   "vol": null,
+   "date": "2026-11-15",
+   "note": "迁移：原 corpus: 73",
+   "legacy_token": true
+  },
+  {
+   "n": 74,
+   "global": 27,
+   "book": 73,
+   "vol": null,
+   "date": "2026-11-15",
+   "note": "底库 b27＝b25 再改 config/groups/sb/rules.yaml（cv #1565 补 4 条 sb-否決-卜-史記），b24→b27 只差此文件；新加否决正则在 qtw_kanripo_grid.txt 与 qtw_front_wiki.txt 0 命中；A22 回测全唐文 0 变化；seed_admit 逐字节对比：016 册 43 页（v0.7.40＋b25 vs v0.7.42＋b27）、031 册 45 页（v0.7.37＋b24 vs v0.7.42＋b27）全同（切分线 11-15）",
+   "same_output_as": 73,
+   "same_output_paths": [
+    "repo:config/groups/sb/rules.yaml"
+   ]
+  },
+  {
+   "n": 75,
+   "global": 35,
+   "book": 73,
+   "vol": null,
+   "date": "2026-11-26",
+   "note": "W1：cv v0.9.4 配底库 b35（Sheldon 11-25：031 起新包重跑）"
+  },
+  {
+   "n": 76,
+   "global": 35,
+   "book": 89,
+   "vol": null,
+   "date": "2026-11-26",
+   "note": "W1：书库 v89＋底库 b35（同 031–060；Sheldon 11-25：031 起新包重跑）"
+  },
+  {
+   "n": 77,
+   "global": 35,
+   "book": 92,
+   "vol": null,
+   "date": "2026-12-01",
+   "note": "切分线 12-01：061 起首跑钉 cv v0.10.14，书库 v92＋底库 b35（总览 12:17 定 (A)：grid 暂不换作者行 <一> 版）；首跑无旧产物"
+  },
+  {
+   "n": 78,
+   "global": 35,
+   "book": 97,
+   "vol": null,
+   "date": "2026-12-04",
+   "note": "书库 v97：grid6（dev b03c0242，061–120 勘误 4371 条；Sheldon 12-04 08:11Z 放行 061–120）（成片页列 12-04）"
+  },
+  {
+   "n": 79,
+   "global": 37,
+   "book": 97,
+   "vol": null,
+   "date": "2026-12-04",
+   "note": "底库 b37（cv v0.10.32 带 卜↔⺊，#2473，Sheldon 12-01 同意；b35→b37 只差 variants.json/local_edges.json）＋书库 v97 grid6（切分线 12-04，总览同意）"
+  },
+  {
+   "n": 80,
+   "global": 38,
+   "book": 97,
+   "vol": null,
+   "date": "2026-12-06",
+   "note": "12-06 统一升 cv 0.10.34，底库 b37→b38（#2678 补三条 keben 边，协调者经 Book 令）"
+  },
+  {
+   "n": 81,
+   "global": 38,
+   "book": 98,
+   "vol": null,
+   "date": "2026-12-06",
+   "note": "书库 v98：grid7（折口/扫描缺叶/批C 勘误 e9000–e9136）；按页补跑（成片页列 12-06）"
+  },
+  {
+   "n": 82,
+   "global": 38,
+   "book": 101,
+   "vol": null,
+   "date": "2026-12-08",
+   "note": "书库 v101：grid9（折口 e9142–e9159）；补跑按页 --fresh --pages（成片页列 12-07）"
+  },
+  {
+   "n": 83,
+   "global": 38,
+   "book": 103,
+   "vol": null,
+   "date": "2026-12-09",
+   "note": "书库 v103：grid11（对位排查勘误 j154–j416 等 423 条；按页表 align_ref 起补跑，成片页列 12-09）"
+  },
+  {
+   "n": 84,
+   "global": 38,
+   "book": 104,
+   "vol": null,
+   "date": "2026-12-09",
+   "note": "书库 v104：grid12（对位排查勘误 j154–j416、e5141–e5449 共 572 条；按页表 align_ref 起补跑，对位排查线 12-09）"
+  },
+  {
+   "n": 85,
+   "global": 38,
+   "book": 108,
+   "vol": null,
+   "date": "2026-12-10",
+   "note": "书库 v108：grid16（目录/篇题页补 QTW_TOC 块、页钉、撤出 none 段；按页表 row_segment 起补跑，对位排查线 12-10）"
+  },
+  {
+   "n": 86,
+   "global": 39,
+   "book": 108,
+   "vol": null,
+   "date": "2026-12-11",
+   "note": "底库 b39（cv0.10.60：待审原因校准＋13 对手工禁配；GM2 重标 12-11）"
+  },
+  {
+   "n": 87,
+   "global": 40,
+   "book": 108,
+   "vol": null,
+   "date": "2026-12-11",
+   "note": "底库 b40（cv0.10.61：L01 异体折叠＋字对关系表；待审原因最终版；GM2 重标 12-11）"
+  }
+ ]
+}

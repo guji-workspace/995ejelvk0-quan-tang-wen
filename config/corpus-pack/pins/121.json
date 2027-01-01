@@ -1,0 +1,12 @@
+{
+  "rows": [
+    {
+      "n": 1,
+      "global": 51,
+      "book": 111,
+      "vol": null,
+      "date": "2026-12-27",
+      "note": "QTW 121 试点首跑：对齐全厂主流 cv v0.12.48 + 底库 b51 + 本书语料包 v111（qtw_kanripo_grid19.txt）"
+    }
+  ]
+}

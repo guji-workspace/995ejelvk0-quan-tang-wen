@@ -1,0 +1,97 @@
+{
+ "rows": [
+  {
+   "n": 73,
+   "global": 24,
+   "book": 73,
+   "vol": null,
+   "date": "2026-11-15",
+   "note": "迁移：原 corpus: 73",
+   "legacy_token": true
+  },
+  {
+   "n": 74,
+   "global": 27,
+   "book": 73,
+   "vol": null,
+   "date": "2026-11-15",
+   "note": "底库 b27＝b25 再改 config/groups/sb/rules.yaml（cv #1565 补 4 条 sb-否決-卜-史記），b24→b27 只差此文件；新加否决正则在 qtw_kanripo_grid.txt 与 qtw_front_wiki.txt 0 命中；A22 回测全唐文 0 变化；seed_admit 逐字节对比：016 册 43 页（v0.7.40＋b25 vs v0.7.42＋b27）、031 册 45 页（v0.7.37＋b24 vs v0.7.42＋b27）全同（切分线 11-15）",
+   "same_output_as": 73,
+   "same_output_paths": [
+    "repo:config/groups/sb/rules.yaml"
+   ]
+  },
+  {
+   "n": 75,
+   "global": 30,
+   "book": 87,
+   "vol": null,
+   "date": "2026-11-20",
+   "note": ""
+  },
+  {
+   "n": 76,
+   "global": 30,
+   "book": 88,
+   "vol": null,
+   "date": "2026-11-20",
+   "note": ""
+  },
+  {
+   "n": 77,
+   "global": 32,
+   "book": 89,
+   "vol": null,
+   "date": "2026-11-21",
+   "note": ""
+  },
+  {
+   "n": 78,
+   "global": 35,
+   "book": 89,
+   "vol": null,
+   "date": "2026-11-26",
+   "note": "W1：cv v0.9.4 配底库 b35（Sheldon 11-25：031 起新包重跑）"
+  },
+  {
+   "n": 79,
+   "global": 35,
+   "book": 91,
+   "vol": null,
+   "date": "2026-11-29",
+   "note": "书库 v91：Kanripo 半叶分界挪正（卷117–238 共 618 处，book-text #538）（切分线 11-29）"
+  },
+  {
+   "n": 80,
+   "global": 35,
+   "book": 92,
+   "vol": null,
+   "date": "2026-11-29",
+   "note": "书库 v92：目录页 QTW_TOC（切分线 11-29）"
+  },
+  {
+   "n": 81,
+   "global": 35,
+   "book": 96,
+   "vol": null,
+   "date": "2026-12-04",
+   "note": "书库 v96：grid5（dev f3dd8c14，031–060 折口／重断／碎字勘误）；补跑按页 --fresh --pages（成片页列 12-04）"
+  },
+  {
+   "n": 82,
+   "global": 35,
+   "book": 99,
+   "vol": null,
+   "date": "2026-12-06",
+   "note": "书库 v99：grid7（折口勘误批C，e9000–e9136）；补跑按页 --fresh --pages（成片页列 12-06）"
+  },
+  {
+   "n": 83,
+   "global": 38,
+   "book": 99,
+   "vol": null,
+   "date": "2026-12-08",
+   "note": ""
+  }
+ ]
+}

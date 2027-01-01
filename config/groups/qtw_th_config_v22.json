@@ -1,0 +1,104 @@
+{
+  "v": 1,
+  "default": {
+    "margin_diff": 2.5,
+    "floor_diff": 0.9,
+    "rate_same": 0.015,
+    "margin_same": 0.5,
+    "stop_same": 0.03,
+    "min_per_form": 8
+  },
+  "kinds": {
+    "diff": {
+      "margin_diff": 2.5,
+      "floor_diff": 0.9
+    },
+    "same": {
+      "rate_same": 0.015,
+      "margin_same": 0.5,
+      "stop_same": 0.03
+    }
+  },
+  "groups": {
+    "zy": {
+      "margin_diff": 3.0
+    },
+    "men": {
+      "margin_diff": 3.0
+    },
+    "hou": {
+      "margin_diff": 3.0
+    },
+    "ci": {
+      "margin_diff": 3.0
+    }
+  },
+  "pairs": {
+    "于子": {
+      "p_min": 0.995
+    },
+    "閒間": {
+      "p_min": 0.995
+    },
+    "侯𠋫": {
+      "p_min": 0.995
+    },
+    "含舍": {
+      "p_min": 0.995
+    },
+    "毋母": {
+      "p_min": 0.995
+    },
+    "人入": {
+      "p_min": 0.995
+    },
+    "不丕": {
+      "p_min": 0.99
+    },
+    "傅傳": {
+      "p_min": 0.995
+    },
+    "冑胄": {
+      "off": true
+    },
+    "曡謺": {
+      "off": true
+    },
+    "疊謺": {
+      "off": true
+    },
+    "祅祆": {
+      "off": true
+    },
+    "凊清": {
+      "off": true
+    },
+    "凊淸": {
+      "off": true
+    },
+    "厦廈": {
+      "off": true
+    },
+    "戶户": {
+      "off": true
+    },
+    "戶戸": {
+      "off": true
+    },
+    "橐櫜": {
+      "off": true
+    },
+    "廄廏": {
+      "off": true
+    },
+    "汚污": {
+      "off": true
+    },
+    "㸃黠": {
+      "off": true
+    },
+    "候𠋫": {
+      "p_min": 0.995
+    }
+  }
+}

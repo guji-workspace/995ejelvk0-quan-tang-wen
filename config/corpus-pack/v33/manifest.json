@@ -1,0 +1,27 @@
+{
+ "corpus_version": 33,
+ "created": "2026-11-09",
+ "built_with": {
+  "cv_version": "0.6.25",
+  "cv_commit": "8275e635"
+ },
+ "note": "v33 切分线：001–003 印章列与大字劈半格位表 42 行、002 开 layout_prior、002p1/003p103 印框",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27617797,
+   "sha256": "ac5da8ca62a86b7a7021fd3552b0c9f3b6be78db4c01591f1b5207b73df62865",
+   "store": "r2"
+  }
+ ]
+}

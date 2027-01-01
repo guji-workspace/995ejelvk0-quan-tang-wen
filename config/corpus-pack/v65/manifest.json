@@ -1,0 +1,27 @@
+{
+ "corpus_version": 65,
+ "created": "2026-11-13",
+ "built_with": {
+  "cv_version": "0.6.17",
+  "cv_commit": "b66ce03b"
+ },
+ "note": "切分线 11-13 j1：076–090 目录页 QTW_TOC 168 页、雙行小注格位覆盖 43 列、㴱 勘误 96 处",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27796051,
+   "sha256": "c41e0f8b0cc755e8b890fdd61ab071b1af051575e16a4e4053855f19083d00a2",
+   "store": "r2"
+  }
+ ]
+}

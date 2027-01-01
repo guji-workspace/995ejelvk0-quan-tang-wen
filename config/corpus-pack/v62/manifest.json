@@ -1,0 +1,27 @@
+{
+ "corpus_version": 62,
+ "created": "2026-11-13",
+ "built_with": {
+  "cv_version": "0.6.17",
+  "cv_commit": "b66ce03b"
+ },
+ "note": "切分线 11-13 体检③：031–060 剩余目录页 29 页 QTW_TOC",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27760029,
+   "sha256": "987babacd80f81fa2e4d25c5432ecd0a9bc39e069325f646008c225446a46148",
+   "store": "r2"
+  }
+ ]
+}

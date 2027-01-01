@@ -1,0 +1,139 @@
+{
+ "corpus_version": 108,
+ "created": "2026-12-10",
+ "built_with": {
+  "cv_version": "0.10.34",
+  "cv_commit": "d21aaee"
+ },
+ "note": "书库 v108：grid16（grid15＋29 个目录/篇题页 QTW_TOC 块；页钉 +31；参校对位线材料 12-10）",
+ "base": 38,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27868533,
+   "sha256": "d5fe8f8365a94cd1b9a15676dc5f834d5bab8b78ee75dd4a931d95e259c48d84",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid10.txt",
+   "size": 27867002,
+   "sha256": "c2df944a55fd66f35516e8d30a7c0dff39d9bf62ebb1682708d7a76eb36d3e99",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid11.txt",
+   "size": 27866720,
+   "sha256": "e4f70722c1a5eca16f207f184b4352546f803d078739653a63ac284019d00bf4",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid12.txt",
+   "size": 27867167,
+   "sha256": "1be093d80b90f85e61ce3561a3da18fd24e20f6fc83d320d4e3d9acb3a300e41",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid13.txt",
+   "size": 27867170,
+   "sha256": "dc29efede821bbc5df5f3787d07f44f6266540e5c5041cd22fbea11768c4003a",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid14.txt",
+   "size": 27867158,
+   "sha256": "4558e4a22b5703e1e6bfea2b9ec88ca8cdeb031f1b60b49f77adb512391998c8",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid15.txt",
+   "size": 27866954,
+   "sha256": "5bdbf313cd07765b3d0d97e21919e3cf30d837246ea06213908514bcd616b892",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid16.txt",
+   "size": 27871566,
+   "sha256": "76a44b2d1fbda175e134cb227fcec0da877e7babd3468e12e41dbe5b884964ca",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid3.txt",
+   "size": 27869225,
+   "sha256": "f6fe491d66d138ac751665ca999094173f2be937e38b73e987866853fa0e2376",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid4.txt",
+   "size": 27867995,
+   "sha256": "8cfb5141eb92da1c85bd225391d1b44b06469116479216cb82f94f5cb85c7b44",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid5.txt",
+   "size": 27867367,
+   "sha256": "3803c4963b11bf29dbf37471b5fc83ab6134ab6369f277ad42744691cea4d2d3",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid6.txt",
+   "size": 27867054,
+   "sha256": "2addbcba3b1cfb7276ba6e8d6c6341ff17c66e665a51e726ac3ec11681bc4575",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid7.txt",
+   "size": 27866967,
+   "sha256": "306534b0643146345453f657714098071d1caba291374515210500275910b3f2",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid8.txt",
+   "size": 27866967,
+   "sha256": "a580bd6d635b8d1b7fdd84f522d0db4bded31dae05b4f2e515d62a7897fdaced",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid9.txt",
+   "size": 27867122,
+   "sha256": "63091f435c0e669de60a3d0662f069fee8fea1ed2cf723b9dcc2c95075943f24",
+   "store": "r2"
+  }
+ ]
+}

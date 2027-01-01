@@ -1,0 +1,27 @@
+{
+ "corpus_version": 56,
+ "created": "2026-11-12",
+ "built_with": {
+  "cv_version": "0.6.17",
+  "cv_commit": "b66ce03b"
+ },
+ "note": "切分线 11-12：031–060 目录页 274 页 QTW_TOC 段＋钉位；058 p76–99 卷238 错装页逐页钉（p88 text）",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27713426,
+   "sha256": "7bdc846fedff16228bc16c3e1b01b8cdbfa058be77cd6cb3cd0896f21f8e5258",
+   "store": "r2"
+  }
+ ]
+}

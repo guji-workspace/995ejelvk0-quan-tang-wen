@@ -1,0 +1,27 @@
+{
+ "corpus_version": 59,
+ "created": "2026-11-12",
+ "built_with": {
+  "cv_version": "0.6.17",
+  "cv_commit": "b66ce03b"
+ },
+ "note": "切分线 11-12 g4 层1：061–075 目录页 QTW_TOC 146 页；夹注密页 15 页 text；059 p86–87、060 p94–97 重装页钉上",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27754643,
+   "sha256": "f8a6cc786a7e538198334b7c34101cc83819766b73ea08180a67e3c8ac0b0a2b",
+   "store": "r2"
+  }
+ ]
+}

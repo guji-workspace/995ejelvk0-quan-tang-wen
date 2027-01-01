@@ -1,0 +1,20 @@
+{
+ "corpus_version": 25,
+ "created": "2026-11-07",
+ "built_with": {
+  "cv_version": "0.6.17",
+  "cv_commit": "b66ce03b"
+ },
+ "note": "第 7 轮换底库 b21（v0.6.17，含 #1186 异体表、vol56 修正、䈧→爲 勘误）；书库内容同 v24",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615723,
+   "sha256": "3dbe31e3381ef3d4921bcb639e1448581802484189eb326634edba6787bced2f",
+   "store": "r2"
+  }
+ ]
+}

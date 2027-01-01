@@ -1,0 +1,20 @@
+{
+ "corpus_version": 3,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列 errata-3：勘误层脱「簡」130 处（j001–j130）＋半叶头 3 处（011p127、009p31、008p196）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615727,
+   "sha256": "c48006d18a7a1d34c1669d41408c88da75ec8032ea25089c64d67dbdb717313e",
+   "store": "r2"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "corpus_version": 20,
+ "created": "2026-11-05",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "6c11060d"
+ },
+ "note": "切分线 S2/S3：009:63 补两列小注格位、012:186:9 半格",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615723,
+   "sha256": "2f3459c4c74398157edbe41fca0ed5aa4142104e868be0e33171b076de8164e1",
+   "store": "r2"
+  }
+ ]
+}

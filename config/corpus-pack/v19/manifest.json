@@ -1,0 +1,20 @@
+{
+ "corpus_version": 19,
+ "created": "2026-11-05",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列 S8：007p65 目录页漏首列＋版心条，补「封長寧公主等制」、删版心行、格位表顺移",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615723,
+   "sha256": "2f3459c4c74398157edbe41fca0ed5aa4142104e868be0e33171b076de8164e1",
+   "store": "r2"
+  }
+ ]
+}

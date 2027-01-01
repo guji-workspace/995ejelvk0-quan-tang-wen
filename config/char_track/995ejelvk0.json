@@ -1,0 +1,1043 @@
+{
+ "v": "char_track/1",
+ "ws": "995ejelvk0",
+ "reasons": [
+  "ref_gap",
+  "ref_lacuna"
+ ],
+ "gold_cells": 682,
+ "chars": {
+  "㚟": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "㝢": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "䆗": {
+   "agree": 0,
+   "disagree": 2
+  },
+  "䕶": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "䝉": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "丁": {
+   "agree": 3,
+   "disagree": 0
+  },
+  "七": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "中": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "乏": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "九": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "些": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "亨": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "亮": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "亹": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "仗": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "代": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "令": {
+   "agree": 1,
+   "disagree": 1
+  },
+  "以": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "件": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "併": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "倣": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "僎": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "僧": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "儒": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "兹": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "兼": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "冊": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "刃": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "却": {
+   "agree": 0,
+   "disagree": 7
+  },
+  "厙": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "友": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "古": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "合": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "唐": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "嗤": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "四": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "垣": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "城": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "堪": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "塔": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "壈": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "夙": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "契": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "威": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "孺": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "宂": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "宇": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "安": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "宗": {
+   "agree": 4,
+   "disagree": 0
+  },
+  "客": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "家": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "尉": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "崆": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "嶠": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "巾": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "平": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "并": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "康": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "廿": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "弟": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "弻": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "彎": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "微": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "怒": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "怨": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "怵": {
+   "agree": 0,
+   "disagree": 2
+  },
+  "惜": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "惲": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "惸": {
+   "agree": 0,
+   "disagree": 5
+  },
+  "愕": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "慤": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "慨": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "戮": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "拔": {
+   "agree": 1,
+   "disagree": 4
+  },
+  "振": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "捽": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "接": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "散": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "敬": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "昂": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "昔": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "昵": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "晦": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "普": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "曾": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "會": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "期": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "朢": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "材": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "杞": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "栁": {
+   "agree": 3,
+   "disagree": 0
+  },
+  "梁": {
+   "agree": 3,
+   "disagree": 0
+  },
+  "條": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "棘": {
+   "agree": 4,
+   "disagree": 1
+  },
+  "棨": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "棿": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "楅": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "槖": {
+   "agree": 15,
+   "disagree": 0
+  },
+  "樽": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "機": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "權": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "次": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "欺": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "殺": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "毅": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "汧": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "沓": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "法": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "泠": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "泣": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "洛": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "海": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "浸": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "滎": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "滕": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "潔": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "潛": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "澁": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "澄": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "瀍": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "炎": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "熒": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "燧": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "燾": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "爪": {
+   "agree": 0,
+   "disagree": 3
+  },
+  "猪": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "璀": {
+   "agree": 5,
+   "disagree": 0
+  },
+  "璲": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "瓜": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "由": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "畀": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "異": {
+   "agree": 0,
+   "disagree": 2
+  },
+  "益": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "省": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "眈": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "眞": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "磕": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "祔": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "神": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "禪": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "禮": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "秋": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "秺": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "穗": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "穩": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "符": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "簡": {
+   "agree": 0,
+   "disagree": 2
+  },
+  "簪": {
+   "agree": 0,
+   "disagree": 13
+  },
+  "系": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "絳": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "經": {
+   "agree": 3,
+   "disagree": 0
+  },
+  "綯": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "緣": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "縝": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "纏": {
+   "agree": 3,
+   "disagree": 5
+  },
+  "纒": {
+   "agree": 32,
+   "disagree": 0
+  },
+  "缺": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "罇": {
+   "agree": 20,
+   "disagree": 0
+  },
+  "罟": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "罼": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "翟": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "翥": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "翼": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "老": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "考": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "聲": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "與": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "艤": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "色": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "英": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "茂": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "茫": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "莫": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "菃": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "華": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "萊": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "萬": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "萼": {
+   "agree": 0,
+   "disagree": 2
+  },
+  "葉": {
+   "agree": 0,
+   "disagree": 2
+  },
+  "蒞": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "蓴": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "薛": {
+   "agree": 1,
+   "disagree": 2
+  },
+  "虬": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "蜀": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "蜂": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "螺": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "衍": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "術": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "衡": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "衮": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "衰": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "裁": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "詈": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "詔": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "誕": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "請": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "護": {
+   "agree": 1,
+   "disagree": 1
+  },
+  "貨": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "資": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "賊": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "賜": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "贏": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "蹰": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "躔": {
+   "agree": 6,
+   "disagree": 0
+  },
+  "軑": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "軾": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "轥": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "辯": {
+   "agree": 0,
+   "disagree": 2
+  },
+  "迢": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "迥": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "逐": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "遂": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "道": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "遣": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "邈": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "邏": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "郊": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "郡": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "酉": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "釋": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "釵": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "鉞": {
+   "agree": 0,
+   "disagree": 5
+  },
+  "錄": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "鍇": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "閔": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "險": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "雪": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "霸": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "頤": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "顗": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "飰": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "餞": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "騂": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "驍": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "骸": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "鮑": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "鰥": {
+   "agree": 5,
+   "disagree": 0
+  },
+  "鵕": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "鶚": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "鶴": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "鷟": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "黙": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "齎": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "鿄": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "𠋫": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "𠎝": {
+   "agree": 8,
+   "disagree": 32
+  },
+  "𢞛": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "𣗥": {
+   "agree": 24,
+   "disagree": 0
+  },
+  "𤆌": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "𤱶": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "𥳑": {
+   "agree": 193,
+   "disagree": 2
+  },
+  "𦊅": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "𦫵": {
+   "agree": 1,
+   "disagree": 0
+  },
+  "𧉮": {
+   "agree": 2,
+   "disagree": 0
+  },
+  "𫑮": {
+   "agree": 8,
+   "disagree": 0
+  },
+  "𫝊": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "𭤑": {
+   "agree": 0,
+   "disagree": 1
+  },
+  "𭽖": {
+   "agree": 0,
+   "disagree": 1
+  }
+ }
+}

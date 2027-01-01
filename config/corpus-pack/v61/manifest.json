@@ -1,0 +1,27 @@
+{
+ "corpus_version": 61,
+ "created": "2026-11-12",
+ "built_with": {
+  "cv_version": "0.6.17",
+  "cv_commit": "b66ce03b"
+ },
+ "note": "切分线 11-12：夹注成对未拆 160 列格位表覆盖（Kanripo 断行偏移／<其N> 拆行，按列图 A/B 核过）",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27754643,
+   "sha256": "f8a6cc786a7e538198334b7c34101cc83819766b73ea08180a67e3c8ac0b0a2b",
+   "store": "r2"
+  }
+ ]
+}

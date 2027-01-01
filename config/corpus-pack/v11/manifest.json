@@ -1,0 +1,20 @@
+{
+ "corpus_version": 11,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列 errata-11：造字占位 㐀→〓（guji-manager #69）；012p21 刻作待（e016，#68）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615732,
+   "sha256": "0670d0a2f78643cf0b37ba5a59988c4c5bb77d22e5dfaade95aa4b5531eedaee",
+   "store": "r2"
+  }
+ ]
+}

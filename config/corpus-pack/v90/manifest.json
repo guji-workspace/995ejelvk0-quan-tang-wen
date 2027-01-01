@@ -1,0 +1,27 @@
+{
+ "corpus_version": 90,
+ "created": "2026-11-27",
+ "built_with": {
+  "cv_version": "0.9.6",
+  "cv_commit": "543fca67"
+ },
+ "note": "书库 v90：Kanripo 半叶分界挪正 7 处（0133-21b/22b、0173/0180/0195/0198/0202-01b；036/046/048/052/053 待审整页整列对不齐查出；book-text #529）（切分线 11-26）",
+ "base": 35,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27867739,
+   "sha256": "17744c066593716df2859b45780725849834dcd3a83477fb497b3fd6ce1f7d61",
+   "store": "r2"
+  }
+ ]
+}

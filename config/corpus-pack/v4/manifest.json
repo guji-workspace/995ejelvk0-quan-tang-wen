@@ -1,0 +1,20 @@
+{
+ "corpus_version": 4,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列 errata-4：脱「簡」再补 13 处（j131–j143，册005＋r8 重扫）",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615766,
+   "sha256": "369ea1214149075d558f8eace654ce041700c899ef6bc16840b2d22d30b4abd1",
+   "store": "r2"
+  }
+ ]
+}

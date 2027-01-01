@@ -1,0 +1,27 @@
+{
+ "corpus_version": 68,
+ "created": "2026-11-13",
+ "built_with": {
+  "cv_version": "0.7.31",
+  "cv_commit": "7ded9153"
+ },
+ "note": "v68 总览 11-13：底库换 b24（cv v0.7.31，wu 嗚/鳴），书库同 v67",
+ "base": 24,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27835634,
+   "sha256": "b57aac1c5508795ea1959cc0f0a91be0f700b76ef648be0b41ead8df57aeb4aa",
+   "store": "r2"
+  }
+ ]
+}

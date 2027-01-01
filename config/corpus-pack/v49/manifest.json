@@ -1,0 +1,27 @@
+{
+ "corpus_version": 49,
+ "created": "2026-11-11",
+ "built_with": {
+  "cv_version": "0.6.38",
+  "cv_commit": "eafd98e1"
+ },
+ "note": "切分线 11-11：019 全钉、019/020/028 目录参照、vline 4 页、帝名列 pitch free、020 印列",
+ "base": 21,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_front_wiki.txt",
+   "size": 10909,
+   "sha256": "8c47dddad021c0b25a7c1e7d0de015498aebf9fc819450cd84d2132c21a45f2b"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27662766,
+   "sha256": "c13c8c9e0ce7813920c4bab46eca0bcf1495f7dea194bab14ea8afb215b40287",
+   "store": "r2"
+  }
+ ]
+}

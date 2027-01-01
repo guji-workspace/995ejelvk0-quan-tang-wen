@@ -1,0 +1,20 @@
+{
+ "corpus_version": 2,
+ "created": "2026-11-04",
+ "built_with": {
+  "cv_version": "0.6.0",
+  "cv_commit": "0c77364"
+ },
+ "note": "成片页列 errata-2：勘误层第二批 4 处＋删假目录 009p46，page_pins 009p46 改钉 0023-20b",
+ "base": 18,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/qtw_kanripo_grid.txt",
+   "size": 27615337,
+   "sha256": "6905c5521fa51b4f4abf5a1f5ea80219e675da138db4cce94ca208589903d73e",
+   "store": "r2"
+  }
+ ]
+}
