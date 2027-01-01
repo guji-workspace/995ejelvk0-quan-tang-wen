@@ -1,0 +1,55 @@
+# 《欽定全唐文》嘉慶內府本 第 167 册＝清華 CADAL 卷655-656＋卷657-658（2 件，去封面封底，共 202 页），一页一半叶。
+# 页序＝物理叶序；页表 R2 995ejelvk0/167。
+id: "167"
+title: 欽定全唐文（卷655–658）
+edition: keben
+cv_version: "0.10.15"   # 2026-12-01 切分线：061–248 钉 v0.10.15（CV0／总览 14:42 PST 令：jiazhu_net v3、#2456 列端补格）；之前未钉（随 book_defaults）
+raw_dir: data_full/167
+raw_pattern: "{page}.png"
+# 每半叶九行、每行 22 字，大字正文夹双行小注（册 04 实测）
+expected_cols: 9
+chars_per_line: 22
+dev_set: [1, 2, 20, 50, 51, 100, 101, 150, 200, 202]
+# 参校本（CV0 11-27 补，Sheldon 定先修参校本 bug；照 120 册）：Kanripo KR4h0168 覆盖卷 1–1000，含本册。
+# 卷前目录页、空白页、藏书印页起跑首跑后照 031 起的写法补 reference_profile 的 none 段。
+references:
+  - file: qtw_kanripo_grid.txt
+    quality: best
+    label: Kanripo KR4h0168
+    line_is_column: true
+    form: column
+    script: trad
+    accuracy: high
+    accuracy_evidence: "CV0 11-27 全唐文 030/050/070/090 一致 99.57–99.96%，下限 99.52%；码位异体差 1.36%（已归一）"
+
+# 2026-12-01 切分线（121–248 未开工，先按 061–120 的 0.10.x 口径写通用键；逐页钉、印框、参照段等开工时再补。键表见书仓 经验/2026-12-01-061钉v0.10.13键表.md）
+params:
+  cell_shrink:
+    speck_clean: {}
+    ink_trim: false   # #2287 全唐文写 false
+    end_dash_row: true
+    manual_ink_fit: true
+  cut_gate:
+    foreign_hold_nb: 0.3   # 0.10.15 起缺省改 0，全唐文照旧写 0.3
+    end_ink_rows: 60   # #2456
+  glyph_match:
+    open_set: {enforce: true, lead: 0.03}   # 同 061 起（Sheldon 12-01）
+  context_decide:
+    open_set_ref: true
+  border_detect:
+    outer_scale: true
+  seal_detect:
+    stain_fit: false   # 旧值，同 061–120
+  row_segment:
+    body_slots_tol: 1.0
+    page_map_expect: false   # 要配作者行 <一> 的新 grid，暂 false
+    layout_off_tol: 1
+    layout_off_always: true
+    frame_edge_near: 0.3
+    jiazhu_edge_trim: 0.15
+    jiazhu_net: "jiazhu_net_v3"   # #2308
+    grid_end_regrow: 60   # #2456
+  char_decide:   # 0.10.x 收尾步名（原 seed_admit）
+    solo_5b_scope: no_ref
+    lane_lib_veto_pairs: ["寇𡨥", "奧奥", "遙遥", "皐臯", "冑胄", "冊𠕋", "稟禀", "污汚", "并幷", "祆祅", "裨禆", "汜氾", "曡疊", "㮣槩", "場塲", "望朢", "襃裦", "豎䜿", "圯圮", "冗宂", "剿勦", "協恊", "柳栁", "類𩔖"]
+    ruling_anchor_loose: true

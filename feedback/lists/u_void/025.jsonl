@@ -1,0 +1,1 @@
+{"kind": "u_void", "book": "025", "stream": "rulings", "id": null, "key": "025:130:3:8", "reason": "旧提示词版本，seed_admit 不认（evt_llm-session-qtw-20261111-f3L3_000004~u: 组 ry 的版本 'rm-l2-1' seed_admit 不认（可用：['ry-l2-2']、vis1:<哈希>；换了提示词版本要写进 rulings/ver_equiv.yaml））", "at": "2026-11-25T07:27:25Z", "by": "u-migrate"}

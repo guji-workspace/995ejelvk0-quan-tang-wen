@@ -1,0 +1,1 @@
+{"event": "evt_QTW-vision2-confirm-20261210_000178", "key": "085:18:5:9", "anchor": {"ink_bbox": [1942.68, 2410.03, 2289.14, 2606.97], "source": "backfill:ink"}, "evidence": {"by": "seg_pins_check", "pred": "rebound", "to": "085:18:5:8", "old_cell": "085:18:5:9", "inside": 1.0, "second": 0.0, "shape": "怨", "old_char": null}}

@@ -1,0 +1,19 @@
+{
+ "id": "H-web-005-2026-11-16-005-r3",
+ "title": "H-web-005-2026-11-16-005-r3",
+ "step": "seed_admit",
+ "kind": "confirm",
+ "book": null,
+ "transport": "server",
+ "url": null,
+ "shard": null,
+ "cards_ref": null,
+ "n_cards": 0,
+ "options": [],
+ "status": "harvested",
+ "created_at": 1794845717.8803687,
+ "harvested_at": null,
+ "n_events": 2,
+ "n_consumed": 2,
+ "notes": "控制台直连裁决自动登记"
+}

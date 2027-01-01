@@ -1,0 +1,7 @@
+{"kind": "u_void", "book": "010", "stream": "rulings", "id": null, "key": "010:143:2:5", "reason": "格号不在现行账里", "at": "2026-11-25T07:26:20Z", "by": "u-migrate"}
+{"kind": "u_void", "book": "010", "stream": "rulings", "id": null, "key": "010:50:5:5", "reason": "窗口对不上（裁定 詔禁｜□違，现行 禁｜葬違）", "at": "2026-11-25T07:26:20Z", "by": "u-migrate"}
+{"kind": "u_void", "book": "010", "stream": "rulings", "id": null, "key": "010:157:1:2", "reason": "窗口对不上（裁定 □｜容之，现行 含｜容之）", "at": "2026-11-25T07:26:20Z", "by": "u-migrate"}
+{"kind": "u_review", "book": "010", "stream": "events", "id": "evt_H-newchar-1104-m2_000059", "key": "010:13:4:19", "u": 1464, "reason": "u 迁移挂不上：人裁「室」，账上这格是「窒」（切分变过，原人裁可能判的是挪走的那格），请对着现行切分重看", "at": "2026-11-25T07:26:20Z", "by": "u-migrate"}
+{"kind": "u_review", "book": "010", "stream": "events", "id": "evt_H-r9b-1105c_000023", "key": "010:35:1:1", "u": 5090, "reason": "u 迁移挂不上：人裁「道」，账上这格是「導」（切分变过，原人裁可能判的是挪走的那格），请对着现行切分重看", "at": "2026-11-25T07:26:20Z", "by": "u-migrate"}
+{"kind": "u_review", "book": "010", "stream": "events", "id": "evt_H-hv-1105b_000013", "key": "010:22:5:12", "u": 2906, "reason": "u 迁移挂不上：人裁「𥞒」，账上这格是「秺」（切分变过，原人裁可能判的是挪走的那格），请对着现行切分重看", "at": "2026-11-25T07:26:20Z", "by": "u-migrate"}
+{"kind":"u_void","book":"010","stream":"web_votes","id":"cr:i:995ejelvk0:pi_08920d2a66dd:010088dcf43c462b","key":"92:2:14b","reason":"已失效：格号现行已不在；格号不在账里（任何一份切分都没有）；票给「則」","at":"2026-11-25T07:30:06Z","by":"T5"}

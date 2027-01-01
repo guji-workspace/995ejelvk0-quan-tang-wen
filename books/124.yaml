@@ -1,0 +1,85 @@
+# 《欽定全唐文》嘉慶內府本 第 124 册＝清華 CADAL 卷483-484＋卷485-486（2 件，去封面封底，共 170 页），一页一半叶。
+# 页序＝物理叶序；页表 R2 995ejelvk0/124。
+id: "124"
+title: 欽定全唐文（卷483–486）
+edition: keben
+corpus: 1
+code: 13
+glyph_pin: 20   # 2026-12-28 升钉 g20（glyph-e3f8c497b73e8400，78,143 例，替代 g18；g19 已作废）
+cv_version: "0.12.48"   # 2026-12-27 试点升钉：对齐全厂主流 v0.12.48   # 2026-12-01 切分线：061–248 钉 v0.10.15（CV0／总览 14:42 PST 令：jiazhu_net v3、#2456 列端补格）；之前未钉（随 book_defaults）
+raw_dir: data_full/124
+raw_pattern: "{page}.png"
+# 每半叶九行、每行 22 字，大字正文夹双行小注（册 04 实测）
+expected_cols: 9
+chars_per_line: 22
+dev_set: [1, 2, 20, 50, 51, 100, 101, 150, 170]
+# 参校本（CV0 11-27 补，Sheldon 定先修参校本 bug；照 120 册）：Kanripo KR4h0168 覆盖卷 1–1000，含本册。
+# 卷前目录页、空白页、藏书印页起跑首跑后照 031 起的写法补 reference_profile 的 none 段。
+references:
+  - file: qtw_kanripo_grid19.txt
+    quality: best
+    label: Kanripo KR4h0168
+    line_is_column: true
+    form: column
+    script: trad
+    accuracy: high
+    accuracy_evidence: "CV0 11-27 全唐文 030/050/070/090 一致 99.57–99.96%，下限 99.52%；码位异体差 1.36%（已归一）"
+
+# 2026-12-01 切分线（121–248 未开工，先按 061–120 的 0.10.x 口径写通用键；逐页钉、印框、参照段等开工时再补。键表见书仓 经验/2026-12-01-061钉v0.10.13键表.md）
+params:
+  cell_shrink:
+    speck_clean: {}
+    ink_trim: false   # #2287 全唐文写 false
+    end_dash_row: true
+    manual_ink_fit: true
+  cut_gate:
+    foreign_hold_nb: 0.3   # 0.10.15 起缺省改 0，全唐文照旧写 0.3
+    end_ink_rows: 60   # #2456
+  glyph_match:
+    open_set: {enforce: true, lead: 0.03}   # 同 061 起（Sheldon 12-01）
+    # 2026-12-29 上线对齐 061–120 & pair_clf v22（20 个 v22 校验档 3 对；126+ 仍暂停）
+    stages:
+      route: {table: config/near_groups.json, level: all, registry: false, knn_min: 1.0}
+      final: [xb, di, qin, yt, js, zhi, jiao, lih, kou]
+      shape: true
+      pair:
+        unsure: true
+        final: false
+        final_pairs: [丈文, 井并, 井幷, 北此, 北比, 合含, 合舍, 含舍, 大太, 大犬, 大𤱶, 太犬, 太𤱶, 并幷, 户戸, 按探, 棘𣗥, 此比, 爪瓜, 遙遥]
+  context_decide:
+    open_set_ref: true
+  border_detect:
+    outer_scale: true
+    outer_bar: false     # 2027-01-01 对齐 061–120：关三段拉直避免整格下移
+    hline_hints: {2: {top: 958}, 6: {top: 980}, 9: {top: 967}, 12: {top: 941}, 17: {top: 942}, 18: {top: 933}, 22: {top: 976}, 24: {top: 956}, 25: {top: 949}, 26: {top: 941}, 29: {top: 934}, 30: {top: 928}, 32: {top: 982}, 33: {top: 967}, 36: {top: 958}, 37: {top: 968}, 39: {top: 951}, 42: {top: 984}, 43: {top: 952}, 45: {top: 932}, 47: {top: 951}, 49: {top: 959}, 51: {top: 1092}, 52: {top: 1046}, 56: {top: 941}, 60: {top: 980}, 61: {top: 960}, 62: {top: 933}, 65: {top: 966}, 66: {top: 970}, 67: {top: 960}, 68: {top: 986}, 69: {top: 983}, 74: {top: 952}, 75: {top: 971}, 76: {top: 966}, 78: {top: 975}, 83: {top: 1045}, 87: {top: 963}, 89: {top: 930}, 93: {top: 944}, 100: {top: 964}, 107: {top: 966}, 111: {top: 956}, 115: {top: 976}, 117: {top: 961}, 118: {top: 936}, 119: {top: 972}, 120: {top: 951}, 121: {top: 947}, 123: {top: 960}, 124: {top: 928}, 125: {top: 975}, 126: {top: 934}, 130: {top: 967}, 131: {top: 973}, 132: {top: 956}, 133: {top: 950}, 136: {top: 966}, 138: {top: 954}, 141: {top: 941}, 142: {top: 968}, 143: {top: 968}, 144: {top: 970}, 145: {top: 968}, 146: {top: 956}, 147: {top: 974}, 148: {top: 972}, 150: {top: 954}, 151: {top: 953}, 152: {top: 946}, 157: {top: 935}, 159: {top: 978}, 160: {top: 974}, 161: {top: 936}, 167: {top: 1049}, 169: {top: 968}}  # 2027-01-01 按原图中段横投影量粗框下细线（diff>30px 或 |slope|>0.015）
+  seal_detect:
+    stain_fit: false   # 旧值，同 061–120
+    overrides:
+      3: [{kind: crisp, bbox: [550, 2715, 1230, 3395]}, {kind: crisp, bbox: [626, 3763, 1306, 4443]}, {kind: crisp, bbox: [599, 4699, 1325, 5410]}]
+      86: [{kind: crisp, bbox: [2986, 4665, 3854, 5492]}]
+      93: [{kind: crisp, bbox: [508, 2592, 1188, 3272]}, {kind: crisp, bbox: [580, 3520, 1260, 4200]}, {kind: crisp, bbox: [513, 4636, 1200, 5371]}]
+      170: [{kind: crisp, bbox: [2985, 4741, 3785, 5483]}]
+  row_segment:
+    body_slots_tol: 1.0
+    page_map_expect: false   # 要配作者行 <一> 的新 grid，暂 false
+    layout_off_tol: 1
+    layout_off_always: true
+    frame_edge_near: 0.3
+    jiazhu_edge_trim: 0.15
+    jiazhu_net: "jiazhu_net_v3"   # #2308
+    grid_end_regrow: 60   # #2456
+  char_decide:   # 0.10.x 收尾步名（原 seed_admit）
+    occluded_manual_seal_blank: true   # 2027-01-01 对齐 061–120
+    occluded_seal_align_yield: true    # 2027-01-01 对齐 061–120
+    solo_5b_scope: no_ref
+    lane_lib_veto_pairs: ["寇𡨥", "奧奥", "遙遥", "皐臯", "冑胄", "冊𠕋", "稟禀", "污汚", "并幷", "祆祅", "裨禆", "汜氾", "曡疊", "㮣槩", "場塲", "望朢", "襃裦", "豎䜿", "圯圮", "冗宂", "剿勦", "協恊", "柳栁", "類𩔖"]
+    ruling_anchor_loose: true
+    ruling_carve_pairs: 全唐文   # 2026-12-29 上线对齐 061–120
+
+# 2027-01-01 2b 补齐：空白界行页与件末藏书印页标 kind: none（对齐 books/120.yaml）。
+reference_profile:
+  default: column
+  segments:
+    - pages: ["48", "86", "132", "136", "170"]
+      kind: none
+      note: 空白界行页与件末/卷末藏书印页（2027-01-01 看图确认）

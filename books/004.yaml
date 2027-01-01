@@ -1,0 +1,71 @@
+# 《欽定全唐文》嘉慶內府本 第 04 册＝清華 CADAL 卷3-4＋卷5-6 两件（去封面封底，共 204 页），一页一半叶。
+# 页序＝物理叶序；页表 R2 995ejelvk0/04。
+id: "004"
+title: 欽定全唐文（卷3–6）
+edition: keben
+corpus: 84             # 12-08 总览：底库 b32→b38（cv ≥0.10.36 变体表配 b38，CV0 定；供 GM4 decide-bench #23061/23062），书库 v93；之前 corpus 82 语料总号（本册钉子账）：书库 v89＋底库 b32（切分线 11-21，cv v0.7.92 印框格记空）；之前 语料总号（本册钉子账）：书库 v85＋底库 b30（d1 换底，切分线 11-18）；之前 书库 v78＋底库 b27（切分线 11-16：右半小字标半格 R031；v77 002:33:9 表行；v76 闕；钉子账 corpus-pack/pins/）
+code: 13               # 11-25：k13（cv#1914 起与 k11 全 27 步指纹相同、不过期，CV4；cv dev 不再认 k11，网站精校要用）；之前 书级代码 k11（书仓 33f4bb8：k10 右半小字＋孤立一行并排两字每侧墨框 ≥0.31 格宽，孔／則不再劈成小注，台账 R032，切分线 11-16；001–045 先用，046–120 冻结仍 k9）
+raw_dir: data_full/004
+raw_pattern: "{page}.png"
+# 每半叶九行、每行 22 字（叶100 右列实数 22），大字正文夹双行小注
+expected_cols: 9
+chars_per_line: 22
+period_prior: 205
+frame_bar_strategy: border_line
+dev_set: [1, 2, 20, 50, 51, 100, 101, 150, 200, 204]
+
+# 参校语料：Kanripo KR4h0168（NKFB 嘉慶本逐列錄入，一行＝一列，CC BY-SA 4.0）；book-text Work d59f2nqla48x
+references:
+  - file: qtw_kanripo_grid.txt
+    quality: best
+    label: Kanripo KR4h0168
+    line_is_column: true
+    form: column
+    script: trad
+    accuracy: high
+    accuracy_evidence: "CV0 11-27 全唐文 030/050/070/090 一致 99.57–99.96%，下限 99.52%；码位异体差 1.36%（已归一）"
+
+# Step7 标准开关（runbook S3）
+iron_gate: true
+params:
+  # 2026-11-08 004 v0.1 线：p19 右版框没扫进来、探到的列网整页左移一列（漏首列「愿遞相驅扇…」、版心条当第 9 列），人核界行（右上原点 x；807 起为原探到的线，首条按列宽 352 补）
+  border_detect:
+    vline_overrides:
+      19: [455, 807, 1130, 1468, 1823, 2177, 2533, 2892, 3243, 3605]
+      # 2026-12-26 QTW（A21 来信，CV0）：p173 右缘没印框线，锚点被拉向版心，整套竖线左错一栏（最右列「古源出無名之始」落在最右线外）；人核界行（右上原点 x，10 条线包住 9 列，叠图核过）
+      173: [400, 756.4, 1118.1, 1468.5, 1817.0, 2174.3, 2525.8, 2883.4, 3243.9, 3607.0]
+  # 2026-11-08 004 v0.1 线：卷首页藏书印（同 005p7／010p7 写法，右上原点），印里的墨记空、不切成字（front3 切成 一詣聿祖 等 9 格）
+  seal_detect:
+    overrides:
+      # 2026-12-01 切分线：淡印漏记（stamp_noise 筛＋看图，小墨点密度量框，右上原点；CV0 12-01 令），见 qtw-tools/卷末淡印核-1201
+      102: [{kind: crisp, bbox: [3101, 4731, 3835, 5493]}]
+      204: [{kind: crisp, bbox: [3037, 4648, 3849, 5471]}]
+      # 2026-11-09 切分线：p4 首列尾一团墨渍（front4 切成第 21 格、待审），按印框记空
+      4: [{kind: crisp, bbox: [690, 5070, 900, 5250]}]
+      5: [{kind: crisp, bbox: [470, 4640, 1280, 5480]}]
+      109: [{kind: crisp, bbox: [470, 2980, 1280, 5480]}]
+  row_segment:
+    layout_prior: corpus/qtw_layout.jsonl
+  align_ref:
+    page_pins: page_pins.jsonl
+  seed_admit:
+    group_flow_ref_alias: {"間": "閒"}   # 2026-12-02 总览补：001–030 各轮交单 params 都带（同 031–060 册层），书层/册层原缺，status 复现不出
+    lane_lib_veto_pairs: ["寇𡨥", "奧奥", "遙遥", "皐臯", "冑胄", "冊𠕋", "稟禀", "污汚", "并幷", "祆祅", "裨禆", "汜氾", "曡疊", "㮣槩", "場塲", "望朢", "襃裦", "豎䜿", "圯圮", "冗宂", "剿勦", "協恊", "柳栁", "類𩔖"]
+    ji_yi_si_review: true
+    ji_yi_si_ctx_rule: true
+    rare_ref: true
+    context_guard_diff: true
+    context_guard_ref_blank: true
+    context_guard_ref_prefer: true
+    shadow_veto: true
+    shadow_conf: 0.8
+    lane_witness3: true
+    lane_coord: true
+    lane_seal: true
+    occluded_manual_seal_blank: true   # 2026-11-21 切分线（A31 cv v0.7.92 #印框格记空，总览定 001–060 全开）：人定印框压着、无坐标对位字的遮挡格判非字
+    occluded_seal_align_yield: true    # 同上，A31 建议同开（印框下对位字让位）；保险 occluded_seal_keep_cov 缺省 0.93
+
+# 2026-11-17 形近字线：书级「候: 𠋫」在本册撤销——004:92:4:14 人裁候待 Sheldon 看图定
+codepoints:
+  候: 候
+

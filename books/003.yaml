@@ -1,0 +1,107 @@
+# 《欽定全唐文》嘉慶內府本 第 03 册＝清華 CADAL 總目3＋卷1-2（2 件，去封面封底，共 186 页），一页一半叶。
+# 页序＝物理叶序；页表 R2 995ejelvk0/03。
+id: "003"
+title: 欽定全唐文（總目下、卷1–2）
+edition: keben
+corpus: 84             # 12-08 总览：底库 b32→b38（书库 v89 不变；cv≥0.10.36 变体表配 b38，供 decide-bench，CV0 建议）；之前 corpus 82 语料总号（本册钉子账）：书库 v89＋底库 b32（切分线 11-21，cv v0.7.92 印框格记空）；之前 语料总号（本册钉子账）：书库 v85＋底库 b30（d1 换底，切分线 11-18）；之前 书库 v78＋底库 b27（切分线 11-16：右半小字标半格 R031；v77 002:33:9 表行；v76 闕；钉子账 corpus-pack/pins/）
+code: 13               # 书级代码 k13（书仓 3ade1f7：k11＋001–003 四条无参照补放通道搬进 code/admit_lanes.py，取值写 seed_admit.book_lanes；要 cv ≥0.9.2；CV4 11-25，QTW 同意随 W1 换）
+cv_version: "0.11.9"      # 12-15 总览（CV3 v0.11.9 修 font_rerank）（Sheldon 12-15：全部册升钉，不重跑；CV3 font_rerank）；之前 0.9.2      # W1（CV0 11-25 发版）：含 seed_admit 书级放行钩子 open-guji-cv#1867，k13 要 cv ≥0.9.2
+raw_dir: data_full/003
+raw_pattern: "{page}.png"
+# 每半叶九行、每行 22 字，大字正文夹双行小注（册 04 实测）
+expected_cols: 9
+chars_per_line: 22
+period_prior: 205        # 册 04 实测真格距
+frame_bar_strategy: border_line
+dev_set: [1, 2, 20, 50, 51, 100, 101, 150, 186]
+
+# 2026-11-08 成片页列线：页表 /mnt/project-files/qtw-tools/001-003/页表.md
+#   1–101 總目三（Sheldon 11-07 定先不带参校本识别，不钉页）；102 空页带印；
+#   103–108 卷一目錄、149–152 卷二目錄（参照＝语料尾 QTW_TOC_03_pNNNN，手录）；
+#   109–148 卷一（Kanripo 0001-01a…20b）、153–185 卷二（0002-01a…17a）；186 空页带印。
+# 2026-11-30 切分线：页型口径（Sheldon 11-29）有界行无字算正文，原件末藏书印页逐页看图都有界行，撤出 cover（印交 seal_detect.overrides）：102、186
+
+references:
+  - file: qtw_kanripo_grid.txt
+    quality: best
+    label: Kanripo KR4h0168
+    line_is_column: true
+    form: column
+    script: trad
+    accuracy: high
+    accuracy_evidence: "CV0 11-27 全唐文 030/050/070/090 一致 99.57–99.96%，下限 99.52%；码位异体差 1.36%（已归一）"
+
+iron_gate: true
+params:
+  # 2026-11-08 切分线试切：藏书印（網点印，seal_detect 模板认不出）按点密度找框、看图核过（右上原点）
+  # 2026-11-30 切分线：撤 cover 的件末印页，印框按图量（小墨点密度、去界行版框后取块，逐页看图核过；已有框的取旧框与新量的并），CV1 核出 seal_detect 认不出：102、186
+  seal_detect:
+    overrides:
+      # 2026-11-09 切分线：碎墨／框角／版心条按印框记空（front10 待审，配格位表该列去掉这格）
+      38: [{kind: crisp, bbox: [3572, 5325, 3794, 5493]}]
+      59: [{kind: crisp, bbox: [2012, 5092, 2126, 5229]}]
+      75: [{kind: crisp, bbox: [3590, 990, 3800, 4700]}]
+      1: [{kind: crisp, bbox: [607, 2528, 1379, 3970]}, {kind: crisp, bbox: [538, 4126, 1287, 5453]}]
+      102: [{kind: crisp, bbox: [3120, 4195, 3835, 4930]}, {kind: crisp, bbox: [3290, 4935, 3800, 5430]}]
+      103: [{kind: crisp, bbox: [556, 2586, 1185, 3235]}, {kind: crisp, bbox: [621, 3384, 1098, 4256]}, {kind: crisp, bbox: [1092, 4640, 1831, 5393]}, {kind: crisp, bbox: [640, 4420, 1200, 5080]}]
+      109: [{kind: crisp, bbox: [634, 4696, 1384, 5500]}]
+      186: [{kind: crisp, bbox: [3036, 4700, 3796, 5461]}]
+  # 2026-11-08 成片页列线：格位表按首跑包 qtw003-front1b-a2 的 cell_shrink 出（make_qtw_layout）
+  row_segment:
+    layout_prior: corpus/qtw_layout.jsonl
+  align_ref:
+    page_pins: page_pins.jsonl
+  seed_admit:
+    group_flow_ref_alias: {"間": "閒"}   # 2026-12-02 总览补：001–030 各轮交单 params 都带（同 031–060 册层），书层/册层原缺，status 复现不出
+    lane_lib_veto_pairs: ["寇𡨥", "奧奥", "遙遥", "皐臯", "冑胄", "冊𠕋", "稟禀", "污汚", "并幷", "祆祅", "裨禆", "汜氾", "曡疊", "㮣槩", "場塲", "望朢", "襃裦", "豎䜿", "圯圮", "冗宂", "剿勦", "協恊", "柳栁", "類𩔖"]
+    group_flow_pair_shape_nm_5b: true   # 2026-11-10 总览：c39 第三层 王 50＋大 1（cv #1388，v0.7.3），形近字线回放 0 错
+    book_lanes:   # 2026-11-24 CV4：四条无参照补放通道搬进全唐文书仓 code/admit_lanes.py（k13），键名同原 cv 参数
+      data: [config/groups/char_cov_profile.json]   # solo_adapt 字表，内容哈希进参数指纹
+      solo_cal_5b_canon: true   # 2026-11-10 总览：愼 5、吕 2 按码位归一放（cv #1388）
+      num_run_cov: 0.995   # 2026-11-08 总览：无参照数字串放行（cv #1292，4c2f1c5）；front3 离线放 1,730 格、逐格看 2,462 数字格 0 错（形近字线）
+      num_run_juan_cov: 0.95   # 2026-11-08 Sheldon 定（卡片）：数字串前的「卷」cov≥0.95 放（cv #1293，599166d）；front4 回放 002 334／003 75 逐格全对
+      solo_adapt_pct: "p10"   # 2026-11-08 Sheldon 定（卡片）：无参照格按字自适应门槛，p10 档（cv #1296，3d4937c；字表 config/groups/char_cov_profile.json）；离线放 2,221 格 0 错、存疑 6
+      num_run_cov_5b: 0.97
+      solo_adapt_risk_gap: 0.02
+      solo_adapt_abstain_ok: true
+      solo_adapt_abstain_skip: "真"
+      solo_adapt_near_slack: 0.02
+      solo_adapt_near_gap: 0.03
+      solo_adapt_nf_ok: true
+      solo_cal: true
+      solo_cal_5b_cov: 0.95
+      solo_cal_allow: "七不乂二于人佚來侯侵便俊俞俱傅傳僕八六函刪劉十千即卿參友各同名向問啟四固國圓圖士大夫失子宋山廣彚慶敘文暹曹曾會未末本朱求洵火爲玉瑜田申目突竦系綸自良衞袁西論諫諭識象通遇道遷邊閭闕陳顛說愼吕教土又庾次"
+      lead_5b: true
+    solo_5b_cov: 0.98   # 2026-11-08 总览：无参照页库首位＋5b 作证放行（cv #1268）；留出 425 格错 1（牟→年），Sheldon 定准确率够高即推行
+    # 2026-11-08 总览（Sheldon 要快、自合 cv #1300 3b474d0）：front7 本机实跑新放 833 格（num_run 598 全在离线看图 602 内；solo_adapt 235，存疑 1 格 001:142:5:17 迥/迴）
+    # 2026-11-08 总览：自适应二期 cv #1302（6abb2b8，形近字线 front8 离线 967 格未见错）
+    # 2026-11-08 总览：5a 校准直放 cv #1306（f24811b；Sheldon「直接放」，形近字对不放；front8 本机放 1,442 格，抽 80＋152 格未见错）
+    # 2026-11-09 总览：形近字线 cv #1323（11ec58c）front9 金标逐格看图，整组 0 错的字进白名单；lead_5b 听 5b 首位（库外领先≥0.023、库第二名领先≥0.015）
+    solo_5b_same_cov: 0.95   # 2026-11-08 Sheldon 定（卡片）：库已判 same 的无参照格 solo_5b 门槛降到 0.95（只 002/003；001 等切分修好再议）；front4 回放 002 1,327／003 634 未见错
+    ji_yi_si_review: true
+    ji_yi_si_ctx_rule: true
+    rare_ref: true
+    context_guard_diff: true
+    context_guard_ref_blank: true
+    context_guard_ref_prefer: true
+    shadow_veto: true
+    shadow_conf: 0.8
+    lane_witness3: true
+    lane_coord: true
+    lane_seal: true
+    occluded_manual_seal_blank: true   # 2026-11-21 切分线（A31 cv v0.7.92 #印框格记空，总览定 001–060 全开）：人定印框压着、无坐标对位字的遮挡格判非字
+    occluded_seal_align_yield: true    # 同上，A31 建议同开（印框下对位字让位）；保险 occluded_seal_keep_cov 缺省 0.93
+
+# 2026-11-08 总览（参校本属性 A 块，cv #1273）：总目三 p1–102 无参校本，卷1–2（含卷首目录）照 Kanripo 逐列本
+reference_profile:
+  default: column
+  segments:
+    - pages: ["1-102"]
+      kind: none
+      note: 总目三；Kanripo 只覆盖卷1–2
+
+# 2026-11-10 码位线：本册有真「簡」（門里日，字形线 rev 945420 实核 001 8 例、002 3 例、003 4 例），
+# 书级 config/codepoints.yaml 的「簡: 𥳑」（005–015 只刻門里月）在本册撤销，簡、𥳑 照刻形各记各的。
+codepoints:
+  簡: 簡
+
